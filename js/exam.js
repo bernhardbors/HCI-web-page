@@ -122,10 +122,15 @@ function showTask(i) {
   const ans = state.answers[t.id] || {};
   const practice = state.mode === "ovelse";
   const revealed = state.revealed?.[t.id];
+  const navLeft = app.querySelector(".task-nav")?.scrollLeft || 0;
 
   app.innerHTML = `
     <div class="exam-layout">
-      <nav class="task-nav" aria-label="Oppgaver">${navHtml(i)}</nav>
+      <div class="task-dock">
+        <button class="dock-arrow prev" type="button" aria-label="Rull oppgavelisten til venstre" tabindex="-1">‹</button>
+        <nav class="task-nav" aria-label="Oppgaver">${navHtml(i)}</nav>
+        <button class="dock-arrow next" type="button" aria-label="Rull oppgavelisten til høyre" tabindex="-1">›</button>
+      </div>
       <article class="task card">
         <p class="eyebrow">${esc(sec.title)}</p>
         ${sec.intro ? `<div class="section-intro prose">${md(sec.intro)}</div>` : ""}
@@ -203,8 +208,41 @@ function showTask(i) {
       showTask(i);
       app.querySelector(".practice-out")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
     };
-  app.querySelectorAll(".task-nav [data-i]").forEach((b) => (b.onclick = () => showTask(+b.dataset.i)));
+  wireNav(navLeft);
   window.scrollTo({ top: 0 });
+}
+
+// Oppgavenavigasjonen nederst: klikk, behold rulleposisjonen, vis gjeldende oppgave,
+// og la vanlig musehjul rulle sidelengs når knappene ikke får plass.
+function wireNav(prevLeft = 0) {
+  const nav = app.querySelector(".task-nav");
+  if (!nav) return;
+  nav.querySelectorAll("[data-i]").forEach((b) => (b.onclick = () => showTask(+b.dataset.i)));
+  nav.scrollLeft = prevLeft;
+  const cur = nav.querySelector("button.cur");
+  if (cur && nav.scrollWidth > nav.clientWidth) {
+    const pad = 60;
+    const l = cur.getBoundingClientRect().left - nav.getBoundingClientRect().left + nav.scrollLeft;
+    if (l < nav.scrollLeft + pad) nav.scrollLeft = Math.max(0, l - pad);
+    else if (l + cur.offsetWidth > nav.scrollLeft + nav.clientWidth - pad)
+      nav.scrollLeft = l + cur.offsetWidth - nav.clientWidth + pad;
+  }
+  const dock = nav.parentElement;
+  const edges = () => {
+    const over = nav.scrollWidth > nav.clientWidth + 2;
+    dock.classList.toggle("can-left", over && nav.scrollLeft > 2);
+    dock.classList.toggle("can-right", over && nav.scrollLeft + nav.clientWidth < nav.scrollWidth - 2);
+  };
+  nav.onscroll = edges;
+  window.onresize = edges;
+  edges();
+  dock.querySelector(".dock-arrow.prev").onclick = () => nav.scrollBy({ left: -nav.clientWidth * 0.7, behavior: "smooth" });
+  dock.querySelector(".dock-arrow.next").onclick = () => nav.scrollBy({ left: nav.clientWidth * 0.7, behavior: "smooth" });
+  nav.onwheel = (e) => {
+    if (nav.scrollWidth <= nav.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    e.preventDefault();
+    nav.scrollLeft += e.deltaY;
+  };
 }
 
 function isAnswered(t) {
@@ -230,8 +268,9 @@ function navHtml(cur) {
 function updateNav() {
   const nav = app.querySelector(".task-nav");
   if (nav) {
+    const left = nav.scrollLeft;
     nav.innerHTML = navHtml(state.current);
-    nav.querySelectorAll("[data-i]").forEach((b) => (b.onclick = () => showTask(+b.dataset.i)));
+    wireNav(left);
   }
 }
 
