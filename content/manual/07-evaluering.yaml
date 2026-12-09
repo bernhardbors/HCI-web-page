@@ -1,7 +1,7 @@
 parts:
-  - title: "Forelesning 7 · Evaluering og empiriske metoder"
+  - title: "Evaluering og empiriske metoder"
     intro: |
-      29. september, Morten Fjeld («Empirical Methods»). Bok: kap. 14–16. **3 spørsmål** på eksamen. Dette er temaet som har gitt flest eksamensspørsmål: ISO usability, cognitive walkthrough, Nielsens heuristikker, NASA-TLX, variabler og valg av evalueringsmetode. Det er også grunnlaget for den åpne oppgaven om evalueringsmetoden i prosjektet.
+      Bok: kap. 14–16. **3 spørsmål** på eksamen. Dette er temaet som har gitt flest eksamensspørsmål: ISO usability, cognitive walkthrough, Nielsens heuristikker, NASA-TLX, variabler og valg av evalueringsmetode. Det er også grunnlaget for den åpne oppgaven om evalueringsmetoden i prosjektet.
     sections:
       - id: eval-goals
         title: Mål og typer evaluering

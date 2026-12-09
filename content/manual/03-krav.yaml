@@ -1,7 +1,7 @@
 parts:
-  - title: "Forelesning 3 · Requirements gathering & analysis"
+  - title: "Requirements gathering & analysis"
     intro: |
-      1. september, Pavel Okopnyi. Bok: kap. 8–11. **2 spørsmål** på eksamen. H25 spurte om *environmental requirements* og om når ustrukturerte intervjuer passer.
+      Bok: kap. 8–11. **2 spørsmål** på eksamen. H25 spurte om *environmental requirements* og om når ustrukturerte intervjuer passer.
     sections:
       - id: krav-def
         title: Hva er et krav, og hvilke typer finnes?

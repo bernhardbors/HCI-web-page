@@ -1,17 +1,17 @@
 id: tema-l11
-title: "Forelesning 11: VR/AR 1 – immersive systemer"
-short: "F11 · VR/AR 1"
+title: "VR/AR 1 – immersive systemer"
+short: "VR/AR 1"
 kind: temasett
 topic: l11-vr1
 order: 11
 blurb: XR-begreper, reality–virtuality-kontinuumet, CAVE, tracking, DoF, latency, locomotion og presence/immersion. 13 nye oppgaver.
 note: |
-  13 nye flervalgsoppgaver om forelesning 11. Les gjerne [manualen](manual.html#xr-def) først.
+  13 nye flervalgsoppgaver om temaet. Les gjerne [manualen](manual.html#xr-def) først.
 sections:
-  - title: Forelesning 11
+  - title: Oppgaver
     tasks:
       - prompt: |
-          In the lecture, XR (extended reality) was described as:
+          XR (extended reality) is best described as:
         options:
           - text: an umbrella term for immersive systems, including VR, AR and MR
             correct: true
@@ -50,7 +50,7 @@ sections:
             why: En HUD er ikke forankret i rommet.
 
       - prompt: |
-          What distinguishes AR from a wearable heads-up display (HUD) on smart glasses, according to the lecture?
+          What distinguishes AR from a wearable heads-up display (HUD) on smart glasses?
         options:
           - text: AR registers content in 3D space so it stays in place when you move; a HUD shows information in view but not anchored to the world.
             correct: true
@@ -63,7 +63,7 @@ sections:
             why: Forelesningen understreket forskjellen.
 
       - prompt: |
-          Which VR system, built by Ivan Sutherland in 1968, was described as an early head-mounted display ("the ultimate display")?
+          Which system, built by Ivan Sutherland in 1968, is regarded as one of the first head-mounted displays?
         options:
           - text: The Sword of Damocles
             correct: true
@@ -138,7 +138,7 @@ sections:
           - text: Room-scale walking
             why: Begrenset av rommet.
           - text: Redirected walking
-            why: Fra forelesning 6. Ikke en av de tre teknikkene her.
+            why: En teknikk for å få brukeren til å gå i sirkel. Ikke en av de tre vanlige locomotion-teknikkene.
 
       - prompt: |
           According to Slater (2003), what is the difference between immersion and presence?

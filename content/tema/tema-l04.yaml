@@ -1,14 +1,14 @@
 id: tema-l04
-title: "Forelesning 4: Research methods i HCI"
-short: "F4 · Research methods"
+title: "Research methods i HCI"
+short: "Research methods"
 kind: temasett
 topic: l04-metoder
 order: 4
 blurb: Utvalgsstrategier, kvalitative og kvantitative metoder, contextual inquiry, diary studies, tematisk analyse, statistikk. 13 nye oppgaver.
 note: |
-  13 nye flervalgsoppgaver om forelesning 4. H25 hadde fire scenariooppgaver herfra, så øv på å koble situasjon og metode. Les gjerne [manualen](manual.html#sampling) først.
+  13 nye flervalgsoppgaver om temaet. H25 hadde fire scenariooppgaver herfra, så øv på å koble situasjon og metode. Les gjerne [manualen](manual.html#sampling) først.
 sections:
-  - title: Forelesning 4
+  - title: Oppgaver
     tasks:
       - prompt: |
           A university wants to survey its students. It divides the population into faculties and then randomly selects students from each faculty. Which sampling method is this?
@@ -167,7 +167,7 @@ sections:
             why: Spørsmålet ber om en vurdering. Problemet er at det spør om to ting.
 
       - prompt: |
-          A researcher wants to scrape thousands of public forum posts about a health app for topic modelling. According to the lecture, what should they do first?
+          A researcher wants to scrape thousands of public forum posts about a health app for topic modelling. What should they do first?
         options:
           - text: Check GDPR, because data that seem publicly available can still be personal data.
             correct: true

@@ -1,7 +1,7 @@
 parts:
-  - title: "Forelesning 1 · Introduksjon: HCI og interaksjonsdesign"
+  - title: "Introduksjon: HCI og interaksjonsdesign"
     intro: |
-      18. august, Morten Fjeld. Bok: kap. 1.1–1.5, 1.7 og 2. **3 spørsmål** på eksamen. Grunnbegrepene her (usability, UX, designprinsipper, UCD) går igjen i nesten alle de andre forelesningene.
+      Bok: kap. 1.1–1.5, 1.7 og 2. **3 spørsmål** på eksamen. Grunnbegrepene her (usability, UX, designprinsipper, UCD) går igjen i nesten alle de andre forelesningene.
     sections:
       - id: hci-def
         title: Hva er HCI og interaksjonsdesign?
@@ -121,7 +121,7 @@ parts:
           - **Involvement:** involver brukerne gjennom hele prosessen.
           - **Empathy:** forstå brukernes behov, kontekst og utfordringer.
 
-          **Kravinnsamling** (mer i forelesning 3): personas, user stories og scenarios. Boktips fra forelesningen: *The Inmates are Running the Asylum* (Alan Cooper).
+          **Kravinnsamling** (se delen om krav): personas, user stories og scenarios. Boktips fra forelesningen: *The Inmates are Running the Asylum* (Alan Cooper).
 
           :::eksamen
           «Justify your design method(s)» har vært åpen oppgave tre år på rad. UCD og iterativ design er de mest naturlige metodene å navngi og begrunne. Se delen om åpne oppgaver.

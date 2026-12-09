@@ -464,3 +464,19 @@ kbd { font-family: ui-monospace, monospace; font-size: 0.75rem; background: #eef
 .callout.ord .callout-title { color: #1d4d4f; }
 [hidden] { display: none !important; }
 .exam-page textarea { font-family: var(--sans); font-size: 1rem; line-height: 1.55; }
+
+/* Studieradar: lenkene skal holde seg innenfor kortet */
+.radar { overflow: hidden; }
+.radar-row { grid-template-columns: minmax(160px, 1.7fr) minmax(60px, 2fr) 56px max-content; column-gap: 14px; padding: 4px 0; }
+.radar-row + .radar-row { border-top: 1px solid #f0f2f4; }
+.radar-name { min-width: 0; }
+.radar-go { display: flex; flex-wrap: wrap; gap: 2px 6px; justify-content: flex-end; white-space: nowrap; }
+.radar-go .sep { color: var(--muted); }
+@media (max-width: 760px) {
+  .radar-row { grid-template-columns: 1fr 56px; }
+  .radar-bar { grid-column: 1 / -1; order: 3; }
+  .radar-go { display: flex; grid-column: 1 / -1; order: 4; justify-content: flex-start; }
+}
+.radar-row { grid-template-columns: minmax(160px, 1.7fr) minmax(60px, 2fr) 70px 200px; }
+.radar-val { white-space: nowrap; }
+@media (max-width: 760px) { .radar-row { grid-template-columns: 1fr 70px; } }

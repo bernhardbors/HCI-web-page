@@ -1,7 +1,7 @@
 parts:
-  - title: "Forelesning 2 · User Experience (UX)"
+  - title: "User Experience (UX)"
     intro: |
-      25. august, Morten Fjeld. Bok: kap. 1.4, 1.7 og 2, pluss McCarthy & Wright (2004) og Hassenzahl (2008). **3 spørsmål** på eksamen. Kjernen er definisjonene av UX, Hassenzahls hedonisk/pragmatisk-skille og be/do/motor-goals.
+      Bok: kap. 1.4, 1.7 og 2, pluss McCarthy & Wright (2004) og Hassenzahl (2008). **3 spørsmål** på eksamen. Kjernen er definisjonene av UX, Hassenzahls hedonisk/pragmatisk-skille og be/do/motor-goals.
     sections:
       - id: experience
         title: Hva er en opplevelse?
@@ -35,7 +35,7 @@ parts:
           - **Preece et al. (2015):** «How a product behaves and is used by people in the real world.»
           - **Nielsen & Norman (2014):** «All aspects of the end user's interaction with the company, its services, and its products.»
           - **Rogers et al. (2023):** et viktig aspekt er kvaliteten på opplevelsen. Boka er mindre konkret (se 1.6 og Table 1.1 «UX aspects»).
-          - **Forelesning 1:** UX er hvor fornøyd systemet gjør hver besøkende. Evaluer hvordan brukerne føler om systemet: brukervennlighet, opplevd verdi, nytte og effektivitet. Er det behagelig? Gir det verdi? Er det lett å bruke? (Norman)
+          - **Introduksjonen:** UX er hvor fornøyd systemet gjør hver besøkende. Evaluer hvordan brukerne føler om systemet: brukervennlighet, opplevd verdi, nytte og effektivitet. Er det behagelig? Gir det verdi? Er det lett å bruke? (Norman)
 
           :::def Hassenzahls første UX-definisjon
           UX er «a **momentary, primarily evaluative feeling (good–bad)** while interacting with a product or service».

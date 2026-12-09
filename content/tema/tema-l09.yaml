@@ -1,167 +1,167 @@
 id: tema-l09
-title: "Forelesning 9: Eksempler på HCI-prosjekter"
-short: "F9 · HCI-prosjekter"
+title: "Eksempler på HCI-prosjekter: prototyper og evaluering"
+short: "HCI-prosjekter"
 kind: temasett
 topic: l09-prosjekter
 order: 9
-blurb: HaptiColor, RAMPARTS (multi-device rundt tabletops) og AI Eyes on the Road. Metoder, designvalg og funn. 12 nye oppgaver.
+blurb: Haptiske hjelpemidler, multi-device dataanalyse og en kulturstudie av AI-overvåking. Designvalg, eksperimentdesign og metoder. 12 nye oppgaver.
 note: |
-  12 nye flervalgsoppgaver om forelesning 9. Oppgavene handler om *hvordan* prosjektene er bygget opp og hvilke metoder de bruker, ikke om tallene. Les gjerne [manualen](manual.html#hapticolor) først.
+  12 nye flervalgsoppgaver om HCI-prosjektene (haptisk fargehjelpemiddel, multi-device dataanalyse rundt bord, survey om AI-overvåking i trafikken). Foreleser spør ikke om detaljer i eksemplene, men om begrepene de illustrerer, så oppgavene er scenarioer om designvalg og metoder. Les gjerne [manualen](manual.html#hapticolor) først.
 sections:
-  - title: Forelesning 9
+  - title: HCI-prosjekter
     tasks:
       - prompt: |
-          HaptiColor identified three colour tasks that are difficult for colour-blind people. "Is my shirt the same colour as my socks?" is an example of:
+          A colour-blind person wonders: "Is my shirt the same colour as my socks?" Which type of colour task is this?
         options:
-          - text: distinguishing colours
+          - text: Distinguishing colours, deciding whether two colours are different
             correct: true
-            why: Å avgjøre om to farger er forskjellige.
-          - text: recognizing colours
-            why: Recognizing er å vite at noe *er* rødt.
-          - text: comparing colours
-            why: Comparing er å vurdere hvilken farge som er *nærmest* en annen.
-          - text: perceiving brightness
-            why: Ikke en av de tre oppgavene.
+            why: Å avgjøre om to farger er like eller forskjellige.
+          - text: Recognizing colours, identifying which colour something is
+            why: Recognizing er å vite at noe *er* rødt eller grønt.
+          - text: Comparing colours, judging which colour is closest to another
+            why: Comparing er å vurdere hvilken farge som er nærmest en annen.
+          - text: Perceiving contrast, judging how bright one colour is
+            why: Ikke en av de tre fargeoppgavene.
 
       - prompt: |
-          Why did the HaptiColor team choose haptic feedback in a wristband rather than recoloring images on a phone screen?
+          A team designing an everyday colour aid compares three modalities: visual (recoloring on a screen), auditory (spoken colour names) and haptic (vibrations on the body). Why might the haptic modality be preferred?
         options:
-          - text: Existing visual aids require looking at a display; a wearable haptic aid can be used in everyday life without looking at a screen.
+          - text: It is private and non-intrusive, and works without looking at a screen or disturbing others.
             correct: true
-            why: Et av designmålene var bruk i hverdagen uten å se på en skjerm.
-          - text: "Haptic feedback is cheaper than screens, and cost was the most important design goal."
-            why: Ikke hovedgrunnen.
-          - text: "Colour-blind people cannot see colours on screens, so recoloring apps do not work at all."
-            why: Feil.
-          - text: "Wristbands can display more colours than screens, so they are better for recognizing colours."
-            why: Feil.
+            why: Krav til hverdagshjelpemidler var convenient, non-intrusive, private og familiar.
+          - text: It can show more colours at the same time than a screen, so it is faster than visual aids.
+            why: Haptisk kanal har lav båndbredde. Fordelen er at man slipper å se.
+          - text: It is the only modality colour-blind users can perceive reliably in everyday situations.
+            why: Fargeblinde ser og hører fint. Poenget er bekvemmelighet og personvern.
+          - text: Spoken colour names are always more accurate than haptic feedback, but they are too expensive.
+            why: Kostnad er ikke argumentet. Lyd kan forstyrre andre og er ikke privat.
 
       - prompt: |
-          HaptiColor's design challenges included three choices. Which set is correct?
+          The same team must choose a form factor for the haptic aid: gloves, a ring or a wristband. Which consideration supports choosing a wristband?
         options:
-          - text: Colour representation, modality, and form factor
+          - text: It fits with existing wearable devices such as smartwatches and leaves the hands free.
             correct: true
-            why: Fargehjul, haptisk modalitet og armbånd.
-          - text: Programming language, price, and battery
-            why: Ikke designutfordringene fra forelesningen.
-          - text: Sampling, interviews, and surveys
-            why: Metoder, ikke designutfordringer.
-          - text: Font, colour palette, and layout
-            why: Visuelt design.
+            why: Et designmål var å passe med eksisterende wearables på markedet.
+          - text: It gives the highest possible resolution, since the wrist can distinguish twelve motors.
+            why: Brukerne skilte pålitelig bare noen få motorer rundt håndleddet.
+          - text: It covers the fingertips, which have the highest vibrotactile sensitivity on the body.
+            why: Det gjelder hansker, ikke armbånd.
+          - text: It is invisible to the user, so they do not notice that they are wearing it.
+            why: Poenget er at det er praktisk og diskret, ikke usynlig.
 
       - prompt: |
-          The first HaptiColor experiment (RQ1) asked how many vibration motors can be placed around the wrist without losing recognition accuracy. What was found?
+          Before building the full aid, the team runs an experiment in which participants report which of several vibration motors around their wrist is active. Accuracy drops as more motors are added. How should this result be used in the design?
         options:
-          - text: Users could reliably identify the position of up to about four motors.
+          - text: Use only as many motors as users can reliably tell apart, and encode other values in another way.
             correct: true
-            why: Rundt 88 % presisjon med 4 motorer. Flere motorer ga lavere presisjon.
-          - text: "Users could identify the position of all twelve motors with high accuracy."
-            why: Presisjonen falt med flere motorer.
-          - text: "One motor with different intensities was enough to encode all colours."
-            why: Feil.
-          - text: "The number of motors did not affect accuracy, so twelve motors were used."
-            why: Det gjorde det.
+            why: Bygg designet på det brukerne faktisk kan oppfatte. Verdiene mellom motorene interpoleres.
+          - text: Add even more motors, since a higher resolution will eventually improve accuracy.
+            why: Flere motorer ga lavere presisjon.
+          - text: Ignore the result, because experiments with single motors say nothing about the final design.
+            why: Resultatet er nettopp grunnlaget for designvalget.
+          - text: Replace the experiment with a survey asking users how many motors they would like.
+            why: Holdninger erstatter ikke målt persepsjon.
 
       - prompt: |
-          In HaptiColor's second experiment (interpolating values between two motors), which result was reported?
+          A haptic-aid project answered three research questions with three successive experiments: perception of motor positions, encoding values between motors, and finally colour tasks with colour-blind users. What does this structure illustrate?
         options:
-          - text: Sequential vibrations were more accurate and faster than simultaneous ones, and the duration dimension gave the highest accuracy.
+          - text: User needs lead to design goals and research questions, answered step by step by experiments that build on each other.
             correct: true
-            why: Funnet fra eksperiment 2.
-          - text: "Simultaneous vibrations were more accurate than sequential ones, and intensity gave the highest accuracy."
-            why: Motsatt.
-          - text: "Intensity was the only dimension users could perceive, so duration and pulses were dropped."
-            why: Varighet ga høyest presisjon.
-          - text: "Interpolation was impossible, so a separate motor was needed for every colour."
-            why: Det lyktes.
+            why: Problem → designmål → forskningsspørsmål → eksperimenter → evaluering med målgruppen.
+          - text: The final prototype is built first, and the research questions are formulated after the user test.
+            why: Forskningsspørsmålene styrte eksperimentene.
+          - text: Controlled experiments are only useful when no prototype exists, so qualitative methods replace them later.
+            why: Alle tre stegene brukte kontrollerte eksperimenter.
+          - text: One large experiment should answer all research questions at the same time to save participants.
+            why: Hvert eksperiment bygget på det forrige.
 
       - prompt: |
-          What does the structure of the HaptiColor project illustrate about HCI research?
-        options:
-          - text: User needs lead to design goals and research questions, which are answered by a series of controlled experiments, ending with evaluation with the target group.
-            correct: true
-            why: Problem → designmål → RQ → eksperimenter → evaluering.
-          - text: "The prototype is built first from the technology, and users are only asked at the very end whether they like it."
-            why: Prosjektet startet med brukernes problemer.
-          - text: "HCI research mainly relies on qualitative interviews, so controlled experiments are not needed."
-            why: HaptiColor brukte kontrollerte eksperimenter.
-          - text: "One large experiment is always enough to answer all research questions at once."
-            why: Tre eksperimenter, som bygget på hverandre.
-
-      - prompt: |
-          In the multi-device tabletop work (RAMPARTS), what is "location-based data"?
+          Researchers want ordinary citizens to explore data such as commuting patterns or food sales on the phones and tablets they already carry, in a café or at a meeting. What is meant by "location-based data" in this context?
         options:
           - text: Unstructured data connected to specific places, relevant for the context of interaction
             correct: true
-            why: Definisjonen fra forelesningen.
-          - text: "Data stored on a single tabletop computer and shared between users"
-            why: Feil.
-          - text: "GPS coordinates collected by phones, without any other content"
+            why: «Data relevant for the context of interaction.»
+          - text: Data that are stored on a single shared device placed in the room where people meet
+            why: Handler om hvor data er lagret, ikke hva de beskriver.
+          - text: The GPS coordinates of the users' own devices, collected without any other content
             why: For snevert.
-          - text: "Data that are too large to be visualised on mobile devices"
+          - text: Data that can only be analysed by experts with highly technical statistical methods
+            why: Motsatt. Målet er å gi vanlige borgere tilgang.
+
+      - prompt: |
+          In a multi-device setup, a phone placed next to a tablet acts as a magnifying lens: moving the phone along the tablet shows details of the part of a chart it is next to. Which interaction principle does this rely on?
+        options:
+          - text: Spatially aware devices, where the position of one device relative to another is used as input
+            correct: true
+            why: Romlig sporing av enhetene brukes til å utforske visualiseringen.
+          - text: Voice input, where users describe which part of the chart they want to see
+            why: Ingen stemmeinput.
+          - text: Command-line interaction, where users type the coordinates of the part they want to see
+            why: Ingen kommandoer.
+          - text: Responding, where the system decides on its own which details to show
+            why: Det er brukeren som flytter enheten.
+
+      - prompt: |
+          The sensors needed for phones to know their exact position relative to a tablet were not yet available in consumer devices, so researchers emulated them with an external tracking system. Why is this a reasonable research approach?
+        options:
+          - text: It lets researchers study interaction techniques for future technology before it exists, much like Wizard of Oz.
+            correct: true
+            why: Emulering gjør det mulig å utforske fremtidige interaksjonsmønstre nå.
+          - text: It removes the need to test the techniques with users, since the tracking system is exact.
+            why: Brukertester trengs fortsatt.
+          - text: It guarantees that the final consumer product will work exactly like the prototype.
+            why: Ingen garanti. Det er en prototype.
+          - text: It is required because tablets cannot run visualisation software on their own.
             why: Feil.
 
       - prompt: |
-          What did the RAMPARTS studies find when comparing the multi-device interface with paper for collaborative analysis?
+          A study compares a multi-device interface with paper for a collaborative analysis task. It finds faster task completion with the devices and no difference in NASA-TLX scores. How should the NASA-TLX result be interpreted?
         options:
-          - text: Faster task completion, fewer notes moved, and no impact on workload
+          - text: The new interface did not increase perceived workload compared with paper.
             correct: true
-            why: De empiriske funnene som ble presentert.
-          - text: "Paper was faster, but the multi-device interface caused less workload"
-            why: Motsatt.
-          - text: "Slower task completion, but more notes moved and lower workload"
-            why: Feil.
-          - text: "Faster task completion, but much higher workload"
-            why: Ingen effekt på arbeidsbelastning.
+            why: Ingen forskjell i NASA-TLX betyr ingen forskjell i opplevd arbeidsbelastning.
+          - text: The new interface was perceived as much more demanding than paper.
+            why: Da ville NASA-TLX vist en forskjell.
+          - text: Participants did not complete the task with either interface.
+            why: NASA-TLX sier ikke noe om fullføring.
+          - text: The new interface was more usable, since NASA-TLX measures usability.
+            why: NASA-TLX måler arbeidsbelastning, ikke usability (det gjør f.eks. SUS).
 
       - prompt: |
-          The RAMPARTS researchers "emulated embedded spatial sensors" when building their prototypes. Why?
+          A survey compares how people in China, Europe and the USA perceive three types of traffic surveillance: human operators, AI detection, and AI with public shaming. Each participant rates all three types. Which design is this?
         options:
-          - text: To prepare for new technology that was not yet available in consumer devices
+          - text: A mixed design, with region as a between-subjects factor and surveillance type as a within-subjects factor
             correct: true
-            why: Emulering gjør det mulig å studere fremtidige interaksjonsmønstre nå, slik Wizard of Oz gjør.
-          - text: "Because real sensors would make the study too expensive to run"
-            why: Feil.
-          - text: "To avoid testing with users until the final product is ready"
-            why: Feil.
-          - text: "Because tabletops cannot track phones placed on their surface"
-            why: Feil.
+            why: Region kan ikke manipuleres (between), og alle vurderer alle typene (within).
+          - text: A fully between-subjects design, since every participant belongs to only one region
+            why: Overvåkingstypen er within.
+          - text: A fully within-subjects design, since every participant rates all surveillance types
+            why: Region er between.
+          - text: A single-factor A/B test comparing AI surveillance with human operators
+            why: To faktorer, og ingen live A/B-test.
 
       - prompt: |
-          The "AI Eyes on the Road" study used Region (China, Europe, USA) and Surveillance mode (three modes, rated by every participant). Which design is this?
+          In the same survey, every participant rates all three surveillance types. Why should the order of the three types be counterbalanced across participants?
         options:
-          - text: A mixed 3 × 3 factorial design with region between-subjects and mode within-subjects
+          - text: To avoid order effects, where earlier scenarios influence how later scenarios are rated
             correct: true
-            why: Region kan ikke manipuleres (between), og alle vurderte alle moduser (within).
-          - text: "A fully between-subjects design with nine separate groups"
-            why: Modus var within.
-          - text: "A fully within-subjects design where every participant saw all regions"
-            why: Region var between.
-          - text: "A single-factor A/B test comparing AI with conventional surveillance"
-            why: To faktorer, og ikke en live A/B-test.
-
-      - prompt: |
-          Why was the order of the surveillance modes counterbalanced across participants in the AI traffic-surveillance survey?
-        options:
-          - text: To avoid order effects, since each participant rated all three modes (within-subjects)
-            correct: true
-            why: Motbalansering hindrer at rekkefølgen påvirker resultatene.
-          - text: "To increase the number of valid responses in each region"
+            why: Motbalansering motvirker rekkefølge- og læringseffekter i within-design.
+          - text: To increase the number of valid responses collected in each region
             why: Påvirker ikke antallet.
-          - text: "Because the survey was available in both English and Chinese"
-            why: Ikke grunnen.
-          - text: "To make the survey shorter, since each participant only rated one mode"
-            why: Ikke grunnen.
+          - text: To make sure that each participant only needs to rate one of the scenarios
+            why: Alle vurderer alle.
+          - text: To translate the survey correctly into several languages
+            why: Ikke relevant.
 
       - prompt: |
-          Which finding was reported across all three regions in the AI traffic-surveillance study?
+          The survey uses short picture-and-text scenarios (vignettes) and Likert scales to measure perceived risk and acceptance. What is an important limitation of this method?
         options:
-          - text: AI with public shaming was the least accepted and highest-risk mode.
+          - text: It measures attitudes, what people say they think, rather than how they actually behave
             correct: true
-            why: Public shaming var minst akseptert overalt.
-          - text: AI-enhanced surveillance was rated as more capable than conventional surveillance everywhere.
-            why: Europeere og amerikanere vurderte AI som *mindre* kapabel.
-          - text: Culture had no influence on acceptance.
-            why: Kinesiske deltakere var mer positive til AI-modusene.
-          - text: Conventional surveillance was rejected in all regions.
-            why: Konvensjonell overvåking ble vurdert likt i alle regioner.
+            why: Survey med vignetter er attitudinal, ikke behavioral.
+          - text: It cannot be analysed statistically because Likert scales give qualitative data
+            why: Likert-data analyseres statistisk.
+          - text: It requires participants to be observed in their natural environment for weeks
+            why: Det beskriver feltstudier og diary studies.
+          - text: It can only be used with very small samples of fewer than ten participants
+            why: Surveys brukes nettopp for store utvalg.

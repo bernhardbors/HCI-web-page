@@ -49,7 +49,7 @@ parts:
           :::
 
           :::ide
-          Samme designlogikk som i HaptiColor (forelesning 9): finn ut hva brukerne *pålitelig* kan oppfatte (eksperiment), og bygg kodingen på det.
+          Samme designlogikk som i HaptiColor (se HCI-prosjektene): finn ut hva brukerne *pålitelig* kan oppfatte (eksperiment), og bygg kodingen på det.
           :::
 
       - id: recommender
@@ -76,4 +76,4 @@ parts:
         body: |
           **HWI** (H23 Q17): forskningsfeltet som støtter kunnskapsarbeidere ved å gjøre **hele arbeidsrommet interaktivt**. Det gjelder det fysiske eller virtuelle rommet (kontorer, laboratorier) og **alle komponentene** i det: stoler, bord, vegger, gulv, lys og luft.
 
-          **Konseptuell forskjell fra tradisjonell HCI:** HCI handler vanligvis om interaksjonen mellom én bruker og én datamaskin eller ett grensesnitt. I HWI er **rommet selv** grensesnittet. Interaksjonen omfatter kroppen og omgivelsene, flere personer og både digitale og ikke-digitale objekter, og rommet kan tilpasse seg aktiviteten. Se WaddleWalls (forelesning 5), der robotiske skillevegger omorganiserer kontoret.
+          **Konseptuell forskjell fra tradisjonell HCI:** HCI handler vanligvis om interaksjonen mellom én bruker og én datamaskin eller ett grensesnitt. I HWI er **rommet selv** grensesnittet. Interaksjonen omfatter kroppen og omgivelsene, flere personer og både digitale og ikke-digitale objekter, og rommet kan tilpasse seg aktiviteten. Se WaddleWalls (se tangibles og interaktive rom), der robotiske skillevegger omorganiserer kontoret.

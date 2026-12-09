@@ -1,14 +1,14 @@
 id: tema-l07
-title: "Forelesning 7: Evaluering og empiriske metoder"
-short: "F7 · Evaluering"
+title: "Evaluering og empiriske metoder"
+short: "Evaluering"
 kind: temasett
 topic: l07-evaluering
 order: 7
 blurb: Cognitive walkthrough, Nielsens heuristikker, lab vs. felt, variabler, within/between, think aloud, NASA-TLX, PAD og AttrakDiff. 15 nye oppgaver.
 note: |
-  15 nye flervalgsoppgaver om forelesning 7, temaet som har gitt flest eksamensspørsmål. Les gjerne [manualen](manual.html#eval-goals) først.
+  15 nye flervalgsoppgaver om temaet, temaet som har gitt flest eksamensspørsmål. Les gjerne [manualen](manual.html#eval-goals) først.
 sections:
-  - title: Forelesning 7
+  - title: Oppgaver
     tasks:
       - prompt: |
           In a cognitive walkthrough, what is the second of the four questions asked for each action?
@@ -76,7 +76,7 @@ sections:
             why: Handler om å angre og avbryte.
 
       - prompt: |
-          According to the lecture, which is an advantage of laboratory studies?
+          Which is an advantage of laboratory studies?
         options:
           - text: Specialist equipment is available and the environment is uninterrupted.
             correct: true
@@ -115,7 +115,7 @@ sections:
             why: Ikke en nullhypotese.
 
       - prompt: |
-          Which statement about parametric and non-parametric tests is correct according to the lecture?
+          Which statement about parametric and non-parametric tests is correct?
         options:
           - text: Parametric tests assume a normal distribution and are powerful; non-parametric tests do not assume normality, are less powerful but more reliable.
             correct: true

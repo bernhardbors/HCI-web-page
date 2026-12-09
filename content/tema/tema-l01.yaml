@@ -1,14 +1,14 @@
 id: tema-l01
-title: "Forelesning 1: Introduksjon til HCI og interaksjonsdesign"
-short: "F1 · Introduksjon"
+title: "Introduksjon til HCI og interaksjonsdesign"
+short: "Introduksjon"
 kind: temasett
 topic: l01-intro
 order: 1
 blurb: HCI- og IxD-definisjoner, usability goals, Normans prinsipper, affordances og UCD. 12 nye oppgaver.
 note: |
-  12 nye flervalgsoppgaver om forelesning 1, i samme stil som eksamen. Les gjerne [manualen](manual.html#hci-def) først. Oppgaver fra tidligere eksamener om samme tema kommer til slutt.
+  12 nye flervalgsoppgaver om temaet, i samme stil som eksamen. Les gjerne [manualen](manual.html#hci-def) først. Oppgaver fra tidligere eksamener om samme tema kommer til slutt.
 sections:
-  - title: Forelesning 1
+  - title: Oppgaver
     tasks:
       - prompt: |
           According to ACM SIGCHI (1992), Human-Computer Interaction is a discipline concerned with:
@@ -63,7 +63,7 @@ sections:
             why: En constraint hindrer bevisst en handling, den later ikke som om handlingen finnes.
 
       - prompt: |
-          The "Slide Show" button in PowerPoint is placed in the bottom right corner where many users never notice it. In the lecture, this was given as an example of:
+          The "Slide Show" button in PowerPoint is placed in the bottom right corner where many users never notice it. This is an example of:
         options:
           - text: a hidden affordance
             correct: true
@@ -115,7 +115,7 @@ sections:
             why: Effectiveness handler om hvorvidt målet nås.
 
       - prompt: |
-          Which statement best describes User-Centered Design (UCD) as presented in the lecture?
+          Which statement best describes User-Centered Design (UCD)?
         options:
           - text: An approach that focuses on users in each phase of the design process, with early user and task analysis and user involvement in design and testing.
             correct: true
@@ -128,7 +128,7 @@ sections:
             why: UCD handler om brukernes behov, oppgaver og kontekst.
 
       - prompt: |
-          Which set lists the four UCD principles presented in the lecture?
+          Which set lists four core principles of User-Centered Design?
         options:
           - text: Focus on users, iterative process, involvement, empathy
             correct: true
@@ -141,7 +141,7 @@ sections:
             why: Det er fasene i Double Diamond.
 
       - prompt: |
-          In the design cycle presented in lecture 1, which step comes directly after "Ideate"?
+          A design team has just brainstormed a wide range of possible solutions to a problem. In an iterative design cycle, what is the next step?
         options:
           - text: Design (sketch and prototype)
             correct: true
@@ -154,7 +154,7 @@ sections:
             why: Ikke et steg i modellen fra forelesningen.
 
       - prompt: |
-          Many "innovative" products were envisioned and prototyped decades ago. Which system from 1962, by Ivan Sutherland, was shown as an early example?
+          Many "innovative" products were envisioned and prototyped decades ago. Which early interactive graphics system from 1962 by Ivan Sutherland is often cited as an example?
         options:
           - text: Sketchpad
             correct: true

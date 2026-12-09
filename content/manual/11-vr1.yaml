@@ -1,7 +1,7 @@
 parts:
-  - title: "Forelesning 11 · VR/AR 1: immersive systemer"
+  - title: "VR/AR 1: immersive systemer"
     intro: |
-      27. oktober, Sérgio Galvão Roxo. **2 spørsmål** på eksamen. H25 spurte om VR-form factor (CAVE) og om *augmented virtuality*. Sentralt: XR-begrepene, reality–virtuality-kontinuumet, form factors, tracking, DoF, input og locomotion, og presence/immersion/embodiment.
+      **2 spørsmål** på eksamen. H25 spurte om VR-form factor (CAVE) og om *augmented virtuality*. Sentralt: XR-begrepene, reality–virtuality-kontinuumet, form factors, tracking, DoF, input og locomotion, og presence/immersion/embodiment.
     sections:
       - id: xr-def
         title: XR, VR, AR og MR
@@ -24,7 +24,7 @@ parts:
           - En teknologi i nye og immersive medier som gir brukeren mulighet for **immersjon og/eller interaksjon i simulerte virtuelle miljøer** (Roxo, 2023).
           - En kategori ut fra hvordan informasjon vises (Milgram & Kishino, 1994): **full okklusjon av det virkelige rommet** med et **head-mounted display (HMD)**.
           - «A window into the virtual world» (Zhang & Carroll, 2024).
-          - Boka/forelesning 6: «The illusion of participation in a synthetic environment rather than external observation of such an environment» (Stone, 1993).
+          - Boka (kap. 7): «The illusion of participation in a synthetic environment rather than external observation of such an environment» (Stone, 1993).
           :::
 
           :::def AR-applikasjon (H22/H23)

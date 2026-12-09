@@ -13,7 +13,7 @@ sections:
       - label: "1 · Introduction: HCI"
         topics: [l01-intro]
         prompt: |
-          According to the first lecture, which of the following is NOT listed as something HCI is about?
+          Which of the following is NOT a central concern of HCI?
         options:
           - text: Writing the most efficient database queries
             correct: true
@@ -28,7 +28,7 @@ sections:
       - label: "2 · Introduction: Affordance"
         topics: [l01-intro]
         prompt: |
-          According to the lecture, affordances can depend on:
+          The affordances a user perceives in an object can depend on:
         options:
           - text: the user's experience, knowledge and culture
             correct: true
@@ -73,7 +73,7 @@ sections:
       - label: "5 · UX: Designing UX"
         topics: [l02-ux]
         prompt: |
-          When designing for an experience, the lecture recommended starting the process by asking:
+          According to Hassenzahl, when designing for an experience, which question should the design process start with?
         options:
           - text: "\"Why?\", to situate ideas around the be-goals, then what, then how"
             correct: true
@@ -235,25 +235,25 @@ sections:
           - text: Content analysis
             why: Tekstanalyse.
 
-      - label: "16 · HCI projects: HaptiColor RQs"
+      - label: "16 · HCI projects: Haptic encoding"
         topics: [l09-prosjekter]
         prompt: |
-          Why did the HaptiColor team need to "interpolate" values between vibration motors (RQ2)?
+          A haptic wristband must represent 12 points on a colour wheel, but users can only reliably feel the position of a few vibration motors around the wrist. The team therefore uses three motors. How can the system still represent all 12 points?
         options:
-          - text: There were fewer motors than colours to represent, so positions between motors had to be encoded.
+          - text: By interpolating between neighbouring motors, varying vibration properties such as duration and playing them in sequence.
             correct: true
-            why: 3 motorer skulle representere 12 punkter på et fargehjul.
-          - text: "The motors were too strong to be felt separately when placed close together."
-            why: Feil.
-          - text: "Users preferred sound over vibration, so fewer motors had to be used."
-            why: Feil.
-          - text: "To save battery, since every extra motor reduced the wristband's lifetime."
-            why: Ikke hovedgrunnen.
+            why: Verdier mellom motorene kodes med vibrasjonsdimensjoner og rekkefølge. Sekvensielle vibrasjoner og varighet fungerte best.
+          - text: By placing twelve motors close together, since users can always tell nearby motors apart on the wrist.
+            why: Presisjonen faller når motorene står tett. Derfor trengs interpolering.
+          - text: By using one motor and changing only its intensity, since intensity is the dimension users perceive best.
+            why: Intensitet alene er vanskelig å skille i mange nivåer.
+          - text: By playing all three motors at the same time with equal strength for every colour.
+            why: Da blir alle fargene like. Samtidige vibrasjoner var dessuten mindre presise enn sekvensielle.
 
       - label: "17 · HCI projects: Sensemaking"
         topics: [l09-prosjekter]
         prompt: |
-          The multi-device tabletop research argued that portable devices could let ordinary citizens explore location-based data. Why was this seen as important?
+          Researchers argue that combining phones and tablets in ad hoc settings (a café, an office, a camp) could let ordinary citizens explore location-based data, instead of relying on experts with statistical tools. Why is this seen as important?
         options:
           - text: It can change how people learn about and participate in civic life through data-driven conversations.
             correct: true
@@ -268,7 +268,7 @@ sections:
       - label: "18 · HCI projects: Survey quality"
         topics: [l09-prosjekter]
         prompt: |
-          In the AI traffic-surveillance survey, 720 responses were collected but only 601 were analysed. What does this illustrate?
+          In an online survey study, 720 responses were collected, but only 601 were included in the analysis. Which step of quantitative analysis most likely explains this?
         options:
           - text: Data cleaning, where incomplete, out-of-region and careless responses are excluded
             correct: true
@@ -328,7 +328,7 @@ sections:
       - label: "22 · Cognition: Distinctiveness"
         topics: [l12-kognisjon]
         prompt: |
-          An app has two menu items called "Load" and "Upload" that do very different things, and users often confuse them. Which UI guideline from the lecture is violated?
+          An app has two menu items called "Load" and "Upload" that do very different things, and users often confuse them. Which UI design guideline is violated?
         options:
           - text: Distinctiveness, avoiding similar concepts and terms
             correct: true
@@ -343,7 +343,7 @@ sections:
       - label: "23 · VR/AR in use: Prisons"
         topics: [l14-vr2]
         prompt: |
-          The lecture discussed VR headsets used by people in solitary confinement in California prisons. Which critical point was raised?
+          Some prisons give VR headsets to people in solitary confinement, for example to practise everyday routines, and report positive results. Which critical point is most relevant?
         options:
           - text: Results seemed positive, but the discriminatory reality people return to stays the same.
             correct: true
@@ -358,7 +358,7 @@ sections:
       - label: "24 · VR/AR in use: Reality of experiences"
         topics: [l14-vr2]
         prompt: |
-          In the debate about whether what happens in VR is "real", the lecture's conclusion (with Chalmers, 2022) was that:
+          Philosopher David Chalmers (2022) argues that virtual experiences are real experiences. What follows from this view?
         options:
           - text: if the experience is real, so are its consequences
             correct: true

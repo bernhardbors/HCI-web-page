@@ -119,12 +119,12 @@ function renderDist(topics, index) {
   if (!el) return;
   const lect = topics.filter((t) => t.lecture);
   const sets = index.filter((e) => e.kind === "temasett");
-  el.innerHTML = `<div class="table-wrap"><table class="md dist"><thead><tr><th>Forelesning</th><th>Tema</th><th>Spørsmål</th><th></th></tr></thead><tbody>${lect
+  el.innerHTML = `<div class="table-wrap"><table class="md dist"><thead><tr><th>Tema</th><th>Spørsmål</th><th></th></tr></thead><tbody>${lect
     .map((t) => {
       const set = sets.find((s) => s.topic === t.id);
-      return `<tr><td>${esc(t.lecture)}</td><td>${esc(t.name)}</td><td class="num">${t.freq}</td><td class="go">${t.manual ? `<a href="manual.html#${t.manual}">Les</a>` : ""}${set ? ` · <a href="eksamen.html?id=${set.id}&modus=ovelse">Øv</a>` : ""}</td></tr>`;
+      return `<tr><td>${esc(t.name)}</td><td class="num">${t.freq}</td><td class="go">${t.manual ? `<a href="manual.html#${t.manual}">Les</a>` : ""}${set ? ` · <a href="eksamen.html?id=${set.id}&modus=ovelse">Øv</a>` : ""}</td></tr>`;
     })
-    .join("")}<tr class="sum"><td></td><td>Totalt (24 flervalg + 3 åpne)</td><td class="num">${lect.reduce((s, t) => s + t.freq, 0)}</td><td></td></tr></tbody></table></div>`;
+    .join("")}<tr class="sum"><td>Totalt (24 flervalg + 3 åpne)</td><td class="num">${lect.reduce((s, t) => s + t.freq, 0)}</td><td></td></tr></tbody></table></div>`;
 }
 
 function renderRadar(runs, topics, index, manual, flash) {
@@ -174,7 +174,11 @@ function renderRadar(runs, topics, index, manual, flash) {
           <div class="radar-name">${esc(r.name)}<span class="freq" title="Antall spørsmål fra temaet på eksamen (Exam Contents)">${"●".repeat(r.freq)}${"○".repeat(Math.max(0, 3 - r.freq))} ${r.freq} spm.</span></div>
           <div class="radar-bar"><span style="width:${r.p ?? 0}%"></span></div>
           <div class="radar-val">${r.p === null ? "ikke øvd" : r.p + " %"}</div>
-          <div class="radar-go">${r.manual ? `<a href="manual.html#${r.manual}" title="Lest ${r.nRead} av ${r.nSecs} manualseksjoner om temaet">${r.nSecs && r.nRead === r.nSecs ? "✓ " : ""}Les ${r.nRead}/${r.nSecs}</a>` : ""}${set ? ` · <a href="eksamen.html?id=${set.id}&modus=ovelse">Øv</a>` : ""}${flashByTopic[r.id] ? ` · <a href="flashcards.html?deck=${r.id}" title="Flashcards du kan">Kort ${flashByTopic[r.id].known}/${flashByTopic[r.id].n}</a>` : ""}</div>
+          <div class="radar-go">${[
+            r.manual ? `<a href="manual.html#${r.manual}" title="Lest ${r.nRead} av ${r.nSecs} manualseksjoner om temaet">${r.nSecs && r.nRead === r.nSecs ? "✓ " : ""}Les ${r.nRead}/${r.nSecs}</a>` : "",
+            set ? `<a href="eksamen.html?id=${set.id}&modus=ovelse">Øv</a>` : "",
+            flashByTopic[r.id] ? `<a href="flashcards.html?deck=${r.id}" title="Flashcards du kan">Kort ${flashByTopic[r.id].known}/${flashByTopic[r.id].n}</a>` : "",
+          ].filter(Boolean).join('<span class="sep">·</span>')}</div>
         </div>`;
       })
       .join("")}</div>`;

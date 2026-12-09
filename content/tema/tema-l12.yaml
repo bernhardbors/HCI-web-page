@@ -1,14 +1,14 @@
 id: tema-l12
-title: "Forelesning 12: Kognitive aspekter"
-short: "F12 · Kognisjon"
+title: "Kognitive aspekter"
+short: "Kognisjon"
 kind: temasett
 topic: l12-kognisjon
 order: 12
 blurb: Persepsjon, Gestaltlover, farger, perifert syn, minne, oppmerksomhet, recognition vs. recall og gulf of execution. 14 nye oppgaver.
 note: |
-  14 nye flervalgsoppgaver om forelesning 12, i samme scenariostil som H25. Les gjerne [manualen](manual.html#perception-bias) først.
+  14 nye flervalgsoppgaver om temaet, i samme scenariostil som H25. Les gjerne [manualen](manual.html#perception-bias) først.
 sections:
-  - title: Forelesning 12
+  - title: Oppgaver
     tasks:
       - prompt: |
           After reading BATH – SHOWER – SHAMPOO, people complete "SO_P" as "SOAP". After BREAD – JUICE – MEAT they write "SOUP". This phenomenon is called:
@@ -76,7 +76,7 @@ sections:
             why: Ikke relevant.
 
       - prompt: |
-          According to the lecture, approximately how many unrelated items can short-term memory hold at once?
+          Approximately how many unrelated items can short-term memory hold at once, according to recent research?
         options:
           - text: About 4
             correct: true
@@ -154,7 +154,7 @@ sections:
             why: "Problemet er at advarselen ikke blir *sett*, ikke at den glemmes."
 
       - prompt: |
-          Which statement about colour perception is correct according to the lecture?
+          Which statement about colour perception is correct?
         options:
           - text: Our vision is optimised for contrast rather than absolute brightness; pale colours, small patches and patches far apart are harder to distinguish.
             correct: true
@@ -180,7 +180,7 @@ sections:
             why: Et statistisk begrep.
 
       - prompt: |
-          A file upload takes about 30 seconds. Which UI solution best follows the lecture's guidance on time and responsiveness?
+          A file upload takes about 30 seconds. Which UI solution best supports responsiveness?
         options:
           - text: Show a progress indicator with an estimate such as "15 seconds left".
             correct: true

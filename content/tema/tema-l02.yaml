@@ -1,14 +1,14 @@
 id: tema-l02
-title: "Forelesning 2: User Experience (UX)"
-short: "F2 · User Experience"
+title: "User Experience (UX)"
+short: "User Experience"
 kind: temasett
 topic: l02-ux
 order: 2
 blurb: UX-definisjoner (ISO, Hassenzahl), hedonisk og pragmatisk kvalitet, be/do/motor-goals, double diamond. 12 nye oppgaver.
 note: |
-  12 nye flervalgsoppgaver om forelesning 2. Les gjerne [manualen](manual.html#experience) først.
+  12 nye flervalgsoppgaver om temaet. Les gjerne [manualen](manual.html#experience) først.
 sections:
-  - title: Forelesning 2
+  - title: Oppgaver
     tasks:
       - prompt: |
           ISO 9241-210 defines user experience as:
@@ -115,7 +115,7 @@ sections:
             why: En usability-kvalitet, ikke et psykologisk behov.
 
       - prompt: |
-          The lecture asked: "Can you design a user experience?" What was the answer?
+          Can a designer design a user experience directly? Which answer best reflects UX theory?
         options:
           - text: No, because UX also depends on the user and the context, which you cannot design, but understanding them helps you design for UX.
             correct: true

@@ -157,7 +157,7 @@ sections:
         words: 150
         topics: [aapne, l11-vr1, l14-vr2]
         prompt: |
-          A history museum wants an XR experience about a Viking settlement. Would you recommend AR or VR? Justify your answer using concepts from the lectures (e.g. presence, immersion, comfort, accessibility) and give a concrete example of the experience. (max 150 words)
+          A history museum wants an XR experience about a Viking settlement. Would you recommend AR or VR? Justify your answer using HCI concepts (e.g. presence, immersion, comfort, accessibility) and give a concrete example of the experience. (max 150 words)
         solution: |
           I would recommend **VR**, possibly with a short AR element. The goal is to make visitors feel *present* in a place that no longer exists. Full occlusion in an HMD supports **place illusion**, and realistic events such as villagers reacting to you support **plausibility illusion**. AR can only add objects to the museum hall.
 
@@ -176,7 +176,7 @@ sections:
         words: 150
         topics: [aapne, l14-vr2]
         prompt: |
-          An NGO wants a VR documentary that lets users experience life in a refugee camp from a first-person perspective, to increase empathy and donations. Discuss two ethical concerns from the lectures and how designers could address them. (max 150 words)
+          An NGO wants a VR documentary that lets users experience life in a refugee camp from a first-person perspective, to increase empathy and donations. Discuss two ethical concerns and how designers could address them. (max 150 words)
         solution: |
           **1. Psychological harm and consent.** Strong **presence** means users can respond as if the situation were real, which can cause distress. Following **non-maleficence** and **informed consent**, designers should brief users about the content beforehand, let them stop at any time, and offer a debriefing afterwards.
 

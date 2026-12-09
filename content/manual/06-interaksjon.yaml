@@ -1,7 +1,7 @@
 parts:
-  - title: "Forelesning 6 · Interaction & interfaces"
+  - title: "Interaction & interfaces"
     intro: |
-      22. september, Paulina Becerril Palma. Bok: kap. 3 (Conceptualizing interaction) og kap. 7 (Interfaces). **2 spørsmål** på eksamen. Kjernen er problem space vs. design space, conceptual models, interface metaphors, de fem interaksjonstypene og oversikten over grensesnitt.
+      Bok: kap. 3 (Conceptualizing interaction) og kap. 7 (Interfaces). **2 spørsmål** på eksamen. Kjernen er problem space vs. design space, conceptual models, interface metaphors, de fem interaksjonstypene og oversikten over grensesnitt.
     sections:
       - id: problem-space
         title: Problem space og design space
@@ -54,7 +54,7 @@ parts:
           Wireframes, personas og feilmeldinger er *ikke* del av en conceptual model. De er henholdsvis prototyper, kravartefakter og konkret UI-design (H22 Q9). En conceptual model er ikke det samme som brukerens **mental model** (det brukeren tror om systemet). Designerens conceptual model bør støtte en god mental model.
           :::
 
-          I forelesning 12 kom conceptual model igjen, som del av **task-based design**: modellen kobler verktøy og funksjoner til brukernes mål, ofte uttrykt med **objekter og handlinger** i en matrise.
+          Conceptual model kommer igjen i kognitive aspekter, som del av **task-based design**: modellen kobler verktøy og funksjoner til brukernes mål, ofte uttrykt med **objekter og handlinger** i en matrise.
 
       - id: metaphors
         title: Interface metaphors
@@ -108,7 +108,7 @@ parts:
           | **Command line** | Input og output er tekst (f.eks. `netstat -a`). Kraftig og rask for eksperter, men vanskelig å lære (*recall* framfor *recognition*). |
           | **GUI / WIMP** | **Windows, Icons, Menus, Pointer.** Utviklet ved Xerox PARC i 1973 og gjort populært av Apple Macintosh i 1984. |
           | **Multimedia** | Kombinerer tekst, video, lyd og bilder i ett grensesnitt. |
-          | **XR (VR/AR/MR)** | Paraplybegrep. Reality–virtuality continuum. Se forelesning 11. |
+          | **XR (VR/AR/MR)** | Paraplybegrep. Reality–virtuality continuum. se VR/AR 1. |
           | **Web** | Fra «virtuelt bibliotek» (informasjon, usability) til «virtuell verden» (UX, estetikk, tilpasning, tilgjengelighet). |
           | **Mobile** | Fra kommunikasjonsenhet til sensorfylt verktøy. |
           | **Appliances** | Kort, intuitiv og enkel interaksjon (ovn, vaskemaskin). Fokus på **usability og sikkerhet**, sjelden UX («vi blir ikke begeistret av kjøleskapet»). |
@@ -130,4 +130,4 @@ parts:
           H22/H23 Q4: Kan WIMP beskrive interaksjon med en mobiltelefon? → **Bare delvis.** WIMP ble laget for mus og skrivebordsskjerm, mens mobilen har liten skjerm og multitouch.
           :::
 
-          **Forskningseksempel: HaptiColor** (se forelesning 9).
+          **Forskningseksempel: HaptiColor** (se HCI-prosjektene).

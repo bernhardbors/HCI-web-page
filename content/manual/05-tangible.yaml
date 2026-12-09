@@ -1,7 +1,7 @@
 parts:
-  - title: "Forelesning 5 · Tangibles, tabletop og interaktive rom"
+  - title: "Tangibles, tabletop og interaktive rom"
     intro: |
-      15. september, Yuki Onishi (SFI MediaFutures). Bok: kap. 4 og 12. **2 spørsmål** på eksamen. Forelesningen var et forskningsforedrag. Foreleser har sagt at det ikke spørres om detaljer i eksemplene, men om begrepene de illustrerer: design thinking, tangible/aktuerte grensesnitt, pseudo-haptikk, eye-tracking, Wizard of Oz, NASA-TLX, SUS og prototyping (kap. 12).
+      Bok: kap. 4 og 12. **2 spørsmål** på eksamen. Temaet ble presentert som et forskningsforedrag. Foreleser har sagt at det ikke spørres om detaljer i eksemplene, men om begrepene de illustrerer: design thinking, tangible/aktuerte grensesnitt, pseudo-haptikk, eye-tracking, Wizard of Oz, NASA-TLX, SUS og prototyping (kap. 12).
     sections:
       - id: tui
         title: Tangible user interfaces og tabletops
@@ -14,9 +14,9 @@ parts:
 
           **Styrker:** utnytter at vi er vant til å håndtere fysiske ting, støtter samarbeid (flere kan ta på samtidig) og er konkret og lett å forstå. **Utfordringer:** fysiske objekter kan bli borte, tar plass, er dyrere å lage og kan ikke vise like mye informasjon som en skjerm.
 
-          **Actuated TUIs** er grensesnitt der systemet også kan *bevege* de fysiske objektene (motorer, robotikk), så kommunikasjonen går begge veier. Eksempler: UbiSwarm, Pico og GaussBricks (forelesning 7) og forskningen til Onishi under.
+          **Actuated TUIs** er grensesnitt der systemet også kan *bevege* de fysiske objektene (motorer, robotikk), så kommunikasjonen går begge veier. Eksempler: UbiSwarm, Pico og GaussBricks (se evaluering) og forskningen til Onishi under.
 
-          **Tabletops / interactive surfaces:** horisontale interaktive skjermer som flere kan bruke samtidig. Det er et *shareable interface* (kap. 7) og et klassisk forskningsfelt for Morten Fjeld (se RAMPARTS i forelesning 9).
+          **Tabletops / interactive surfaces:** horisontale interaktive skjermer som flere kan bruke samtidig. Det er et *shareable interface* (kap. 7) og et klassisk forskningsfelt for Morten Fjeld (se RAMPARTS i delen om HCI-prosjektene).
 
           **Onishis forskningsspørsmål:** Kan vi programmere fysiske objekter (møbler) digitalt? Hva om de fysiske omgivelsene tilpasset seg oss? Svaret er **spatial interfaces**: aktuerbare, romskala tangible-grensesnitt.
 
@@ -38,7 +38,7 @@ parts:
           Målet er å forstå folks **eksplisitte og latente (skjulte) behov** og designe opplevelser og teknologier som beriker livet deres.
 
           :::ide
-          Design thinking, designsyklusen fra forelesning 1 og double diamond er varianter av samme idé: forstå problemet først, divergér og konvergér, prototyp, test og iterér.
+          Design thinking, designsyklusen fra introduksjonen og double diamond er varianter av samme idé: forstå problemet først, divergér og konvergér, prototyp, test og iterér.
           :::
 
       - id: onishi-projects

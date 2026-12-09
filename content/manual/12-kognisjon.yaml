@@ -1,7 +1,7 @@
 parts:
-  - title: "Forelesning 12 · Kognitive aspekter: persepsjon, minne, oppmerksomhet"
+  - title: "Kognitive aspekter: persepsjon, minne, oppmerksomhet"
     intro: |
-      Pavel Okopnyi, to deler (Cognitive Aspects 1 og 2), med Jeff Johnsons *Designing with the Mind in Mind* som grunnlag. **3 spørsmål** på eksamen. H25 hadde fire scenariobaserte spørsmål herfra (fargeblinde, gruppering uten overskrifter, menylinjen, dobbeltklikk på «Send»). Lær prinsippet **og** UI-konsekvensen.
+      Bygger på Jeff Johnsons *Designing with the Mind in Mind*. **3 spørsmål** på eksamen. H25 hadde fire scenariobaserte spørsmål herfra (fargeblinde, gruppering uten overskrifter, menylinjen, dobbeltklikk på «Send»). Lær prinsippet **og** UI-konsekvensen.
     sections:
       - id: perception-bias
         title: Persepsjonen er farget – erfaring, kontekst og mål

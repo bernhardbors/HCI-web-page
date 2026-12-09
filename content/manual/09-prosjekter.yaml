@@ -1,7 +1,7 @@
 parts:
-  - title: "Forelesning 9 · Eksempler på HCI-prosjekter: prototyper og evaluering"
+  - title: "Eksempler på HCI-prosjekter: prototyper og evaluering"
     intro: |
-      13. oktober, Morten Fjeld. **3 spørsmål** på eksamen. Tre forskningsprosjekter: **HaptiColor**, **RAMPARTS** (multi-device dataanalyse rundt tabletops) og **AI Eyes on the Road**. Spørsmålene handler trolig om *hvordan* prosjektene er bygget opp (problem → designmål → forskningsspørsmål → prototype → eksperimenter → funn), metodevalg og begreper, ikke om tallene.
+      **3 spørsmål** på eksamen. Tre forskningsprosjekter: **HaptiColor**, **RAMPARTS** (multi-device dataanalyse rundt tabletops) og **AI Eyes on the Road**. Spørsmålene handler trolig om *hvordan* prosjektene er bygget opp (problem → designmål → forskningsspørsmål → prototype → eksperimenter → funn), metodevalg og begreper, ikke om tallene.
     sections:
       - id: hapticolor
         title: HaptiColor – farger som haptisk feedback for fargeblinde
@@ -49,7 +49,7 @@ parts:
           :::
 
           :::eksamen
-          H25 Q7 (kognitive aspekter) handlet om fargeblinde og knapper. Hovedregelen fra både HaptiColor og forelesning 12: **ikke bruk farge som eneste kanal for informasjon.**
+          H25 Q7 (kognitive aspekter) handlet om fargeblinde og knapper. Hovedregelen fra både HaptiColor og delen om kognitive aspekter: **ikke bruk farge som eneste kanal for informasjon.**
           :::
 
       - id: ramparts

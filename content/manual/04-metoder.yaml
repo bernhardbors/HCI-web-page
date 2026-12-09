@@ -1,7 +1,7 @@
 parts:
-  - title: "Forelesning 4 · Research methods i HCI"
+  - title: "Research methods i HCI"
     intro: |
-      8. september, Paulina Becerril Palma. Bok: kap. 8–11. **2 spørsmål** på eksamen. H25 hadde fire scenariobaserte spørsmål herfra: velg forskningstilnærming (2) og velg utvalgsstrategi (2). Øv på å koble *situasjonen* til *metoden*.
+      Bok: kap. 8–11. **2 spørsmål** på eksamen. H25 hadde fire scenariobaserte spørsmål herfra: velg forskningstilnærming (2) og velg utvalgsstrategi (2). Øv på å koble *situasjonen* til *metoden*.
     sections:
       - id: sampling
         title: Utvalg (sampling)

@@ -1,14 +1,14 @@
 id: tema-l14
-title: "Forelesning 14: VR/AR 2 – bruk og etikk"
-short: "F14 · VR/AR 2"
+title: "VR/AR 2 – bruk og etikk"
+short: "VR/AR 2"
 kind: temasett
 topic: l14-vr2
 order: 14
 blurb: Immersiv journalistikk, empati-maskinen, sosial VR, medisinsk VR, dual use, samtykke, komfort og tilgjengelighet. 11 nye oppgaver.
 note: |
-  11 nye flervalgsoppgaver om forelesning 14. Les gjerne [manualen](manual.html#vr-use) først.
+  11 nye flervalgsoppgaver om temaet. Les gjerne [manualen](manual.html#vr-use) først.
 sections:
-  - title: Forelesning 14
+  - title: Oppgaver
     tasks:
       - prompt: |
           Immersive journalism (de la Peña et al., 2010) is best described as:
@@ -37,7 +37,7 @@ sections:
             why: Ikke det funnet sa.
 
       - prompt: |
-          Which of the following was presented as a RISK of using VR as an "empathy machine"?
+          Which of the following are risks of using VR as an "empathy machine"?
         options:
           - text: Empathic rejection, psychological distress, ideological manipulation and improper distance
             correct: true
@@ -102,7 +102,7 @@ sections:
             why: Prinsippet om å ikke skade. Relatert, men ikke begrepet som beskrives.
 
       - prompt: |
-          The documentary "Meeting You" recreated a deceased child in VR for her mother. Which ethical question was raised in the lecture?
+          The documentary "Meeting You" recreated a deceased child in VR for her mother. Which ethical question does this raise most directly?
         options:
           - text: Can the dead consent, and who should decide whether to recreate them?
             correct: true
@@ -128,7 +128,7 @@ sections:
             why: Avataren påvirker atferden.
 
       - prompt: |
-          Which of the following is an accessibility concern for VR mentioned in the lecture?
+          Which of the following is an accessibility concern for VR?
         options:
           - text: Many experiences assume standing, reach and two working hands.
             correct: true

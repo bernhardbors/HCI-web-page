@@ -1,17 +1,17 @@
 id: tema-l06
-title: "Forelesning 6: Interaction & interfaces"
-short: "F6 · Interaction & interfaces"
+title: "Interaction & interfaces"
+short: "Interaction & interfaces"
 kind: temasett
 topic: l06-interaksjon
 order: 6
 blurb: Problem space, conceptual models, interface metaphors, de fem interaksjonstypene og grensesnittyper. 12 nye oppgaver.
 note: |
-  12 nye flervalgsoppgaver om forelesning 6. Les gjerne [manualen](manual.html#problem-space) først.
+  12 nye flervalgsoppgaver om temaet. Les gjerne [manualen](manual.html#problem-space) først.
 sections:
-  - title: Forelesning 6
+  - title: Oppgaver
     tasks:
       - prompt: |
-          According to the lecture, what should designers do before deciding what kind of interface, behaviour and functionality to provide?
+          What should designers do before deciding what kind of interface, behaviour and functionality to provide?
         options:
           - text: Understand the problem space and develop a clear conceptual model
             correct: true
@@ -24,7 +24,7 @@ sections:
             why: Forelesningen advarte mot for mange designmål.
 
       - prompt: |
-          Which of the following are the main components of a conceptual model, as presented in the lecture?
+          Which of the following are the main components of a conceptual model?
         options:
           - text: Metaphors and analogies; concepts and their relationships; concepts and the user experience
             correct: true
@@ -128,7 +128,7 @@ sections:
             why: Ikke relevant.
 
       - prompt: |
-          According to the lecture, appliances (e.g. ovens, washing machines) should ideally offer:
+          Interfaces for appliances (e.g. ovens, washing machines) should ideally offer:
         options:
           - text: short, intuitive and simple interaction focused on usability and safety
             correct: true
@@ -141,7 +141,7 @@ sections:
             why: Ikke det forelesningen sa.
 
       - prompt: |
-          Which interface type is described as "internet based, context aware, AI powered and personalized, with implicit and indirect interaction"?
+          Which interface type is internet-based, context-aware, AI-powered and personalised, and relies on implicit and indirect interaction?
         options:
           - text: Smart interfaces
             correct: true
@@ -154,14 +154,14 @@ sections:
             why: Enkle hvitevaregrensesnitt.
 
       - prompt: |
-          Google Glass (2012) was used in the lecture as an example of:
+          Google Glass (2012) failed as a consumer product but later became a success in industrial settings. What does this example illustrate?
         options:
-          - text: how hard it is to conceptualise interaction; it failed as a consumer product but later found success in industry
+          - text: "That understanding the problem space and context of use is essential when conceptualising interaction"
             correct: true
-            why: Poenget er å forstå problem space og konteksten (AR i arbeid).
-          - text: "a product with a perfect conceptual model from the start, which later failed in industry"
-            why: Motsatt.
-          - text: "a successful consumer product that showed how mature AR already was in 2012"
-            why: "Den feilet som forbrukerprodukt."
-          - text: "the first shareable tabletop interface for collaborative work"
-            why: Feil.
+            why: "Teknologien var den samme. Det var konteksten og behovet som avgjorde om den lyktes."
+          - text: "That a clear conceptual model guarantees success with consumers"
+            why: "Google Glass feilet nettopp hos forbrukere."
+          - text: "That consumers adopt new wearable form factors faster than industry does"
+            why: "Motsatt. Industrien tok det i bruk, ikke forbrukerne."
+          - text: "That smart glasses are mainly suited for entertainment"
+            why: "Suksessen kom i industrien, ikke i underholdning."

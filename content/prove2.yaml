@@ -28,7 +28,7 @@ sections:
       - label: "2 · Introduction: Visibility"
         topics: [l01-intro]
         prompt: |
-          A streaming service hides the "Cancel subscription" option deep in the settings, while "Upgrade" is shown on every page. According to the lecture, this is:
+          A streaming service hides the "Cancel subscription" option deep in the settings, while "Upgrade" is shown on every page. This is:
         options:
           - text: manipulation of visibility, a common and often unethical dark pattern
             correct: true
@@ -178,7 +178,7 @@ sections:
       - label: "12 · Interfaces: Wearables"
         topics: [l06-interaksjon]
         prompt: |
-          According to the lecture, a key design requirement specific to wearables (smartwatches, smart glasses, fashion tech) is that they:
+          A key design requirement that is specific to wearables (smartwatches, fitness trackers, smart glasses, fashion tech) is that they:
         options:
           - text: must be comfortable and aesthetically pleasing to wear
             correct: true
@@ -220,25 +220,25 @@ sections:
           - text: Heuristic evaluation
             why: Ikke et eksperiment.
 
-      - label: "15 · HCI projects: HaptiColor goals"
+      - label: "15 · HCI projects: Design goals"
         topics: [l09-prosjekter]
         prompt: |
-          Which of the following was NOT a design goal of HaptiColor?
+          A team is designing an aid that helps colour-blind people distinguish, recognise and compare colours in everyday situations, such as choosing clothes. Which of the following would be the LEAST appropriate design goal?
         options:
-          - text: It should replace the user's need for any other colour aids by using a large display.
+          - text: Users should read the colour information on a large display placed in front of them.
             correct: true
-            why: Målet var nettopp å slippe å se på en skjerm.
-          - text: "It should be usable in everyday life without the user having to look at a display."
-            why: Et designmål.
-          - text: "It should be relatively easy to learn, unambiguous, and have low technical overhead."
-            why: Et designmål.
-          - text: "It should incorporate well with wearable devices that already exist on the market."
-            why: Et designmål.
+            why: I hverdagen kan man ikke alltid se på en stor skjerm. Et godt mål er bruk uten å se på en skjerm.
+          - text: Users should be able to use it in everyday life without having to look at a display.
+            why: Et godt designmål for hverdagsbruk.
+          - text: It should be relatively easy to learn, unambiguous, and have low technical overhead.
+            why: Et godt designmål.
+          - text: It should work well together with wearable devices that already exist on the market.
+            why: Et godt designmål, som gjør det lettere å ta i bruk.
 
       - label: "16 · HCI projects: Multi-device"
         topics: [l09-prosjekter]
         prompt: |
-          In the multi-device tabletop studies, users explored a bar chart, a time series and a hierarchy by repositioning their phone relative to a tablet. This illustrates:
+          In a prototype for collaborative data analysis around a table, users explore a bar chart, a time series and a hierarchy diagram by moving their phone relative to a tablet. This is an example of:
         options:
           - text: spatially aware multi-device interaction for information visualisation
             correct: true
@@ -253,7 +253,7 @@ sections:
       - label: "17 · HCI projects: Implications"
         topics: [l09-prosjekter]
         prompt: |
-          Which design implication did the "AI Eyes on the Road" authors draw from their results?
+          A cross-cultural survey found that AI-enhanced traffic surveillance with public shaming was the least accepted option in all regions, and that Europeans and Americans rated AI surveillance as less capable and riskier than conventional cameras. Which design implication follows best from these results?
         options:
           - text: Don't assume AI reads as progress; pair deployments with AI literacy, clear communication and explainability.
             correct: true
@@ -313,7 +313,7 @@ sections:
       - label: "21 · Cognition: Long-term memory"
         topics: [l12-kognisjon]
         prompt: |
-          Which statement about long-term memory is correct according to the lecture?
+          Which statement about long-term memory is correct?
         options:
           - text: It is lossy; we store some prominent features, and memories can be altered without us noticing (false memories).
             correct: true
@@ -328,7 +328,7 @@ sections:
       - label: "22 · Cognition: Task analysis"
         topics: [l12-kognisjon]
         prompt: |
-          According to the lecture on task-based design, what should be done before designing the UI?
+          In task-based design, what should be done before designing the user interface?
         options:
           - text: Perform a task analysis and create a conceptual model
             correct: true

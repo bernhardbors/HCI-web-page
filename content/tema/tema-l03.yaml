@@ -1,14 +1,14 @@
 id: tema-l03
-title: "Forelesning 3: Requirements gathering & analysis"
-short: "F3 · Krav"
+title: "Requirements gathering & analysis"
+short: "Krav"
 kind: temasett
 topic: l03-krav
 order: 3
 blurb: Kravtyper, innsamlingsmetoder, triangulering, kvalitativ og kvantitativ analyse, personas, user stories og scenarioer. 12 nye oppgaver.
 note: |
-  12 nye flervalgsoppgaver om forelesning 3. Les gjerne [manualen](manual.html#krav-def) først.
+  12 nye flervalgsoppgaver om temaet. Les gjerne [manualen](manual.html#krav-def) først.
 sections:
-  - title: Forelesning 3
+  - title: Oppgaver
     tasks:
       - prompt: |
           "The photo upload must take less than 5 seconds." What type of requirement is this?
@@ -37,7 +37,7 @@ sections:
             why: Usability goals er kvaliteter ved bruken, ikke beskrivelser av konteksten.
 
       - prompt: |
-          Which requirement gathering method was described as "low cost and low effort" and "a standard first step in any rigorous research practice"?
+          Which requirement gathering method is low-cost and low-effort, and is often recommended as the standard first step in any rigorous research practice?
         options:
           - text: Desk research
             correct: true
@@ -115,7 +115,7 @@ sections:
             why: Et eksperimentelt begrep.
 
       - prompt: |
-          Which of the following follows the user story format presented in the lecture?
+          Which of the following is written in the standard user story format?
         options:
           - text: As a student, I want to submit my assignment so that I get good grades.
             correct: true
@@ -154,7 +154,7 @@ sections:
             why: Det er et scenario.
 
       - prompt: |
-          You run an online survey and ask for respondents' e-mail, workplace, age and diagnosis, although you only need their opinions about an app. According to the lecture, what is the main problem?
+          You run an online survey and ask for respondents' e-mail, workplace, age and diagnosis, although you only need their opinions about an app. What is the main problem?
         options:
           - text: You collect personal information you do not need; combined, these details can identify individuals, and you need informed consent.
             correct: true

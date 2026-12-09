@@ -1,7 +1,7 @@
 parts:
-  - title: "Forelesning 14 · VR/AR 2: bruk og etikk"
+  - title: "VR/AR 2: bruk og etikk"
     intro: |
-      17. november, Sérgio Galvão Roxo. **2 spørsmål** på eksamen. Hva immersjon brukes til (journalistikk, sosial VR, medisin, fengsel, militæret) og etikken rundt: empati-maskinen og kritikken av den, dual use, samtykke, kroppsdata, komfort og tilgjengelighet.
+      **2 spørsmål** på eksamen. Hva immersjon brukes til (journalistikk, sosial VR, medisin, fengsel, militæret) og etikken rundt: empati-maskinen og kritikken av den, dual use, samtykke, kroppsdata, komfort og tilgjengelighet.
     sections:
       - id: vr-use
         title: Immersiv journalistikk og «empati-maskinen»
