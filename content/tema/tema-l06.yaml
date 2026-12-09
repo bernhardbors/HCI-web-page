@@ -16,9 +16,9 @@ sections:
           - text: Understand the problem space and develop a clear conceptual model
             correct: true
             why: Problem space → conceptual model → design space.
-          - text: Build a high-fidelity prototype
+          - text: "Build a high-fidelity prototype and test it with users"
             why: Kommer senere.
-          - text: Choose the programming language
+          - text: "Choose the platform and programming language"
             why: Implementasjon kommer mye senere.
           - text: Define as many design goals as possible
             why: Forelesningen advarte mot for mange designmål.
@@ -29,11 +29,11 @@ sections:
           - text: Metaphors and analogies; concepts and their relationships; concepts and the user experience
             correct: true
             why: De tre hovedkomponentene.
-          - text: Wireframes, personas and colour palettes
+          - text: "Wireframes, personas, user stories and colour palettes"
             why: Prototyper, kravartefakter og visuelt design.
-          - text: Functional, non-functional and data requirements
+          - text: "Functional, non-functional, data and environmental requirements"
             why: Kravtyper.
-          - text: Effectiveness, efficiency and satisfaction
+          - text: "Effectiveness, efficiency and satisfaction in a specified context of use"
             why: ISO-usability.
 
       - prompt: |
@@ -55,8 +55,8 @@ sections:
           - text: an interface metaphor
             correct: true
             why: Bygger på noe kjent, men har egne egenskaper (handlekurven blir aldri full).
-          - text: a false affordance
-            why: Handlekurven virker.
+          - text: "redundant, because pointing only repeats what the voice already says"
+            why: "Pekingen gir informasjon stemmen mangler (hvilket objekt og hvor). Da er de komplementære."
           - text: a mental model
             why: En mental model er brukerens egen forståelse av systemet.
           - text: a constraint
@@ -68,11 +68,11 @@ sections:
           - text: They can break real-world rules or limit the design to what the familiar object can do.
             correct: true
             why: Metaforer kan villede, begrense fantasien og være kulturavhengige.
-          - text: They always make interfaces harder to learn.
+          - text: "They always make interfaces harder to learn, because users must first understand the real-world object."
             why: Tvert imot. De gjør det ofte lettere å lære.
-          - text: They can only be used in VR.
+          - text: "They can only be used in VR, where the virtual world can copy the physical world."
             why: Metaforer finnes i alle typer grensesnitt.
-          - text: They are not allowed by Nielsen's heuristics.
+          - text: "They violate Nielsen's heuristic of consistency and standards."
             why: «Match between system and the real world» støtter tvert imot kjente begreper.
 
       - prompt: |
@@ -122,7 +122,7 @@ sections:
             why: Stemmen sier *hva* som skal skje, pekingen sier *hvilket objekt* og *hvor*.
           - text: redundant, because both give the same information
             why: Redundant er når samme info går i flere kanaler (f.eks. undertekster til tale).
-          - text: unimodal
+          - text: "unimodal, because both are handled by the same input device"
             why: Det er to modaliteter.
           - text: a false affordance
             why: Ikke relevant.
@@ -133,11 +133,11 @@ sections:
           - text: short, intuitive and simple interaction focused on usability and safety
             correct: true
             why: «We are not delighted by our fridge». UX-fokus er sjelden.
-          - text: rich, immersive experiences with many features
+          - text: "rich, engaging experiences with many features that delight users"
             why: Motsatt.
-          - text: command-line interaction for maximum flexibility
+          - text: "command-line interaction for maximum flexibility and efficiency"
             why: Uegnet for hvitevarer.
-          - text: conversational interfaces as the only input
+          - text: "conversational interfaces, so users can discuss settings with the appliance"
             why: Ikke det forelesningen sa.
 
       - prompt: |
@@ -159,9 +159,9 @@ sections:
           - text: how hard it is to conceptualise interaction; it failed as a consumer product but later found success in industry
             correct: true
             why: Poenget er å forstå problem space og konteksten (AR i arbeid).
-          - text: a perfect conceptual model from the start
+          - text: "a product with a perfect conceptual model from the start, which later failed in industry"
             why: Motsatt.
-          - text: a command-line interface
-            why: Feil.
-          - text: the first tabletop interface
+          - text: "a successful consumer product that showed how mature AR already was in 2012"
+            why: "Den feilet som forbrukerprodukt."
+          - text: "the first shareable tabletop interface for collaborative work"
             why: Feil.

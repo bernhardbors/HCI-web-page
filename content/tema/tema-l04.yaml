@@ -133,11 +133,11 @@ sections:
           - text: The difference is statistically significant, so we reject the null hypothesis of no difference.
             correct: true
             why: p < 0,05 regnes vanligvis som signifikant.
-          - text: The result proves that interface A causes 3 % faster task times.
+          - text: "The result proves that interface A is 3 % faster, because the p-value shows the size of the difference."
             why: p-verdien sier ikke noe om hvor stor forskjellen er.
-          - text: The difference is not significant because p is smaller than 0.05.
+          - text: "The difference is not significant, because a p-value must be smaller than 0.01 to reject the null hypothesis."
             why: Motsatt. Lav p-verdi gir signifikans.
-          - text: There is a 3 % chance that the alternative hypothesis is true.
+          - text: "There is only a 3 % chance that the alternative hypothesis is true, so we keep the null hypothesis."
             why: En vanlig feiltolkning av p-verdien.
 
       - prompt: |
@@ -172,9 +172,9 @@ sections:
           - text: Check GDPR, because data that seem publicly available can still be personal data.
             correct: true
             why: Forelesningen understreket å sjekke GDPR før man skraper brukerdata.
-          - text: Nothing, because public data can always be used freely.
+          - text: "Nothing, because data that are publicly available on the internet can always be used freely for research."
             why: Feil. Offentlig tilgjengelig betyr ikke fritt fram.
-          - text: Run a t-test on the posts.
+          - text: "Run a t-test on the posts to check that the sample is large enough for topic modelling."
             why: En t-test er ikke relevant her.
-          - text: Use snowball sampling to select posts.
+          - text: "Use snowball sampling, so that forum users recruit other users who are willing to share posts."
             why: Snowball er en rekrutteringsstrategi for deltakere.

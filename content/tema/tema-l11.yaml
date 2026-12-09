@@ -16,11 +16,11 @@ sections:
           - text: an umbrella term for immersive systems, including VR, AR and MR
             correct: true
             why: X står for alle nåværende og fremtidige varianter av spatial computing.
-          - text: a specific brand of VR headset
+          - text: "a specific type of head-mounted display that combines VR and AR"
             why: Feil.
-          - text: another word for 360-degree video
+          - text: "another word for 360-degree video with extra (X) sensory effects"
             why: For snevert.
-          - text: a type of command-line interface
+          - text: "the reality–virtuality continuum's name for augmented virtuality"
             why: Feil.
 
       - prompt: |
@@ -55,11 +55,11 @@ sections:
           - text: AR registers content in 3D space so it stays in place when you move; a HUD shows information in view but not anchored to the world.
             correct: true
             why: «Smart glasses are not (always) AR».
-          - text: A HUD always fully replaces the real world.
-            why: Det er VR.
-          - text: AR never uses cameras.
-            why: AR bruker ofte kameraer.
-          - text: There is no difference.
+          - text: "A HUD anchors content to objects in the room; AR only shows messages in the field of view."
+            why: "Byttet om. AR forankrer innholdet i rommet, HUD gjør det ikke."
+          - text: "AR always fully replaces the real world, while a HUD adds information to it."
+            why: "Det er VR som erstatter verden."
+          - text: "There is no difference; all smart glasses with a display are AR."
             why: Forelesningen understreket forskjellen.
 
       - prompt: |
@@ -81,11 +81,11 @@ sections:
           - text: combining 3D film with sound, vibration, wind and smell
             correct: true
             why: En tidlig multisensorisk opplevelse.
-          - text: being the first smartphone VR viewer
-            why: Det er Google Cardboard (2014).
-          - text: room-scale tracking with base stations
+          - text: "being the first head-mounted display, called the ultimate display"
+            why: "Det er Sword of Damocles (Sutherland, 1968)."
+          - text: "room-scale tracking with base stations on the walls"
             why: Moderne VR.
-          - text: the DataGlove
+          - text: "the DataGlove with fibre-optic sensors for finger bend"
             why: VPL Research.
 
       - prompt: |
@@ -120,11 +120,11 @@ sections:
           - text: The time between moving and seeing the updated view; low latency and high frame rates reduce cybersickness.
             correct: true
             why: Når bildet henger etter, merker kroppen det.
-          - text: The time needed to put on a headset.
+          - text: "The time it takes for the headset to start up; long latency causes users to give up."
             why: Feil.
-          - text: The brightness of the display.
-            why: Feil.
-          - text: The delay before a VR game loads.
+          - text: "The delay between the left and right eye images, which creates the sense of depth."
+            why: "Dybde kommer fra stereoskopi (to litt ulike bilder), ikke fra latency."
+          - text: "The delay before a VR game loads; low latency increases the sense of presence."
             why: Feil.
 
       - prompt: |
@@ -146,11 +146,11 @@ sections:
           - text: Immersion is an objective property of what the system delivers; presence is the user's subjective response.
             correct: true
             why: Immersion = system, presence = følelse.
-          - text: Presence is a technical property; immersion is a feeling.
+          - text: "Presence is an objective property of the system; immersion is the user's subjective response."
             why: Motsatt.
-          - text: They mean exactly the same.
+          - text: "They mean the same: both describe how realistic the graphics are."
             why: Slater skiller dem tydelig.
-          - text: Immersion only exists in AR.
+          - text: "Immersion is only possible in AR, while presence requires full VR."
             why: Feil.
 
       - prompt: |

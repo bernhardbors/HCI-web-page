@@ -120,11 +120,11 @@ sections:
           - text: No, because UX also depends on the user and the context, which you cannot design, but understanding them helps you design for UX.
             correct: true
             why: Poenget fra forelesningen.
-          - text: Yes, a skilled designer fully controls the user's experience.
+          - text: "Yes, because a skilled designer fully controls the product, and the product determines the user's experience."
             why: Designeren styrer bare produktet, ikke brukeren og konteksten.
-          - text: Yes, as long as the product passes a usability test.
+          - text: "Yes, as long as the product passes a usability test with effectiveness, efficiency and satisfaction."
             why: Usability er ikke det samme som UX.
-          - text: No, because UX can only be measured, not influenced.
+          - text: "No, because UX can only be measured after use, so design decisions have no influence on it."
             why: Designet påvirker UX, men bestemmer den ikke alene.
 
       - prompt: |
@@ -159,9 +159,9 @@ sections:
           - text: it is reflexive and as ever-present as swimming in water is to a fish
             correct: true
             why: Sitatet fra forelesningen.
-          - text: it can only be measured with physiological sensors
+          - text: "it can only be measured with physiological sensors such as heart rate and skin response"
             why: Ikke deres argument.
-          - text: it only exists in virtual reality
+          - text: "it only exists when technology is used, and disappears when the interaction ends"
             why: Feil.
-          - text: users cannot report their experiences
+          - text: "users cannot report their experiences, so researchers must observe them instead"
             why: Ikke deres argument.

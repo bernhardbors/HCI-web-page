@@ -16,11 +16,11 @@ sections:
           - text: Interaction through physical objects that are sensed by the system and coupled to digital information
             correct: true
             why: Sensorbasert interaksjon med fysiske objekter.
-          - text: Interaction through voice commands only
+          - text: "Interaction through voice commands and spoken feedback, without any screen"
             why: Det er et stemmegrensesnitt.
           - text: A graphical interface with windows, icons, menus and a pointer
             why: Det er WIMP/GUI.
-          - text: Controlling a device with brain waves
+          - text: "Controlling a device with brain waves measured by sensors on the head"
             why: Det er BCI.
 
       - prompt: |
@@ -55,11 +55,11 @@ sections:
           - text: a standardised questionnaire measuring the perceived usability of a product or system
             correct: true
             why: Rask og sammenlignbar usability-score.
-          - text: a physiological measure of arousal
+          - text: "a physiological measure of arousal, based on heart rate and skin response"
             why: Det er f.eks. GSR.
-          - text: a method where experts walk through a task step by step
+          - text: "a method where experts walk through a task step by step and answer four questions"
             why: Det er cognitive walkthrough.
-          - text: a six-dimension workload measure
+          - text: "a questionnaire measuring perceived workload on six dimensions"
             why: Det er NASA-TLX.
 
       - prompt: |
@@ -81,11 +81,11 @@ sections:
           - text: Mid-air interaction is unstable and causes arm fatigue.
             correct: true
             why: Problemet som motiverte den robotiske berøringsflaten.
-          - text: VR headsets cannot track hands.
+          - text: "VR headsets cannot track the hands precisely enough for drawing."
             why: Hender kan spores.
-          - text: Users prefer keyboards in VR.
+          - text: "Users prefer keyboards and mice for drawing tasks in VR."
             why: Ikke poenget.
-          - text: Mid-air drawing is too fast.
+          - text: "Mid-air drawing is too fast for the VR display to render."
             why: Feil.
 
       - prompt: |
@@ -109,9 +109,9 @@ sections:
             why: Atferdsbasert og objektivt mål. Det folk *sier*, kan avvike fra det de *gjør*.
           - text: Eye-tracking tells researchers why producers make each decision.
             why: Viser hvor, ikke hvorfor. Derfor kombineres det med intervjuer.
-          - text: Interviews are not allowed in professional settings.
+          - text: "Interviews are not allowed in live TV production, so no other method was possible."
             why: Feil.
-          - text: Eye-tracking measures workload on six dimensions.
+          - text: "Eye-tracking measures workload on six dimensions, like NASA-TLX but more objectively."
             why: Det er NASA-TLX.
 
       - prompt: |

@@ -94,10 +94,10 @@ sections:
           - text: Qualitative data capture individual perspectives and experiences and are often analysed with thematic analysis; quantitative data are numeric and analysed statistically.
             correct: true
             why: Skillet fra forelesningen.
-          - text: Qualitative data are always more reliable than quantitative data.
+          - text: "Qualitative data are always more reliable than quantitative data, because they capture individual perspectives in depth."
             why: De svarer på ulike spørsmål. Ingen er alltid bedre.
-          - text: Quantitative data can only be collected through interviews.
-            why: Typisk fra spørreskjema, logger og målinger.
+          - text: "Quantitative data capture subjective experiences and are analysed with thematic analysis; qualitative data are analysed statistically."
+            why: "Byttet om. Kvalitative data analyseres tematisk, kvantitative statistisk."
           - text: "\"It is cold\" is an example of quantitative data."
             why: Det er en subjektiv opplevelse, altså kvalitativt. «17 grader» er kvantitativt.
 
@@ -159,9 +159,9 @@ sections:
           - text: You collect personal information you do not need; combined, these details can identify individuals, and you need informed consent.
             correct: true
             why: Data kan identifisere personer indirekte når de kombineres. Ikke samle mer enn du trenger.
-          - text: Online surveys can never collect personal data.
-            why: De kan det, men med samtykke og bare når det trengs.
-          - text: Diagnosis is not personal information.
-            why: Diagnose er sensitiv personinformasjon.
-          - text: There is no problem as long as you do not ask for names.
-            why: Personer kan identifiseres indirekte gjennom en kombinasjon av opplysninger.
+          - text: "There is no problem, because online surveys are anonymous as long as you do not ask for the participant's name."
+            why: "Personer kan identifiseres indirekte (e-post, arbeidssted, alder, diagnose) og via IP-adresse."
+          - text: "The only problem is that diagnosis is health data; e-mail, workplace and age are not personal information."
+            why: "E-post identifiserer direkte, og arbeidssted og alder kan identifisere i kombinasjon."
+          - text: "You should have used interviews instead, because surveys are not allowed to collect any background information."
+            why: "Spørreskjema kan samle bakgrunnsinformasjon. Problemet er å samle mer enn du trenger."

@@ -29,12 +29,12 @@ sections:
           - text: Selective attention (inattentional blindness)
             correct: true
             why: Målet filtrerer bort det uventede.
-          - text: Law of closure
+          - text: "The law of closure (filling in gaps)"
             why: Å fylle inn ufullstendige former.
-          - text: Recognition over recall
+          - text: "Recognition rather than recall"
             why: Ikke relevant.
-          - text: Homuncular flexibility
-            why: Et VR-begrep.
+          - text: "Peripheral vision detecting movement"
+            why: "Forklarer ikke at målet filtrerer bort det uventede."
 
       - prompt: |
           Icons made of incomplete lines are still perceived as whole shapes. Which Gestalt law is this?
@@ -107,11 +107,11 @@ sections:
           - text: Short-term memory is volatile; users may forget what they were doing and which items they chose.
             correct: true
             why: Minn om tidligere handlinger og det opprinnelige målet.
-          - text: Peripheral vision detects movement.
+          - text: "Peripheral vision detects movement, so the cart would distract users."
             why: Ikke relevant.
-          - text: Long-term memory has unlimited capacity.
+          - text: "Long-term memory is lossy, so users forget which shop they are in."
             why: Ikke relevant.
-          - text: Colour vision is based on subtraction.
+          - text: "Users are primed by the cart, which makes them buy more items."
             why: Ikke relevant.
 
       - prompt: |
@@ -120,11 +120,11 @@ sections:
           - text: People tend to forget clean-up actions once their goal (getting cash) is achieved.
             correct: true
             why: Eksempelet fra forelesningen.
-          - text: To make the transaction faster.
+          - text: "To make the transaction faster, since people want the cash first."
             why: Ikke grunnen.
-          - text: Because of the law of proximity.
+          - text: "Because of the law of proximity: the card slot is next to the cash slot."
             why: Ikke relevant.
-          - text: To prime the user for the next transaction.
+          - text: "To prime the user to start the next transaction more quickly."
             why: Ikke relevant.
 
       - prompt: |
@@ -133,12 +133,12 @@ sections:
           - text: recognition rather than recall
             correct: true
             why: Det er lettere å kjenne igjen enn å huske.
-          - text: the flow state
+          - text: "the flow state, by keeping users absorbed in typing"
             why: Ikke hovedpoenget.
-          - text: the law of common fate
+          - text: "the law of common fate, as suggestions move together"
             why: Ikke relevant.
-          - text: transfer of learning
-            why: Ikke relevant.
+          - text: "recall rather than recognition"
+            why: "Motsatt. Forslag gjør at brukeren kan kjenne igjen i stedet for å huske."
 
       - prompt: |
           A critical warning is shown as small red text in the corner of the screen, far from where the user is looking. Why is this poor design?
@@ -146,12 +146,12 @@ sections:
           - text: Peripheral vision is poor at details; it mainly detects movement, so the warning may not be noticed.
             correct: true
             why: Plasser hastemeldinger nær fokus eller bruk bevegelse og lyd med måte.
-          - text: Red cannot be perceived by anyone.
+          - text: "Red cannot be perceived in the periphery, but any other colour would work."
             why: Feil, men rød–grønn-fargeblinde kan ha problemer.
-          - text: The fovea has the lowest resolution.
+          - text: "The fovea has the lowest resolution, so users cannot read text they look at directly."
             why: Motsatt. Fovea har høyest oppløsning.
-          - text: Warnings should never be shown.
-            why: Feil.
+          - text: "Short-term memory can only hold four items, so the warning will be forgotten."
+            why: "Problemet er at advarselen ikke blir *sett*, ikke at den glemmes."
 
       - prompt: |
           Which statement about colour perception is correct according to the lecture?
@@ -159,11 +159,11 @@ sections:
           - text: Our vision is optimised for contrast rather than absolute brightness; pale colours, small patches and patches far apart are harder to distinguish.
             correct: true
             why: "Tre faktorer: metning, størrelse og avstand."
-          - text: Rods detect colours and cones detect light levels.
+          - text: "Rods detect colours and cones detect light levels, so colours are hardest to see in daylight."
             why: Motsatt. Staver registrerer lys, tapper registrerer farger.
-          - text: About 50 % of men in Northern Europe are red–green colour-blind.
+          - text: "About 50 % of men in Northern Europe are red–green colour-blind, so colour should never be used."
             why: Ca. 8 % av menn og 0,5 % av kvinner.
-          - text: Peripheral vision has the highest resolution.
+          - text: "Peripheral vision has the highest resolution, so important colours should be placed at the edges."
             why: Fovea har høyest oppløsning.
 
       - prompt: |

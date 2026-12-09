@@ -16,11 +16,11 @@ sections:
           - text: first-person experiences of news and lived realities in immersive VR
             correct: true
             why: Definisjonen fra forelesningen.
-          - text: writing news articles about VR products
+          - text: "writing news articles and reviews about new VR products and platforms"
             why: Feil.
-          - text: news delivered by chatbots
+          - text: "news delivered by conversational agents inside social VR platforms"
             why: Feil.
-          - text: live-streaming news on social media
+          - text: "live-streaming 2D news video to many viewers on social media"
             why: Feil.
 
       - prompt: |
@@ -42,11 +42,11 @@ sections:
           - text: Empathic rejection, psychological distress, ideological manipulation and improper distance
             correct: true
             why: Kritikken som ble presentert.
-          - text: VR always makes users more ethical
+          - text: "VR always increases both emotional and cognitive empathy, so there are no risks"
             why: Det er løftet, ikke en risiko, og det er omstridt.
-          - text: VR cannot show other people
+          - text: "VR cannot show other people realistically, so users feel no presence"
             why: Feil.
-          - text: Presence is impossible in documentaries
+          - text: "Presence is impossible in documentaries, because the events are pre-recorded"
             why: Feil.
 
       - prompt: |
@@ -55,11 +55,11 @@ sections:
           - text: co-presence, the feeling of being there together
             correct: true
             why: Sentralt i sosial VR.
-          - text: augmented virtuality
+          - text: "augmented virtuality, real objects inside the virtual world"
             why: Ikke poenget.
-          - text: 3DoF tracking
+          - text: "body ownership, the feeling that the avatar is my body"
             why: Ikke poenget.
-          - text: the gulf of execution
+          - text: "plausibility, the illusion that events are really happening"
             why: Ikke relevant.
 
       - prompt: |
@@ -68,11 +68,11 @@ sections:
           - text: If people respond as if the situation were real (presence), feared situations can be faced step by step in a controlled setting.
             correct: true
             why: «If you respond as if it were real, it can be used to treat» (Slater & Sanchez-Vives).
-          - text: Because VR removes all emotional responses.
+          - text: "Because VR removes all emotional responses, so patients can face trauma without feeling fear."
             why: Motsatt. Behandlingen bygger på emosjonelle reaksjoner.
-          - text: Because VR is cheaper than any other therapy.
+          - text: "Because VR is cheaper than any other therapy and does not require a therapist."
             why: Ikke argumentet.
-          - text: Because patients cannot feel presence.
+          - text: "Because patients know it is not real, so they never react as if it were real."
             why: Feil.
 
       - prompt: |
@@ -133,11 +133,11 @@ sections:
           - text: Many experiences assume standing, reach and two working hands.
             correct: true
             why: Kropper, sanser, tilgang (kostnad, plass) og tid.
-          - text: VR headsets are too cheap.
+          - text: "VR headsets are so cheap that everyone can afford one at home."
             why: Kostnad er en barriere.
-          - text: Everyone has the same sensitivity to motion.
+          - text: "Everyone has the same sensitivity to motion, so cybersickness is rare."
             why: Motsatt. Følsomheten for bevegelse varierer.
-          - text: VR does not record any body data.
+          - text: "VR does not record any body data, so privacy is not a concern."
             why: VR registrerer blikk, ansikt, hender og bevegelser.
 
       - prompt: |

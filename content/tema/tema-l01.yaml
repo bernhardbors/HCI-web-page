@@ -16,11 +16,11 @@ sections:
           - text: the design, evaluation, and implementation of interactive systems for human use and with the study of major phenomena surrounding them.
             correct: true
             why: Definisjonen fra forelesningen. Tre ledd (design, evaluering, implementering) pluss studiet av fenomenene rundt.
-          - text: the implementation of efficient algorithms for graphical user interfaces.
-            why: For snevert. HCI handler om mye mer enn implementering.
-          - text: the visual and graphical design of screens and websites.
+          - text: "the implementation of efficient algorithms and software architectures for graphical user interfaces and their underlying systems."
+            why: "For snevert. HCI er mer enn implementering. Design, evaluering og studiet av fenomenene rundt mangler."
+          - text: "the visual and graphical design of screens and websites, so that interactive systems look attractive and professional."
             why: Grafisk design er bare en liten del.
-          - text: the study of how computers communicate with other computers in a network.
+          - text: "the study of how interactive systems communicate with each other and with servers in a network."
             why: Det er datakommunikasjon, ikke HCI.
 
       - prompt: |
@@ -120,11 +120,11 @@ sections:
           - text: An approach that focuses on users in each phase of the design process, with early user and task analysis and user involvement in design and testing.
             correct: true
             why: Definisjonen fra forelesningen. UCD kalles også usability engineering.
-          - text: An approach where developers build the complete system first and then ask users for feedback at the end.
+          - text: "An approach where developers build the complete system first, based on the specification, and then ask users for feedback at the end."
             why: Det motsatte av UCD, som involverer brukere tidlig og gjennom hele prosessen.
-          - text: An approach where the most experienced designer decides what users need.
+          - text: "An approach where the most experienced designer decides what users need, so that users do not have to be involved in design and testing."
             why: UCD bygger på data om ekte brukere, ikke på antakelser.
-          - text: An approach that only focuses on making the interface visually attractive.
+          - text: "An approach that focuses on making the interface visually attractive and consistent in each phase of the design process."
             why: UCD handler om brukernes behov, oppgaver og kontekst.
 
       - prompt: |

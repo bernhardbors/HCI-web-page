@@ -81,11 +81,11 @@ sections:
           - text: Specialist equipment is available and the environment is uninterrupted.
             correct: true
             why: Pluss gjentatte målinger. Ulempen er at konteksten mangler.
-          - text: The natural context of use is preserved.
-            why: Det er en fordel med feltstudier.
-          - text: Longitudinal studies are easy.
+          - text: "The natural context of use is preserved, so results transfer directly to real life."
+            why: "Det er en fordel med feltstudier. Lab mangler kontekst."
+          - text: "Longitudinal studies over several months are easy to run."
             why: Feltstudier egner seg bedre.
-          - text: It is easy to observe several users cooperating.
+          - text: "It is easy to observe several users cooperating in realistic groups."
             why: Forelesningen nevnte dette som en *ulempe* med lab.
 
       - prompt: |
@@ -120,11 +120,11 @@ sections:
           - text: Parametric tests assume a normal distribution and are powerful; non-parametric tests do not assume normality, are less powerful but more reliable.
             correct: true
             why: Skillet fra forelesningen.
-          - text: Non-parametric tests assume normal distribution.
+          - text: "Non-parametric tests assume a normal distribution and are more powerful; parametric tests make no such assumption."
             why: Motsatt.
-          - text: Parametric tests can only be used on qualitative data.
+          - text: "Parametric tests can only be used on qualitative data, while non-parametric tests are used for task times."
             why: Feil.
-          - text: Both test types mainly tell how accurate an estimate is.
+          - text: "Both test types mainly tell how big a difference is and how accurate the estimate is, not whether there is one."
             why: Begge svarer mest på om det *er* en forskjell.
 
       - prompt: |
@@ -133,11 +133,11 @@ sections:
           - text: The act of describing what you do may alter how you perform the task.
             correct: true
             why: Pluss at metoden er subjektiv og selektiv.
-          - text: It requires expensive eye-tracking equipment.
+          - text: "It requires expensive eye-tracking equipment and a trained psychologist."
             why: Think aloud krever lite utstyr og ekspertise.
-          - text: It cannot reveal how the system is actually used.
+          - text: "It cannot reveal how the system is actually used, only what users remember afterwards."
             why: Det er nettopp en fordel.
-          - text: It never involves real users.
+          - text: "It never involves real users, since an expert thinks aloud instead."
             why: Think aloud bruker ekte brukere.
 
       - prompt: |
@@ -146,11 +146,11 @@ sections:
           - text: The user collaborates in the evaluation, and both user and evaluator can ask each other questions.
             correct: true
             why: Mindre begrenset, oppfordrer til kritikk, og ting kan avklares.
-          - text: The evaluator works alone without any user.
+          - text: "The evaluator works alone and walks through the interface without any user."
             why: Det er en inspeksjonsmetode.
-          - text: Users fill in an online questionnaire at home.
+          - text: "Users fill in an online questionnaire at home after trying the system."
             why: Det er en survey.
-          - text: The user is never allowed to speak.
+          - text: "The user works in silence while the evaluator describes what the user is doing."
             why: Motsatt.
 
       - prompt: |
@@ -159,11 +159,11 @@ sections:
           - text: Interviews can explore issues more fully but are time-consuming; questionnaires reach many users quickly but are less flexible.
             correct: true
             why: Fordeler og ulemper fra forelesningen.
-          - text: Interviews reach many users quickly; questionnaires explore issues more fully.
+          - text: "Interviews reach many users quickly but are rigid; questionnaires explore issues more fully but take long."
             why: Motsatt.
-          - text: Both are objective physiological methods.
+          - text: "Both are objective methods that measure behaviour rather than opinions."
             why: Begge er selvrapportering.
-          - text: Questionnaires are more probing than interviews.
+          - text: "Questionnaires are more probing than interviews, but interviews are easier to analyse statistically."
             why: Spørreskjema er mindre utforskende.
 
       - prompt: |
@@ -198,9 +198,9 @@ sections:
           - text: quantify emotional states along three nearly orthogonal dimensions
             correct: true
             why: Mehrabian (1996).
-          - text: measure task completion time
+          - text: "measure task completion time and error rates in experiments"
             why: Det er efficiency.
-          - text: predict pointing time
+          - text: "predict pointing time based on distance and target size"
             why: Det er Fitts' lov.
-          - text: list design errors found by experts
+          - text: "list design errors found by experts against a set of heuristics"
             why: Det er heuristic evaluation.
