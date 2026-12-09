@@ -2,7 +2,7 @@
 
 Øvingsside for INFO162 Innføring i HCI (UiB), skriftlig eksamen 16. desember 2026 kl. 15:00 (3 timer, Inspera, 24 flervalg + 3 åpne oppgaver).
 
-Prøveeksamener, tidligere eksamener (H25, H23, H22) og temasett per forelesning med automatisk retting og forklaring på hvert alternativ, åpne oppgaver med ordteller, eksempelsvar og poengmal (selvretting eller gratis retting med Claude), en manual som dekker alle forelesningene, flashcards, et prosjektkort for de åpne oppgavene om gruppeprosjektet, og en studieradar som viser hva du bør øve mer på.
+Prøveeksamener, tidligere eksamener (H25, H23, H22) og temasett per forelesning med automatisk retting og forklaring på hvert alternativ, åpne oppgaver med ordteller, eksempelsvar og poengmal (selvretting eller gratis retting med Claude), en manual som dekker alle forelesningene, flashcards, et prosjektkort der man laster opp grupperapporten (PDF/Word, lest i nettleseren med pdf.js og mammoth fra jsDelivr) og får metodene oppsummert av Claude, og en studieradar som viser hva du bør øve mer på.
 
 Statisk side uten byggesteg i nettleseren. Den publiseres med GitHub Pages fra `main`.
 

@@ -168,8 +168,21 @@ function vurderingTool(hasRubric) {
   };
 }
 
+function reportExcerpt() {
+  try {
+    const r = JSON.parse(localStorage.getItem("info162.report.v1") || "null");
+    return r?.text ? r.text.slice(0, 15000) : "";
+  } catch {
+    return "";
+  }
+}
+
 function projectText(task) {
-  if (!task.project || !projectCard.isFilled()) return "";
+  if (!task.project) return "";
+  if (!projectCard.isFilled()) {
+    const ex = reportExcerpt();
+    return ex ? `\n## Utdrag fra studentens grupperapport (semesteroppgaven)\n<prosjektkort>\n${ex}\n</prosjektkort>\n` : "";
+  }
   const p = projectCard.get();
   const f = [
     ["Prosjekt og domene", p.project],

@@ -255,7 +255,7 @@ function langsvarHtml(t, ans) {
 function projectHint() {
   const p = projectCard.get();
   if (!projectCard.isFilled())
-    return `<p class="notice small">Denne oppgaven handler om gruppeprosjektet ditt. Fyll ut <a href="prosjekt.html" target="_blank" rel="noopener">prosjektkortet ↗</a> så har du stoffet klart, og så kan AI-rettingen se hva dere faktisk gjorde.</p>`;
+    return `<p class="notice small">Denne oppgaven handler om gruppeprosjektet ditt. Last opp grupperapporten på <a href="prosjekt.html" target="_blank" rel="noopener">prosjektkortet ↗</a>, så får du et kort med metodene dere brukte, og AI-rettingen kan se hva dere faktisk gjorde.</p>`;
   const rows = [
     ["Prosjekt", p.project],
     ["Designmetoder", p.design],

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Prosjektkort · INFO162</title>
-  <meta name="description" content="Forbered de åpne eksamensoppgavene om gruppeprosjektet i INFO162: designmetoder, prototyper og evalueringsmetoder.">
+  <meta name="description" content="Forbered de åpne eksamensoppgavene om gruppeprosjektet i INFO162: last opp grupperapporten og få et prosjektkort med design- og evalueringsmetodene deres.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231d4d4f'/><path d='M11 7l11 9-5 1 3 7-3 1-3-7-3 4z' fill='white'/></svg>">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -23,12 +23,45 @@
   <main class="wrap project-page">
     <section class="hero">
       <h1>Prosjektkort</h1>
-      <p class="lead">Foreleser har sagt at to av de tre åpne oppgavene trolig blir i stil med «Hvilken designmetode brukte du i prosjektet, og hvorfor?» og «Hvilken evalueringsmetode brukte du, og hvorfor?». Fyll ut kortet nå, mens du husker prosjektet. Da har du stoffet klart, og AI-rettingen av øvingssvarene kan se hva dere faktisk gjorde.</p>
-      <p class="muted small">Alt lagres bare i denne nettleseren. Skriv gjerne på engelsk, siden du svarer på engelsk på eksamen.</p>
+      <p class="lead">To av de tre åpne oppgavene handler trolig om gruppeprosjektet: «Hvilken designmetode brukte dere, og hvorfor?» og «Hvilken evalueringsmetode brukte dere, og hvorfor?». Last opp grupperapporten, så lager Claude et kort prosjektkort med det du trenger. Kortet vises når du øver på prosjektoppgavene, og AI-rettingen bruker det til å se hva dere faktisk gjorde.</p>
     </section>
 
     <div class="project-layout">
-      <form class="card project-form" id="form" autocomplete="off"></form>
+      <div class="project-steps">
+        <section class="card step" id="step1">
+          <p class="eyebrow">Steg 1</p>
+          <h2>Last opp grupperapporten</h2>
+          <p class="muted small">PDF, Word (.docx) eller tekstfil. Rapporten leses bare i nettleseren din og lagres der.</p>
+          <div class="upload">
+            <label class="btn primary">Velg fil<input type="file" id="file" accept=".pdf,.docx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain" hidden></label>
+            <button class="link-btn" id="paste-toggle">eller lim inn teksten</button>
+          </div>
+          <div id="paste-box" hidden>
+            <textarea id="paste" rows="6" placeholder="Lim inn teksten fra rapporten her …"></textarea>
+            <div class="btns"><button class="btn small" id="paste-use">Bruk teksten</button></div>
+          </div>
+          <div id="report-status" class="status"></div>
+        </section>
+
+        <section class="card step" id="step2">
+          <p class="eyebrow">Steg 2</p>
+          <h2>Lag prosjektkortet med Claude</h2>
+          <p class="muted small">Claude leser rapporten og skriver korte notater på engelsk om domene, brukere, kravinnsamling, designmetoder, prototyper, evalueringsmetoder og funn, med begrunnelsene fra rapporten.</p>
+          <div class="btns">
+            <button class="btn ai" id="extract-chat" disabled>Lag kortet gratis på claude.ai</button>
+            <button class="btn" id="extract-api" disabled>Lag kortet automatisk (API-nøkkel)</button>
+          </div>
+          <div id="extract-status" class="status"></div>
+        </section>
+
+        <section class="card step" id="step3">
+          <p class="eyebrow">Steg 3</p>
+          <h2>Se over kortet</h2>
+          <p class="muted small">Sjekk at det stemmer med det dere faktisk gjorde, og rett det som er feil. Du kan også fylle ut kortet selv uten rapport.</p>
+          <form class="project-form" id="form" autocomplete="off"></form>
+        </section>
+      </div>
+
       <aside class="project-side">
         <div class="card">
           <h3>Slik får du full uttelling</h3>
@@ -36,13 +69,13 @@
             <li><b>Navngi metoden presist</b> med kursbegrepet: «heuristic evaluation with Nielsen's 10 heuristics», ikke «vi testet appen».</li>
             <li><b>Si hvordan</b> dere brukte den, konkret: hvem, hvor mange, hvilke oppgaver, hvilket artefakt.</li>
             <li><b>Begrunn hvorfor</b> med fordeler som passer situasjonen (tidlig fase, lite tid, ingen brukere tilgjengelig, behov for tall eller for forståelse).</li>
-            <li><b>Vis refleksjon</b> hvis det er plass: én begrensning, og hva funnene førte til (neste iterasjon).</li>
+            <li><b>Vis refleksjon</b> hvis det er plass: én begrensning, og hva funnene førte til i neste iterasjon.</li>
           </ol>
           <p class="muted small">Hold deg under ordgrensen. Fire korte avsnitt på 30–40 ord holder til 150 ord.</p>
         </div>
         <div class="card">
           <h3>Øv på svarene</h3>
-          <p>Når kortet er fylt ut, skriv svarene i øvingsmodus. Der kan du rette dem selv eller gratis med Claude.</p>
+          <p>Når kortet er klart, skriv svarene i øvingsmodus og rett dem selv eller gratis med Claude.</p>
           <p class="btns"><a class="btn primary" href="eksamen.html?id=tema-aapne&modus=ovelse">Åpne oppgaver →</a></p>
         </div>
       </aside>
@@ -57,7 +90,7 @@
     </section>
   </main>
 
-  <footer class="site-foot"><div class="wrap muted small">INFO162 eksamensøving · Prosjektkortet lagres bare i denne nettleseren</div></footer>
+  <footer class="site-foot"><div class="wrap muted small">INFO162 eksamensøving · Rapporten og prosjektkortet lagres bare i denne nettleseren</div></footer>
   <script type="module" src="js/prosjekt.js"></script>
 </body>
 </html>
