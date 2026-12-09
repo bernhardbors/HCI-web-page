@@ -1,0 +1,287 @@
+[
+ {
+  "id": "h25",
+  "title": "Eksamen høst 2025",
+  "short": "H25",
+  "kind": "tidligere",
+  "order": 1,
+  "blurb": "Siste eksamen og nærmest årets form. 14 scenariobaserte flervalg og 3 åpne oppgaver (design method, IUI, prototyping).",
+  "featured": "",
+  "totalPoints": 23,
+  "duration_min": 180,
+  "nTasks": 17,
+  "topics": [
+   "l07-evaluering",
+   "l01-intro",
+   "l11-vr1",
+   "l03-krav",
+   "l04-metoder",
+   "l12-kognisjon",
+   "l09-prosjekter",
+   "aapne",
+   "l06-interaksjon",
+   "l05-tangible"
+  ]
+ },
+ {
+  "id": "h23",
+  "title": "Eksamen høst 2023",
+  "short": "H23",
+  "kind": "tidligere",
+  "order": 2,
+  "blurb": "14 flervalg og 4 åpne oppgaver. Flere temaer (GOMS, KLM, Fitts, OmniVib) er ikke med i årets forelesninger.",
+  "featured": "",
+  "totalPoints": 100,
+  "duration_min": 180,
+  "nTasks": 18,
+  "topics": [
+   "l07-evaluering",
+   "l01-intro",
+   "l06-interaksjon",
+   "eldre",
+   "l04-metoder",
+   "l11-vr1",
+   "aapne",
+   "l05-tangible",
+   "l03-krav"
+  ]
+ },
+ {
+  "id": "h22",
+  "title": "Eksamen høst 2022",
+  "short": "H22",
+  "kind": "tidligere",
+  "order": 3,
+  "blurb": "14 flervalg (to med flere riktige svar) og 4 åpne oppgaver, bl.a. AR vs. VR og prototyping. Mye overlapp med H23.",
+  "featured": "",
+  "totalPoints": 100,
+  "duration_min": 180,
+  "nTasks": 18,
+  "topics": [
+   "l07-evaluering",
+   "l01-intro",
+   "l06-interaksjon",
+   "eldre",
+   "l04-metoder",
+   "l11-vr1",
+   "aapne",
+   "l14-vr2",
+   "l05-tangible",
+   "l09-prosjekter"
+  ]
+ },
+ {
+  "id": "tema-l01",
+  "title": "Forelesning 1: Introduksjon til HCI og interaksjonsdesign",
+  "short": "F1 · Introduksjon",
+  "kind": "temasett",
+  "order": 1,
+  "blurb": "HCI- og IxD-definisjoner, usability goals, Normans prinsipper, affordances og UCD. 12 nye oppgaver.",
+  "featured": "",
+  "totalPoints": 50,
+  "duration_min": 180,
+  "nTasks": 19,
+  "topics": [
+   "l01-intro",
+   "l07-evaluering",
+   "aapne"
+  ],
+  "topic": "l01-intro"
+ },
+ {
+  "id": "tema-l02",
+  "title": "Forelesning 2: User Experience (UX)",
+  "short": "F2 · User Experience",
+  "kind": "temasett",
+  "order": 2,
+  "blurb": "UX-definisjoner (ISO, Hassenzahl), hedonisk og pragmatisk kvalitet, be/do/motor-goals, double diamond. 12 nye oppgaver.",
+  "featured": "",
+  "totalPoints": 12,
+  "duration_min": 180,
+  "nTasks": 12,
+  "topics": [
+   "l02-ux"
+  ],
+  "topic": "l02-ux"
+ },
+ {
+  "id": "tema-l03",
+  "title": "Forelesning 3: Requirements gathering & analysis",
+  "short": "F3 · Krav",
+  "kind": "temasett",
+  "order": 3,
+  "blurb": "Kravtyper, innsamlingsmetoder, triangulering, kvalitativ og kvantitativ analyse, personas, user stories og scenarioer. 12 nye oppgaver.",
+  "featured": "",
+  "totalPoints": 24,
+  "duration_min": 180,
+  "nTasks": 15,
+  "topics": [
+   "l03-krav",
+   "l04-metoder",
+   "aapne"
+  ],
+  "topic": "l03-krav"
+ },
+ {
+  "id": "tema-l04",
+  "title": "Forelesning 4: Research methods i HCI",
+  "short": "F4 · Research methods",
+  "kind": "temasett",
+  "order": 4,
+  "blurb": "Utvalgsstrategier, kvalitative og kvantitative metoder, contextual inquiry, diary studies, tematisk analyse, statistikk. 13 nye oppgaver.",
+  "featured": "",
+  "totalPoints": 28,
+  "duration_min": 180,
+  "nTasks": 20,
+  "topics": [
+   "l04-metoder",
+   "l03-krav",
+   "l07-evaluering"
+  ],
+  "topic": "l04-metoder"
+ },
+ {
+  "id": "tema-l05",
+  "title": "Forelesning 5: Tangibles, tabletop og interaktive rom",
+  "short": "F5 · Tangibles",
+  "kind": "temasett",
+  "order": 5,
+  "blurb": "TUI, design thinking, pseudo-haptikk, eye-tracking (TV 2), Wizard of Oz, NASA-TLX/SUS og prototyping. 11 nye oppgaver.",
+  "featured": "",
+  "totalPoints": 34,
+  "duration_min": 180,
+  "nTasks": 14,
+  "topics": [
+   "l05-tangible",
+   "aapne",
+   "l09-prosjekter",
+   "eldre"
+  ],
+  "topic": "l05-tangible"
+ },
+ {
+  "id": "tema-l06",
+  "title": "Forelesning 6: Interaction & interfaces",
+  "short": "F6 · Interaction & interfaces",
+  "kind": "temasett",
+  "order": 6,
+  "blurb": "Problem space, conceptual models, interface metaphors, de fem interaksjonstypene og grensesnittyper. 12 nye oppgaver.",
+  "featured": "",
+  "totalPoints": 27,
+  "duration_min": 180,
+  "nTasks": 16,
+  "topics": [
+   "l06-interaksjon",
+   "aapne"
+  ],
+  "topic": "l06-interaksjon"
+ },
+ {
+  "id": "tema-l07",
+  "title": "Forelesning 7: Evaluering og empiriske metoder",
+  "short": "F7 · Evaluering",
+  "kind": "temasett",
+  "order": 7,
+  "blurb": "Cognitive walkthrough, Nielsens heuristikker, lab vs. felt, variabler, within/between, think aloud, NASA-TLX, PAD og AttrakDiff. 14 nye oppgaver.",
+  "featured": "",
+  "totalPoints": 67,
+  "duration_min": 180,
+  "nTasks": 28,
+  "topics": [
+   "l07-evaluering",
+   "l01-intro",
+   "l04-metoder"
+  ],
+  "topic": "l07-evaluering"
+ },
+ {
+  "id": "tema-l09",
+  "title": "Forelesning 9: Eksempler på HCI-prosjekter",
+  "short": "F9 · HCI-prosjekter",
+  "kind": "temasett",
+  "order": 9,
+  "blurb": "HaptiColor, RAMPARTS (multi-device rundt tabletops) og AI Eyes on the Road. Metoder, designvalg og funn. 12 nye oppgaver.",
+  "featured": "",
+  "totalPoints": 26,
+  "duration_min": 180,
+  "nTasks": 15,
+  "topics": [
+   "l09-prosjekter",
+   "l12-kognisjon",
+   "aapne",
+   "l05-tangible"
+  ],
+  "topic": "l09-prosjekter"
+ },
+ {
+  "id": "tema-l11",
+  "title": "Forelesning 11: VR/AR 1 – immersive systemer",
+  "short": "F11 · VR/AR 1",
+  "kind": "temasett",
+  "order": 11,
+  "blurb": "XR-begreper, reality–virtuality-kontinuumet, CAVE, tracking, DoF, latency, locomotion og presence/immersion. 13 nye oppgaver.",
+  "featured": "",
+  "totalPoints": 41,
+  "duration_min": 180,
+  "nTasks": 20,
+  "topics": [
+   "l11-vr1",
+   "aapne",
+   "l14-vr2"
+  ],
+  "topic": "l11-vr1"
+ },
+ {
+  "id": "tema-l12",
+  "title": "Forelesning 12: Kognitive aspekter",
+  "short": "F12 · Kognisjon",
+  "kind": "temasett",
+  "order": 12,
+  "blurb": "Persepsjon, Gestaltlover, farger, perifert syn, minne, oppmerksomhet, recognition vs. recall og gulf of execution. 14 nye oppgaver.",
+  "featured": "",
+  "totalPoints": 18,
+  "duration_min": 180,
+  "nTasks": 18,
+  "topics": [
+   "l12-kognisjon",
+   "l09-prosjekter"
+  ],
+  "topic": "l12-kognisjon"
+ },
+ {
+  "id": "tema-l14",
+  "title": "Forelesning 14: VR/AR 2 – bruk og etikk",
+  "short": "F14 · VR/AR 2",
+  "kind": "temasett",
+  "order": 14,
+  "blurb": "Immersiv journalistikk, empati-maskinen, sosial VR, medisinsk VR, dual use, samtykke, komfort og tilgjengelighet. 11 nye oppgaver.",
+  "featured": "",
+  "totalPoints": 21,
+  "duration_min": 180,
+  "nTasks": 12,
+  "topics": [
+   "l14-vr2",
+   "aapne",
+   "l11-vr1"
+  ],
+  "topic": "l14-vr2"
+ },
+ {
+  "id": "tema-eldre",
+  "title": "Eldre eksamenstemaer: GOMS, KLM, Fitts, OmniVib, anbefalingssystemer",
+  "short": "Eldre temaer",
+  "kind": "temasett",
+  "order": 30,
+  "blurb": "Oppgaver fra H22 og H23 om temaer som ikke er med i årets forelesninger. Lav prioritet.",
+  "featured": "",
+  "totalPoints": 68,
+  "duration_min": 180,
+  "nTasks": 12,
+  "topics": [
+   "eldre",
+   "aapne",
+   "l05-tangible"
+  ],
+  "topic": "eldre"
+ }
+]

@@ -1,0 +1,10 @@
+id: tema-eldre
+title: "Eldre eksamenstemaer: GOMS, KLM, Fitts, OmniVib, anbefalingssystemer"
+short: "Eldre temaer"
+kind: temasett
+topic: eldre
+order: 30
+blurb: Oppgaver fra H22 og H23 om temaer som ikke er med i årets forelesninger. Lav prioritet.
+note: |
+  Disse temaene er **ikke** med i årets *Exam Contents*. Ta settet hvis du har tid til overs, og les [manualen](manual.html#goms-klm).
+sections: []

@@ -1,0 +1,180 @@
+id: tema-l11
+title: "Forelesning 11: VR/AR 1 – immersive systemer"
+short: "F11 · VR/AR 1"
+kind: temasett
+topic: l11-vr1
+order: 11
+blurb: XR-begreper, reality–virtuality-kontinuumet, CAVE, tracking, DoF, latency, locomotion og presence/immersion. 13 nye oppgaver.
+note: |
+  13 nye flervalgsoppgaver om forelesning 11. Les gjerne [manualen](manual.html#xr-def) først.
+sections:
+  - title: Forelesning 11
+    tasks:
+      - prompt: |
+          In the lecture, XR (extended reality) was described as:
+        options:
+          - text: an umbrella term for immersive systems, including VR, AR and MR
+            correct: true
+            why: X står for alle nåværende og fremtidige varianter av spatial computing.
+          - text: a specific brand of VR headset
+            why: Feil.
+          - text: another word for 360-degree video
+            why: For snevert.
+          - text: a type of command-line interface
+            why: Feil.
+
+      - prompt: |
+          A furniture app shows a virtual sofa in your real living room through your phone camera. On the reality–virtuality continuum this is:
+        options:
+          - text: augmented reality
+            correct: true
+            why: Virtuelt innhold lagt oppå den virkelige verden.
+          - text: augmented virtuality
+            why: AV er virkelige objekter i en virtuell verden.
+          - text: virtual reality
+            why: VR erstatter verden helt.
+          - text: real environment only
+            why: Det er virtuelt innhold i bildet.
+
+      - prompt: |
+          A VR user sees their real hands, captured by cameras, inside an otherwise fully virtual world. On Milgram & Kishino's continuum this is closest to:
+        options:
+          - text: augmented virtuality
+            correct: true
+            why: Virkelige objekter tatt inn i en virtuell verden.
+          - text: augmented reality
+            why: I AR er virkeligheten grunnlaget.
+          - text: real environment
+            why: Verden er virtuell.
+          - text: a wearable HUD
+            why: En HUD er ikke forankret i rommet.
+
+      - prompt: |
+          What distinguishes AR from a wearable heads-up display (HUD) on smart glasses, according to the lecture?
+        options:
+          - text: AR registers content in 3D space so it stays in place when you move; a HUD shows information in view but not anchored to the world.
+            correct: true
+            why: «Smart glasses are not (always) AR».
+          - text: A HUD always fully replaces the real world.
+            why: Det er VR.
+          - text: AR never uses cameras.
+            why: AR bruker ofte kameraer.
+          - text: There is no difference.
+            why: Forelesningen understreket forskjellen.
+
+      - prompt: |
+          Which VR system, built by Ivan Sutherland in 1968, was described as an early head-mounted display ("the ultimate display")?
+        options:
+          - text: The Sword of Damocles
+            correct: true
+            why: Tenkt ut i 1965, bygget i 1968.
+          - text: Sensorama
+            why: Morton Heilig, 1962. En multisensorisk maskin.
+          - text: Virtual Boy
+            why: Nintendo, 1995.
+          - text: Oculus Rift DK1
+            why: "Oculus Rift DK1 kom i 2012."
+
+      - prompt: |
+          Sensorama (1962) by Morton Heilig is known for:
+        options:
+          - text: combining 3D film with sound, vibration, wind and smell
+            correct: true
+            why: En tidlig multisensorisk opplevelse.
+          - text: being the first smartphone VR viewer
+            why: Det er Google Cardboard (2014).
+          - text: room-scale tracking with base stations
+            why: Moderne VR.
+          - text: the DataGlove
+            why: VPL Research.
+
+      - prompt: |
+          A headset that uses cameras on the headset itself to read the room and track its position uses:
+        options:
+          - text: inside-out tracking
+            correct: true
+            why: Kameraer på headsettet. Outside-in bruker sensorer i rommet.
+          - text: outside-in tracking
+            why: Sensorer eller basestasjoner i rommet følger headsettet.
+          - text: 3DoF only
+            why: DoF handler om hva som spores, ikke hvordan.
+          - text: passthrough AR
+            why: Passthrough handler om å vise kamerabildet til brukeren.
+
+      - prompt: |
+          A 360-degree video lets you look around from a fixed point but not move through the scene. Which degrees of freedom does it support?
+        options:
+          - text: 3DoF (rotation only)
+            correct: true
+            why: Pitch, yaw og roll. 6DoF legger til posisjon.
+          - text: 6DoF (rotation and position)
+            why: Krever en 3D-verden du kan bevege deg i.
+          - text: 0DoF
+            why: Du kan snu hodet.
+          - text: 9DoF
+            why: Ikke et begrep fra forelesningen.
+
+      - prompt: |
+          What is motion-to-photon latency, and why does it matter?
+        options:
+          - text: The time between moving and seeing the updated view; low latency and high frame rates reduce cybersickness.
+            correct: true
+            why: Når bildet henger etter, merker kroppen det.
+          - text: The time needed to put on a headset.
+            why: Feil.
+          - text: The brightness of the display.
+            why: Feil.
+          - text: The delay before a VR game loads.
+            why: Feil.
+
+      - prompt: |
+          Which locomotion technique is comfortable but breaks continuity?
+        options:
+          - text: Teleportation
+            correct: true
+            why: Pek og hopp. Behagelig, men bryter kontinuiteten.
+          - text: Continuous locomotion with a thumbstick
+            why: Naturlig, men kan gi cybersickness.
+          - text: Room-scale walking
+            why: Begrenset av rommet.
+          - text: Redirected walking
+            why: Fra forelesning 6. Ikke en av de tre teknikkene her.
+
+      - prompt: |
+          According to Slater (2003), what is the difference between immersion and presence?
+        options:
+          - text: Immersion is an objective property of what the system delivers; presence is the user's subjective response.
+            correct: true
+            why: Immersion = system, presence = følelse.
+          - text: Presence is a technical property; immersion is a feeling.
+            why: Motsatt.
+          - text: They mean exactly the same.
+            why: Slater skiller dem tydelig.
+          - text: Immersion only exists in AR.
+            why: Feil.
+
+      - prompt: |
+          In Slater's account of presence, the illusion that "the events are really happening", which can occur even with low visual fidelity, is called:
+        options:
+          - text: plausibility illusion
+            correct: true
+            why: Plausibility handler om hendelsene. Place illusion handler om å være på stedet.
+          - text: place illusion
+            why: Place illusion er følelsen av å være der, gjennom sensorimotoriske sammenhenger.
+          - text: homuncular flexibility
+            why: Å styre ikke-menneskelige kropper.
+          - text: change blindness
+            why: Et kognitivt fenomen.
+
+      - prompt: |
+          In Kelling et al.'s hierarchy of needs for UX in VR, which level is at the bottom and must be satisfied first?
+        options:
+          - text: Physical comfort
+            correct: true
+            why: Hvis brukeren blir kvalm, hjelper ikke resten.
+          - text: Storytelling
+            why: Nær toppen.
+          - text: Satisfaction
+            why: Øverst.
+          - text: Audiovisual quality
+            why: Tredje nivå.

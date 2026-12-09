@@ -1,0 +1,15 @@
+[
+  {"id": "l01-intro", "lecture": "1 · 18. aug", "name": "Introduksjon: HCI og interaksjonsdesign", "freq": 3, "manual": "hci-def"},
+  {"id": "l02-ux", "lecture": "2 · 25. aug", "name": "User Experience (UX)", "freq": 3, "manual": "experience"},
+  {"id": "l03-krav", "lecture": "3 · 1. sep", "name": "Requirements gathering & analysis", "freq": 2, "manual": "krav-def"},
+  {"id": "l04-metoder", "lecture": "4 · 8. sep", "name": "Research methods i HCI", "freq": 2, "manual": "sampling"},
+  {"id": "l05-tangible", "lecture": "5 · 15. sep", "name": "Tangibles, tabletop og interaktive rom", "freq": 2, "manual": "tui"},
+  {"id": "l06-interaksjon", "lecture": "6 · 22. sep", "name": "Interaction & interfaces", "freq": 2, "manual": "problem-space"},
+  {"id": "l07-evaluering", "lecture": "7 · 29. sep", "name": "Evaluering og empiriske metoder", "freq": 3, "manual": "eval-goals"},
+  {"id": "l09-prosjekter", "lecture": "9 · 13. okt", "name": "HCI-prosjekter: prototyper og evaluering", "freq": 3, "manual": "hapticolor"},
+  {"id": "l11-vr1", "lecture": "11 · 27. okt", "name": "VR/AR 1: immersive systemer", "freq": 2, "manual": "xr-def"},
+  {"id": "l12-kognisjon", "lecture": "12 · 3. nov", "name": "Kognitive aspekter: persepsjon, minne, oppmerksomhet", "freq": 3, "manual": "perception-bias"},
+  {"id": "l14-vr2", "lecture": "14 · 17. nov", "name": "VR/AR 2: bruk og etikk", "freq": 2, "manual": "vr-use"},
+  {"id": "aapne", "name": "Åpne oppgaver: prosjekt, prototyping og design", "freq": 3, "manual": "open-howto"},
+  {"id": "eldre", "name": "Eldre eksamenstemaer (GOMS, KLM, Fitts, anbefalingssystemer)", "freq": 0, "manual": "goms-klm"}
+]

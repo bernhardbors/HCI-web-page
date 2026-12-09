@@ -1,0 +1,154 @@
+id: tema-l05
+title: "Forelesning 5: Tangibles, tabletop og interaktive rom"
+short: "F5 · Tangibles"
+kind: temasett
+topic: l05-tangible
+order: 5
+blurb: TUI, design thinking, pseudo-haptikk, eye-tracking (TV 2), Wizard of Oz, NASA-TLX/SUS og prototyping. 11 nye oppgaver.
+note: |
+  11 nye flervalgsoppgaver om forelesning 5. Foreleser spør ikke om detaljer i forskningseksemplene, men om begrepene de illustrerer. Les gjerne [manualen](manual.html#tui) først.
+sections:
+  - title: Forelesning 5
+    tasks:
+      - prompt: |
+          Which description best fits a tangible user interface (TUI)?
+        options:
+          - text: Interaction through physical objects that are sensed by the system and coupled to digital information
+            correct: true
+            why: Sensorbasert interaksjon med fysiske objekter.
+          - text: Interaction through voice commands only
+            why: Det er et stemmegrensesnitt.
+          - text: A graphical interface with windows, icons, menus and a pointer
+            why: Det er WIMP/GUI.
+          - text: Controlling a device with brain waves
+            why: Det er BCI.
+
+      - prompt: |
+          In the design thinking process presented by Onishi, which phase aims to understand users' explicit and latent needs?
+        options:
+          - text: Empathize
+            correct: true
+            why: Empathize → Define → Ideate → Prototype → Test. Empathize handler om å forstå brukeren.
+          - text: Define
+            why: Define formulerer nøkkelspørsmålet.
+          - text: Ideate
+            why: Ideate handler om å finne løsninger.
+          - text: Test
+            why: Test måler effekten.
+
+      - prompt: |
+          A research team wants to compare how demanding it feels to rearrange an office with robotic partitions versus conventional partitions. Which instrument fits best?
+        options:
+          - text: NASA-TLX
+            correct: true
+            why: Måler opplevd arbeidsbelastning. Ble brukt i WaddleWalls-studien sammen med SUS.
+          - text: AttrakDiff
+            why: Måler hedonisk og pragmatisk kvalitet, ikke arbeidsbelastning.
+          - text: Web analytics
+            why: Måler bruk av nettsider.
+          - text: Snowball sampling
+            why: En utvalgsstrategi, ikke et måleinstrument.
+
+      - prompt: |
+          The System Usability Scale (SUS) is:
+        options:
+          - text: a standardised questionnaire measuring the perceived usability of a product or system
+            correct: true
+            why: Rask og sammenlignbar usability-score.
+          - text: a physiological measure of arousal
+            why: Det er f.eks. GSR.
+          - text: a method where experts walk through a task step by step
+            why: Det er cognitive walkthrough.
+          - text: a six-dimension workload measure
+            why: Det er NASA-TLX.
+
+      - prompt: |
+          In pseudo-haptics (BouncyScreen), what happens when the control/display gain is less than 1 (the screen moves less than the user's hand)?
+        options:
+          - text: The object feels heavier.
+            correct: true
+            why: Kort bevegelse oppleves som tyngde. Gain > 1 føles lett.
+          - text: The object feels lighter.
+            why: Det gjelder gain > 1.
+          - text: The user loses the sense of presence.
+            why: Forsøket fant tvert imot mer presence med skjermbevegelse.
+          - text: Nothing, gain has no perceptual effect.
+            why: Gain påvirker opplevd vekt.
+
+      - prompt: |
+          Why was mid-air drawing in VR a problem that UbiSurface tried to solve?
+        options:
+          - text: Mid-air interaction is unstable and causes arm fatigue.
+            correct: true
+            why: Problemet som motiverte den robotiske berøringsflaten.
+          - text: VR headsets cannot track hands.
+            why: Hender kan spores.
+          - text: Users prefer keyboards in VR.
+            why: Ikke poenget.
+          - text: Mid-air drawing is too fast.
+            why: Feil.
+
+      - prompt: |
+          In the TV 2 control-room study, gaze moving across many monitors was described as:
+        options:
+          - text: ambient mode of visual attention
+            correct: true
+            why: Ambient betyr oversikt over mange skjermer. Focal betyr at blikket holdes innenfor et smalt område.
+          - text: focal mode of visual attention
+            why: Focal er når blikket holder seg innenfor et smalt område.
+          - text: change blindness
+            why: Change blindness er å ikke merke endringer.
+          - text: peripheral blindness
+            why: Ikke et begrep fra forelesningen.
+
+      - prompt: |
+          Why would researchers use eye-tracking in a TV production control room rather than only interviewing the producers?
+        options:
+          - text: Eye-tracking shows where attention actually goes, which people may not be able to report accurately.
+            correct: true
+            why: Atferdsbasert og objektivt mål. Det folk *sier*, kan avvike fra det de *gjør*.
+          - text: Eye-tracking tells researchers why producers make each decision.
+            why: Viser hvor, ikke hvorfor. Derfor kombineres det med intervjuer.
+          - text: Interviews are not allowed in professional settings.
+            why: Feil.
+          - text: Eye-tracking measures workload on six dimensions.
+            why: Det er NASA-TLX.
+
+      - prompt: |
+          In a study, participants believed they were talking to an intelligent VR agent, but a hidden researcher was actually executing their commands. This method is called:
+        options:
+          - text: Wizard of Oz
+            correct: true
+            why: En skjult person simulerer systemets intelligens, så man kan studere teknologi som ikke finnes ennå.
+          - text: Cognitive walkthrough
+            why: Ekspertinspeksjon uten brukere.
+          - text: Contextual inquiry
+            why: Observasjon og intervju i naturlig miljø.
+          - text: A/B testing
+            why: Sammenligning av live versjoner.
+
+      - prompt: |
+          In the generative-AI VR study, participants said "Undo that" and "Make this desk longer". Which finding does this illustrate?
+        options:
+          - text: Shared memory
+            correct: true
+            why: Brukerne forventet å kunne referere til tidligere tilstander.
+          - text: Embodied prompts
+            why: Embodied prompts er tale kombinert med gester («put it HERE»).
+          - text: Common sense
+            why: Common sense er at verktøyet skal oppføre seg fornuftig («open it in a normal way»).
+          - text: Embodied knowledge
+            why: Embodied knowledge er forventningen om at agenten kjenner scenen og brukerens posisjon («to my right»).
+
+      - prompt: |
+          Which is an advantage of low-fidelity prototypes over high-fidelity prototypes?
+        options:
+          - text: They are quick and cheap to make and change, so many alternatives can be explored early.
+            correct: true
+            why: Den viktigste fordelen med low-fi.
+          - text: They allow precise measurement of task completion times with final visuals.
+            why: Det er en fordel med high-fi.
+          - text: They look and feel exactly like the final product.
+            why: Det beskriver high-fi.
+          - text: They are better for convincing investors of the final look.
+            why: High-fi brukes ofte til å «selge» ideen.

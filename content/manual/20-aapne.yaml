@@ -1,0 +1,93 @@
+parts:
+  - title: "Åpne oppgaver: slik skriver du svarene"
+    intro: |
+      Tre åpne oppgaver gir ca. 27 % av karakteren, like mye som ni flervalg. Foreleser har sagt at to av dem trolig blir i stil med «Hvilken designmetode brukte du i prosjektet, og hvorfor?» og «Hvilken evalueringsmetode brukte du, og hvorfor?». Den tredje har tidligere vært en designoppgave eller en drøfting (prototyping, AR vs. VR, IUI, anbefalingssystemer, user stories). Fyll ut [prosjektkortet](prosjekt.html) og øv i [settet med åpne oppgaver](eksamen.html?id=tema-aapne&modus=ovelse).
+    sections:
+      - id: open-howto
+        title: Oppskrift for et godt svar
+        keys: name · how · why · reflect · word limit · structure
+        topics: [aapne]
+        practice: ['h25:15', 'h23:15', 'h22:15']
+        body: |
+          :::metode Navngi – Hvordan – Hvorfor – Refleksjon
+          1. **Navngi** metoden presist med kursbegrepet (1 setning). *«We applied a user-centred, iterative design process structured by the Double Diamond.»*
+          2. **Hvordan** dere brukte den, konkret (2–3 setninger): hvem, hvor mange, hvilke artefakter (personas, skisser, Figma) og hvilke oppgaver.
+          3. **Hvorfor**, begrunnet med kursets argumenter (2–3 setninger): tidlig fase, billig, involverer brukere, finner problemer tidlig, gir tall eller forståelse …
+          4. **Refleksjon** (1–2 setninger): én begrensning eller alternativ, og hva funnene førte til i neste iterasjon.
+          :::
+
+          **Ordgrensen** har vært 130–200 ord, og årets er ikke kunngjort. 150 ord er omtrent 4 korte avsnitt. Sensor leser etter **begreper brukt riktig** og **begrunnelser**, ikke lange beskrivelser av appen. Prosjektet er bare utgangspunktet: «Det er ikke en ny vurdering av selve prosjektet» (foreleser).
+
+          :::pass
+          - Ikke bare **list opp** metoder. Hver metode trenger et *hvorfor*.
+          - Ikke bland **design**metode og **evaluerings**metode. Les spørsmålet nøye.
+          - Ikke skriv generelle definisjoner uten å knytte dem til prosjektet.
+          - Svar på **alle** delene av spørsmålet (H25 Q16 hadde fire nummererte deler: svar «1: …, 2: …»).
+          :::
+
+          **Metoder foreleser nevnte som relevante for de åpne oppgavene:**
+
+          | Designmetoder og tilnærminger | Evalueringsmetoder |
+          |---|---|
+          | User-centred design | Usability testing og eksperimenter |
+          | Low- og high-fidelity prototyping | Feltstudier |
+          | Iterativ design | In-the-wild-studier |
+          | Konseptuell design | Ekspertinspeksjon |
+          | Double Diamond | Heuristisk evaluering |
+          | Ulike UX-metoder | Cognitive walkthrough |
+
+      - id: open-design
+        title: Mal – «Justify your design method(s)»
+        keys: UCD · iterative · double diamond · personas · prototyping · template
+        topics: [aapne, l01-intro, l02-ux]
+        body: |
+          :::eksempel Mal (fyll inn fra prosjektkortet)
+          **Method.** «We followed a *user-centred, iterative design* process structured by the *Double Diamond*.»
+
+          **How.** «In the discover/define phase we did [desk research / competitive analysis of X] and [N interviews], and summarised the findings as [personas and user stories]. We then sketched [N] *low-fidelity* alternatives on paper, chose one in a group workshop, and built a *high-fidelity* clickable prototype in Figma.»
+
+          **Why.** «UCD keeps the real users' goals and context in focus instead of our own assumptions. Iterating with cheap low-fi prototypes let us find and fix problems early, when changes are cheap, before investing time in hi-fi.»
+
+          **Reflection.** «A limitation was that we had few real users, so some decisions rested on the personas. The evaluation of version 1 led us to [change] in version 2.»
+          :::
+
+          **Begreper som gir uttelling:** problem space / design space, conceptual model, personas, scenarios, user stories, low-/high-fidelity, iterasjon, brukermedvirkning, be-/do-/motor-goals, Normans prinsipper og Nielsens heuristikker som designretningslinjer.
+
+      - id: open-eval
+        title: Mal – «Justify your evaluation method(s)»
+        keys: heuristic evaluation · cognitive walkthrough · usability test · think aloud · SUS · NASA-TLX · triangulation · template
+        topics: [aapne, l07-evaluering]
+        body: |
+          :::eksempel Mal (fyll inn fra prosjektkortet)
+          **Method.** «We combined a *heuristic evaluation* of the existing app with *usability tests using think-aloud* on our prototype, followed by the *SUS* questionnaire.»
+
+          **How.** «Three of us independently inspected the target app against Nielsen's 10 heuristics and merged the problems by severity. Later, five participants from our target group solved three realistic tasks on the Figma prototype while thinking aloud; we noted errors and completion, and they filled in SUS.»
+
+          **Why.** «Heuristic evaluation is cheap, fast and needs no users, so it suited the early analysis of the existing app. Think-aloud tests with real users show *why* they struggle, which experts can miss, and SUS gives a comparable usability score. Combining them (triangulation) made the findings more reliable.»
+
+          **Reflection.** «Five students is a small, convenience sample and thinking aloud may alter behaviour, but the recurring problems (e.g. [X]) were clear and led to [change].»
+          :::
+
+          :::ide Koble metode til mål
+          Ingen brukere ennå → **inspeksjon** (heuristic evaluation, cognitive walkthrough). Forstå *hvorfor* → **think aloud**. Tall og sammenligning → **eksperiment, SUS, NASA-TLX, A/B**. Ekte kontekst → **feltstudie / in the wild**.
+          :::
+
+      - id: open-other
+        title: Drøftingsoppgaver – prototyping, AR vs. VR, IUI, user stories
+        keys: low-fi vs hi-fi · AR or VR · intelligent user interface · user stories · recommender · accessibility
+        topics: [aapne, l11-vr1, l05-tangible]
+        practice: ['h25:16', 'h25:17', 'h22:17', 'h23:18']
+        body: |
+          **Tidligere drøftings- og designoppgaver:**
+
+          | Eksamen | Oppgave | Hva sensor ser etter |
+          |---|---|---|
+          | H22, H25 | Fordeler med low-fi over hi-fi prototyping, med ett eksempel på hver | Billig, raskt, lett å endre og kaste, fokus på konsept, brukere tør å kritisere, mange alternativer. Eksempler: papirprototype/storyboard vs. klikkbar Figma-prototype. |
+          | H22 | AR eller VR for en møbelbutikk? | Velg og begrunn: **AR**, fordi kunden ser møbelet i sin egen stue (skala, farger, plass) på mobilen de allerede har. Gi et konkret app-eksempel. Nevn gjerne en svakhet ved VR (krever headset, isolerer fra rommet). |
+          | H25 | Foreslå et IUI for å steke pannekaker: 1) funksjonalitet, 2) UI-design, 3) enhet, 4) risiko | Svar på alle fire deler. Kombiner AI-funksjon (sensorer, tilpasning, brukermodell) med HCI-prinsipper (feedback, synlighet, multimodal input, håndfrihet). Risiko: feil som brenner maten, overdreven tillit, personvern, distraksjon (jf. Clippy). |
+          | H22, H23 | Bedre tilgjengelighet på en nyhetsside med et anbefalingssystem, og hvilke data som trengs | Personalisering (lesenivå, opplesning, format), implisitte data (klikk, lesetid) vs. eksplisitte (vurderinger, innstillinger), og personvern/samtykke. |
+          | H23 | 2–3 user stories for et fjernstyrt intelligent laboratorium med fokus på inkludering | Riktig format: «As a [user], I want [behavior] so that [goal]», med ulike brukere (f.eks. rullestolbruker, døv, nettbasert student). |
+
+          :::ide
+          Bruk **minst to begreper fra kurset** i hvert svar, og knytt dem til eksempelet ditt. Det skiller et faglig svar fra et hverdagslig svar.
+          :::

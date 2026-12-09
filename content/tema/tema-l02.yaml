@@ -1,0 +1,167 @@
+id: tema-l02
+title: "Forelesning 2: User Experience (UX)"
+short: "F2 · User Experience"
+kind: temasett
+topic: l02-ux
+order: 2
+blurb: UX-definisjoner (ISO, Hassenzahl), hedonisk og pragmatisk kvalitet, be/do/motor-goals, double diamond. 12 nye oppgaver.
+note: |
+  12 nye flervalgsoppgaver om forelesning 2. Les gjerne [manualen](manual.html#experience) først.
+sections:
+  - title: Forelesning 2
+    tasks:
+      - prompt: |
+          ISO 9241-210 defines user experience as:
+        options:
+          - text: A person's perceptions and responses resulting from the use and/or anticipated use of a product, system or service.
+            correct: true
+            why: ISO 9241-210. Merk «anticipated use», så UX begynner før bruk.
+          - text: The extent to which a product can be used by specified users to achieve specified goals with effectiveness, efficiency and satisfaction.
+            why: Det er usability (ISO 9241-11).
+          - text: The visual quality and aesthetics of a product's interface.
+            why: For snevert. UX handler om alle oppfatninger og reaksjoner.
+          - text: The number of tasks a user can complete per hour with a system.
+            why: Det er et mål på efficiency.
+
+      - prompt: |
+          According to the ISO note on user experience, UX includes the user's emotions, beliefs, perceptions and responses that occur:
+        options:
+          - text: before, during and after use
+            correct: true
+            why: UX dekker hele forløpet, også forventninger før bruk og refleksjon etterpå.
+          - text: only during use
+            why: For snevert.
+          - text: only after use, when the user reflects
+            why: For snevert.
+          - text: only when the product fails
+            why: UX gjelder all bruk, ikke bare feil.
+
+      - prompt: |
+          Hassenzahl's first definition describes UX as:
+        options:
+          - text: a momentary, primarily evaluative feeling (good–bad) while interacting with a product or service
+            correct: true
+            why: Hassenzahls første definisjon.
+          - text: all aspects of the end user's interaction with the company, its services, and its products
+            why: Det er Nielsen & Normans definisjon.
+          - text: how a product behaves and is used by people in the real world
+            why: Det er Preece et al. (2015).
+          - text: the extent to which a product is error-free and fast
+            why: Handler om usability eller efficiency.
+
+      - prompt: |
+          A fitness app lets users share achievements with friends, which makes them feel "related to others". In Hassenzahl's terms, this supports a:
+        options:
+          - text: be-goal, through hedonic quality
+            correct: true
+            why: Being related to others er et be-goal, og støtten til be-goals er hedonisk kvalitet.
+          - text: do-goal, through pragmatic quality
+            why: Do-goals er oppgaver som «registrere en løpetur».
+          - text: motor-goal, through concrete design
+            why: Motor-goals er de konkrete handlingene (trykke på en knapp).
+          - text: do-goal, through hedonic quality
+            why: Feil kobling. Do-goals hører til pragmatisk kvalitet.
+
+      - prompt: |
+          "Finding a book in an online bookstore" is, according to Hassenzahl (2008), an example of a:
+        options:
+          - text: do-goal
+            correct: true
+            why: Konkrete oppgaver er do-goals, og de støttes av pragmatisk kvalitet.
+          - text: be-goal
+            why: Be-goals er tilstander som «being competent» eller «being special».
+          - text: motor-goal
+            why: Motor-goals er handlinger som «klikk på søkeknappen».
+          - text: hedonic goal
+            why: Ikke et begrep Hassenzahl bruker. Hedonisk kvalitet støtter be-goals.
+
+      - prompt: |
+          Hassenzahl suggests designing for UX on three levels. Which ordering of the questions is correct, from top to bottom?
+        options:
+          - text: Why (be-goals) → What (do-goals) → How (motor-goals)
+            correct: true
+            why: Start med hvorfor, deretter hva, og til slutt hvordan (det konkrete designet).
+          - text: How (motor-goals) → What (do-goals) → Why (be-goals)
+            why: Motsatt rekkefølge.
+          - text: What (be-goals) → Why (do-goals) → How (motor-goals)
+            why: Feil kobling mellom spørsmål og mål.
+          - text: Why (do-goals) → How (be-goals) → What (motor-goals)
+            why: Feil kobling.
+
+      - prompt: |
+          According to Hassenzahl's second definition, what is the role of pragmatic quality?
+        options:
+          - text: It facilitates the potential fulfilment of be-goals.
+            correct: true
+            why: Pragmatisk kvalitet (do-goals) gjør det *mulig* å oppfylle be-goals, men oppfyller dem ikke alene.
+          - text: It is the only part of UX that matters.
+            why: Hassenzahl vektlegger nettopp hedonisk kvalitet.
+          - text: It describes how beautiful a product is.
+            why: Skjønnhet er nærmere hedonisk kvalitet.
+          - text: It replaces the need to understand users' psychological needs.
+            why: Motsatt. God UX kommer av å oppfylle psykologiske behov.
+
+      - prompt: |
+          Which of the following is a self-oriented psychological need in Hassenzahl's account of good UX?
+        options:
+          - text: Stimulation
+            correct: true
+            why: Autonomy, competency og stimulation er selvrettede. Relatedness og popularity er andrerettede.
+          - text: Popularity
+            why: Andrerettet.
+          - text: Relatedness
+            why: Andrerettet.
+          - text: Efficiency
+            why: En usability-kvalitet, ikke et psykologisk behov.
+
+      - prompt: |
+          The lecture asked: "Can you design a user experience?" What was the answer?
+        options:
+          - text: No, because UX also depends on the user and the context, which you cannot design, but understanding them helps you design for UX.
+            correct: true
+            why: Poenget fra forelesningen.
+          - text: Yes, a skilled designer fully controls the user's experience.
+            why: Designeren styrer bare produktet, ikke brukeren og konteksten.
+          - text: Yes, as long as the product passes a usability test.
+            why: Usability er ikke det samme som UX.
+          - text: No, because UX can only be measured, not influenced.
+            why: Designet påvirker UX, men bestemmer den ikke alene.
+
+      - prompt: |
+          In the Double Diamond model, the first diamond is often described as:
+        options:
+          - text: "Designing the right thing"
+            correct: true
+            why: Discover og define problemet (problem space). Den andre diamanten er «designing the thing right».
+          - text: "Designing the thing right"
+            why: Det er den andre diamanten (develop og deliver).
+          - text: "Testing the thing thoroughly"
+            why: Ikke en del av modellen.
+          - text: "Building the minimum viable product"
+            why: Et begrep fra lean startup, ikke fra Double Diamond.
+
+      - prompt: |
+          In the brief history of "the user", the 1970s–80s view was characterised by:
+        options:
+          - text: cognitivist models of a person in front of a screen and keyboard performing well-described tasks
+            correct: true
+            why: F.eks. Card, Moran & Newell (1983). En forenklet modell for å lage brukbare systemer.
+          - text: the user as a social actor whose actions are richly contextualised
+            why: Det er 80–90-tallet.
+          - text: consumers and applications that are non-work, non-purposeful and non-rational
+            why: Det er 90–00-tallet (Bødker, 2006).
+          - text: inclusion, accessibility and cultural differences
+            why: Det er dagens «age of UX».
+
+      - prompt: |
+          McCarthy and Wright (2004) argue that experience is difficult to define because:
+        options:
+          - text: it is reflexive and as ever-present as swimming in water is to a fish
+            correct: true
+            why: Sitatet fra forelesningen.
+          - text: it can only be measured with physiological sensors
+            why: Ikke deres argument.
+          - text: it only exists in virtual reality
+            why: Feil.
+          - text: users cannot report their experiences
+            why: Ikke deres argument.

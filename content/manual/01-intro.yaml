@@ -1,0 +1,128 @@
+parts:
+  - title: "Forelesning 1 · Introduksjon: HCI og interaksjonsdesign"
+    intro: |
+      18. august, Morten Fjeld. Bok: kap. 1.1–1.5, 1.7 og 2. **3 spørsmål** på eksamen. Grunnbegrepene her (usability, UX, designprinsipper, UCD) går igjen i nesten alle de andre forelesningene.
+    sections:
+      - id: hci-def
+        title: Hva er HCI og interaksjonsdesign?
+        keys: HCI · ACM SIGCHI · interaction design · IxDA · areas of interest
+        topics: [l01-intro]
+        body: |
+          :::def HCI (ACM SIGCHI, 1992)
+          «A discipline concerned with the **design, evaluation, and implementation** of interactive systems for human use and with the **study of major phenomena** surrounding them.»
+          :::
+
+          Fenomenene rundt systemene er for eksempel hvordan folk bruker dem, hva annet de gjør samtidig, og hvordan de lærer å bruke dem.
+
+          :::def Interaction design (IxDA)
+          «Interaction design defines the **structure and behaviors** of interactive products and services, and user interactions with those products and services.»
+          :::
+
+          Interaksjonsdesign forbindes ofte med UI-design eller grafisk design, men handler om mer enn utseende: hvordan produktet *oppfører seg* når brukeren handler.
+
+          **HCI handler om å forstå** brukerne, brukernes oppgaver (*tasks*) og omgivelsene (*environment*), og om kravinnsamling og analyse, prototyping og evaluering.
+
+          **Interesseområder:** tradisjonelle GUI-er, alternative grensesnitt (stemme, *tangible*), VR/AR/XR/MR, user experience, brukermedvirkning i design, arbeidspraksis, Human-AI interaction, etikk og *dark patterns*, animal-computer interaction, CSCW (Computer-Supported Cooperative Work) og CSCL (Computer-Supported Collaborative Learning).
+
+          **Innovasjon:** Mange «nye» produkter ble tenkt ut og prototypet for tiår siden: Sketchpad (Ivan Sutherland, 1962), Xerox Star (1981), Plan 9 fra Bell Labs (sent 1980-tall). Designere ser for seg fremtiden, utviklere implementerer og tester ideene.
+
+          :::pass
+          HCI er *ikke* bare implementering eller bare grafisk design. Definisjonen har tre ledd: design, evaluering og implementering, pluss studiet av fenomenene rundt.
+          :::
+
+      - id: usability-goals
+        title: Usability og de seks usability-målene
+        keys: ISO 9241-11 · effectiveness · efficiency · satisfaction · safety · utility · learnability · memorability
+        topics: [l01-intro, l07-evaluering]
+        practice: ['h25:1', 'h23:2', 'h22:2']
+        body: |
+          :::def Usability (ISO 9241-11)
+          «The extent to which a product can be used by **specified users** to achieve **specified goals** with **effectiveness, efficiency and satisfaction** in a **specified context of use**.»
+          :::
+
+          Lær de fire «specified»-leddene og de tre kvalitetene. Feilalternativene på eksamen bytter typisk ut ett ord: *any user*, *typical users*, *handheld device*, *error-free, learnable and memorable*, *aesthetically pleasing*, *positive emotions*.
+
+          :::ord
+          **Product – specified users – specified goals – E, E, S – specified context.** Effectiveness (når de målet?), efficiency (med hvor mye innsats/tid?), satisfaction (hvor fornøyde er de?).
+          :::
+
+          **Usability goals (Rogers, Sharp & Preece)** deler usability i seks mål:
+
+          | Mål | Spørsmål |
+          |---|---|
+          | **Effectiveness** (effective to use) | Gjør produktet det det skal? |
+          | **Efficiency** (efficient to use) | Hvor raskt og med hvor lite innsats når brukeren målet? |
+          | **Safety** (safe to use) | Beskytter det mot farlige feil og lar brukeren rette opp feil? |
+          | **Utility** (good utility) | Har det riktig funksjonalitet for det brukerne trenger? |
+          | **Learnability** (easy to learn) | Hvor lett er det å lære? |
+          | **Memorability** (easy to remember how to use) | Husker brukeren det etter en pause? |
+
+          **Desirable vs. undesirable aspects (UX):** ønsket er f.eks. *satisfying, helpful, fun, enjoyable, motivating, engaging, surprising, rewarding, supporting creativity*. Uønsket er f.eks. *boring, frustrating, patronizing, making one feel stupid, annoying, cutesy, childish, gimmicky*.
+
+          :::pass
+          Usability (ISO) har tre kvaliteter: effectiveness, efficiency og satisfaction. «Learnability» og «memorability» er usability *goals* i boka, men står ikke i ISO-definisjonen. «Aesthetically pleasing» og «emotions» hører til UX.
+          :::
+
+          :::eksamen
+          ISO-definisjonen av usability har vært med på H22, H23 og H25. Foreleser nevnte den som eksempel på et definisjonsspørsmål i år også.
+          :::
+
+      - id: norman-principles
+        title: Normans designprinsipper
+        keys: visibility · feedback · constraints · consistency · affordance · dark patterns
+        topics: [l01-intro]
+        body: |
+          Don Normans fem designprinsipper:
+
+          - **Visibility:** vis hvilke handlinger brukeren kan gjøre. Synlige funksjoner blir brukt mer, skjulte mindre. Å manipulere synlighet (gjemme «avslutt abonnement») er et vanlig *dark pattern*, ofte uetisk.
+          - **Feedback:** formidle resultatet av en handling, gjennom *auditory, visual, tactile* (vibrasjon) eller *verbal cues*.
+          - **Constraints:** begrense hvilke handlinger som er mulige akkurat nå (f.eks. gråe ut knapper som ikke kan brukes).
+          - **Consistency:** følg et designspråk, så like ting ser og virker likt. Øker *learnability* og fjerner forvirring.
+          - **Affordance:** «to afford» = å gi et hint. Egenskaper ved et objekt som antyder hvordan det kan brukes. Avhenger av erfaring, kunnskap og kultur.
+
+          **Tre typer affordances:**
+
+          | Type | Betydning | Eksempel |
+          |---|---|---|
+          | **Explicit** | Åpenbar for brukeren | En knapp som ser trykkbar ut |
+          | **Hidden** | Ikke umiddelbart synlig (noen ganger med vilje) | «Slide Show»-knappen nederst til høyre i PowerPoint |
+          | **False** | Ser ut som den gir en handling, men gjør noe annet eller ingenting | Understreket tekst som ikke er en lenke |
+
+          :::def False affordance
+          Et designelement som antyder en funksjon eller handling det *ikke* gir (H23 Q14).
+          :::
+
+          :::pass
+          Ikke bland *hidden* (funksjonen finnes, men vises ikke) og *false* (det ser ut som en funksjon, men den finnes ikke).
+          :::
+
+      - id: design-cycle
+        title: Designsyklusen og User-Centered Design (UCD)
+        keys: identify problem · ideate · design · develop · evaluate · UCD · iterative · personas · user stories · scenarios
+        topics: [l01-intro, aapne]
+        practice: ['h25:15']
+        body: |
+          **Designsyklusen** i forelesningen: **Identify problem → Ideate → Design → Develop → Evaluate**, og så tilbake igjen.
+
+          1. **Identify problem:** definer problemet (kontekst, brukerbehov, begrensninger) og samle informasjon (tilbakemeldinger, markedsundersøkelser, eksisterende løsninger).
+          2. **Ideate:** brainstorm mange mulige løsninger, ofte kreativt og i samarbeid.
+          3. **Design:** skisser og prototyper. *Low-fidelity* (papirskisser) eller *high-fidelity* (klikkbare nettsider), avhengig av fase.
+          4. **Develop:** funksjonelle prototyper som kan testes.
+          5. **Evaluate:** test med ekte brukere eller interessenter, analyser resultatene, finn problemer og gjenta syklusen.
+
+          :::def User-Centered Design (UCD)
+          En tilnærming som har **fokus på brukerne i hver fase** av designprosessen: en livssyklusprosess med tidlig vekt på bruker- og oppgaveanalyse og brukermedvirkning i design og testing. Kalles også *usability engineering*.
+          :::
+
+          **UCD-prinsipper:**
+
+          - **Focus on users:** brukerens perspektiv kommer først.
+          - **Iterative process:** forbedre designet gjennom sykluser av tilbakemelding og testing.
+          - **Involvement:** involver brukerne gjennom hele prosessen.
+          - **Empathy:** forstå brukernes behov, kontekst og utfordringer.
+
+          **Kravinnsamling** (mer i forelesning 3): personas, user stories og scenarios. Boktips fra forelesningen: *The Inmates are Running the Asylum* (Alan Cooper).
+
+          :::eksamen
+          «Justify your design method(s)» har vært åpen oppgave tre år på rad. UCD og iterativ design er de mest naturlige metodene å navngi og begrunne. Se delen om åpne oppgaver.
+          :::

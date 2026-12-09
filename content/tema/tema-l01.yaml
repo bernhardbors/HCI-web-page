@@ -1,0 +1,167 @@
+id: tema-l01
+title: "Forelesning 1: Introduksjon til HCI og interaksjonsdesign"
+short: "F1 · Introduksjon"
+kind: temasett
+topic: l01-intro
+order: 1
+blurb: HCI- og IxD-definisjoner, usability goals, Normans prinsipper, affordances og UCD. 12 nye oppgaver.
+note: |
+  12 nye flervalgsoppgaver om forelesning 1, i samme stil som eksamen. Les gjerne [manualen](manual.html#hci-def) først. Oppgaver fra tidligere eksamener om samme tema kommer til slutt.
+sections:
+  - title: Forelesning 1
+    tasks:
+      - prompt: |
+          According to ACM SIGCHI (1992), Human-Computer Interaction is a discipline concerned with:
+        options:
+          - text: the design, evaluation, and implementation of interactive systems for human use and with the study of major phenomena surrounding them.
+            correct: true
+            why: Definisjonen fra forelesningen. Tre ledd (design, evaluering, implementering) pluss studiet av fenomenene rundt.
+          - text: the implementation of efficient algorithms for graphical user interfaces.
+            why: For snevert. HCI handler om mye mer enn implementering.
+          - text: the visual and graphical design of screens and websites.
+            why: Grafisk design er bare en liten del.
+          - text: the study of how computers communicate with other computers in a network.
+            why: Det er datakommunikasjon, ikke HCI.
+
+      - prompt: |
+          A designer adds a progress bar and a short "Saved ✓" message after a user uploads a document. Which of Norman's design principles is primarily applied?
+        options:
+          - text: Feedback
+            correct: true
+            why: Feedback formidler resultatet av en handling tilbake til brukeren.
+          - text: Constraints
+            why: Constraints begrenser hvilke handlinger som er mulige.
+          - text: Affordance
+            why: Affordance handler om hint om *hvordan* noe kan brukes.
+          - text: Consistency
+            why: Consistency handler om at like ting ser og virker likt.
+
+      - prompt: |
+          In a form, the "Submit" button stays greyed out and cannot be pressed until all required fields are filled in. Which design principle does this illustrate?
+        options:
+          - text: Constraints
+            correct: true
+            why: Systemet begrenser hvilke handlinger som er mulige akkurat nå.
+          - text: Visibility
+            why: Visibility handler om at mulige handlinger er synlige. Her handler det om å *begrense* dem.
+          - text: Feedback
+            why: Feedback kommer *etter* en handling.
+          - text: Memorability
+            why: Et usability goal, ikke et av Normans designprinsipper.
+
+      - prompt: |
+          On a website, a piece of underlined blue text looks like a link, but nothing happens when users click it. This is an example of:
+        options:
+          - text: a false affordance
+            correct: true
+            why: Elementet antyder en handling (klikk) som det ikke gir.
+          - text: a hidden affordance
+            why: Hidden er når funksjonen *finnes* men ikke synes. Her finnes den ikke.
+          - text: an explicit affordance
+            why: Explicit betyr at handlingen er åpenbar og fungerer.
+          - text: a constraint
+            why: En constraint hindrer bevisst en handling, den later ikke som om handlingen finnes.
+
+      - prompt: |
+          The "Slide Show" button in PowerPoint is placed in the bottom right corner where many users never notice it. In the lecture, this was given as an example of:
+        options:
+          - text: a hidden affordance
+            correct: true
+            why: Funksjonen finnes, men er ikke umiddelbart synlig for brukeren.
+          - text: a false affordance
+            why: Knappen virker, så den er ikke falsk.
+          - text: an explicit affordance
+            why: Den er ikke åpenbar for brukeren.
+          - text: a dark pattern
+            why: Et dark pattern manipulerer brukeren med vilje mot brukerens interesser. Det er ikke poenget her.
+
+      - prompt: |
+          Which of the following is NOT one of the six usability goals described by Rogers, Sharp & Preece?
+        options:
+          - text: Aesthetically pleasing
+            correct: true
+            why: Estetikk er et UX-aspekt, ikke et usability goal. De seks er effectiveness, efficiency, safety, utility, learnability og memorability.
+          - text: Memorability
+            why: Et av de seks usability goals.
+          - text: Safety
+            why: Et av de seks usability goals.
+          - text: Utility
+            why: Et av de seks usability goals.
+
+      - prompt: |
+          A banking app lets users undo a transfer within 10 seconds and asks for confirmation before deleting a saved recipient. Which usability goal is mainly addressed?
+        options:
+          - text: Safety
+            correct: true
+            why: Safety betyr å beskytte brukeren mot farlige feil og gjøre det mulig å rette dem opp.
+          - text: Learnability
+            why: Handler om hvor lett systemet er å lære.
+          - text: Utility
+            why: Handler om at systemet har riktig funksjonalitet.
+          - text: Memorability
+            why: Handler om hvor lett det er å huske hvordan systemet brukes etter en pause.
+
+      - prompt: |
+          A user who has not used a tax-reporting website for a whole year still remembers how to submit the form. Which usability goal does this describe?
+        options:
+          - text: Memorability
+            correct: true
+            why: Easy to remember how to use, også etter en pause.
+          - text: Learnability
+            why: Learnability handler om å lære systemet første gang.
+          - text: Efficiency
+            why: Efficiency handler om innsats og tid per oppgave.
+          - text: Effectiveness
+            why: Effectiveness handler om hvorvidt målet nås.
+
+      - prompt: |
+          Which statement best describes User-Centered Design (UCD) as presented in the lecture?
+        options:
+          - text: An approach that focuses on users in each phase of the design process, with early user and task analysis and user involvement in design and testing.
+            correct: true
+            why: Definisjonen fra forelesningen. UCD kalles også usability engineering.
+          - text: An approach where developers build the complete system first and then ask users for feedback at the end.
+            why: Det motsatte av UCD, som involverer brukere tidlig og gjennom hele prosessen.
+          - text: An approach where the most experienced designer decides what users need.
+            why: UCD bygger på data om ekte brukere, ikke på antakelser.
+          - text: An approach that only focuses on making the interface visually attractive.
+            why: UCD handler om brukernes behov, oppgaver og kontekst.
+
+      - prompt: |
+          Which set lists the four UCD principles presented in the lecture?
+        options:
+          - text: Focus on users, iterative process, involvement, empathy
+            correct: true
+            why: De fire prinsippene fra forelesningen.
+          - text: Visibility, feedback, constraints, consistency
+            why: Det er fire av Normans designprinsipper.
+          - text: Effectiveness, efficiency, satisfaction, safety
+            why: Usability-begreper, ikke UCD-prinsipper.
+          - text: Discover, define, develop, deliver
+            why: Det er fasene i Double Diamond.
+
+      - prompt: |
+          In the design cycle presented in lecture 1, which step comes directly after "Ideate"?
+        options:
+          - text: Design (sketch and prototype)
+            correct: true
+            why: Identify problem → Ideate → Design → Develop → Evaluate.
+          - text: Evaluate
+            why: Evaluering kommer til slutt.
+          - text: Identify problem
+            why: Kommer først i syklusen.
+          - text: Deploy
+            why: Ikke et steg i modellen fra forelesningen.
+
+      - prompt: |
+          Many "innovative" products were envisioned and prototyped decades ago. Which system from 1962, by Ivan Sutherland, was shown as an early example?
+        options:
+          - text: Sketchpad
+            correct: true
+            why: Sketchpad (1962) var et tidlig grafisk, interaktivt system med lyspenn.
+          - text: Xerox Star
+            why: Xerox Star kom i 1981.
+          - text: Plan 9 from Bell Labs
+            why: Plan 9 kom på slutten av 1980-tallet.
+          - text: Apple Macintosh
+            why: Macintosh kom i 1984.

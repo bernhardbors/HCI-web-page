@@ -1,0 +1,139 @@
+parts:
+  - title: "Forelesning 5 · Tangibles, tabletop og interaktive rom"
+    intro: |
+      15. september, Yuki Onishi (SFI MediaFutures). Bok: kap. 4 og 12. **2 spørsmål** på eksamen. Forelesningen var et forskningsforedrag. Foreleser har sagt at det ikke spørres om detaljer i eksemplene, men om begrepene de illustrerer: design thinking, tangible/aktuerte grensesnitt, pseudo-haptikk, eye-tracking, Wizard of Oz, NASA-TLX, SUS og prototyping (kap. 12).
+    sections:
+      - id: tui
+        title: Tangible user interfaces og tabletops
+        keys: TUI · tangible · actuated · room-scale · shareable · tabletop · interactive surfaces
+        topics: [l05-tangible, l06-interaksjon]
+        body: |
+          :::def Tangible user interface (TUI)
+          **Sensorbasert interaksjon med fysiske objekter.** Fysiske gjenstander kobles til digital informasjon, så brukeren styrer systemet ved å flytte, rotere eller ta på dem. Sensorer kan være trykk, gyroskop og akselerometer (kap. 7, f.eks. Sifteo-klosser).
+          :::
+
+          **Styrker:** utnytter at vi er vant til å håndtere fysiske ting, støtter samarbeid (flere kan ta på samtidig) og er konkret og lett å forstå. **Utfordringer:** fysiske objekter kan bli borte, tar plass, er dyrere å lage og kan ikke vise like mye informasjon som en skjerm.
+
+          **Actuated TUIs** er grensesnitt der systemet også kan *bevege* de fysiske objektene (motorer, robotikk), så kommunikasjonen går begge veier. Eksempler: UbiSwarm, Pico og GaussBricks (forelesning 7) og forskningen til Onishi under.
+
+          **Tabletops / interactive surfaces:** horisontale interaktive skjermer som flere kan bruke samtidig. Det er et *shareable interface* (kap. 7) og et klassisk forskningsfelt for Morten Fjeld (se RAMPARTS i forelesning 9).
+
+          **Onishis forskningsspørsmål:** Kan vi programmere fysiske objekter (møbler) digitalt? Hva om de fysiske omgivelsene tilpasset seg oss? Svaret er **spatial interfaces**: aktuerbare, romskala tangible-grensesnitt.
+
+      - id: design-thinking
+        title: Design thinking-prosessen
+        keys: empathize · define · ideate · prototype · test · user-centered research
+        topics: [l05-tangible, l01-intro]
+        body: |
+          Onishi presenterte seg som en brukersentrert HCI-forsker som bruker **design thinking**:
+
+          | Fase | Hva | Resultat |
+          |---|---|---|
+          | **Empathize** | Forstå brukeren | Behov (eksplisitte og latente) |
+          | **Define** | Formuler problemet | Nøkkelspørsmål |
+          | **Ideate** | Finn ideer | Løsning |
+          | **Prototype** | Bygg | Implementering |
+          | **Test** | Evaluer | Effekt |
+
+          Målet er å forstå folks **eksplisitte og latente (skjulte) behov** og designe opplevelser og teknologier som beriker livet deres.
+
+          :::ide
+          Design thinking, designsyklusen fra forelesning 1 og double diamond er varianter av samme idé: forstå problemet først, divergér og konvergér, prototyp, test og iterér.
+          :::
+
+      - id: onishi-projects
+        title: Forskningseksemplene – WaddleWalls, UbiSurface, BouncyScreen
+        keys: robotic partitions · NASA-TLX · SUS · mid-air fatigue · pseudo-haptics · C/D ratio · PSE · JND · Likert
+        topics: [l05-tangible, l07-evaluering]
+        body: |
+          **WaddleWalls** (UIST'22): romskala interaktivt skillevegg-system med en sverm av **robotiske skillevegger**. *Problem:* på kontor bytter folk ofte oppgave (egenarbeid, uformell prat, møter), og å flytte vanlige skillevegger manuelt avbryter arbeidet og gir fysisk belastning. *Løsning:* veggene justerer høyde og plassering selv. *Evaluering:* **NASA-TLX** (arbeidsbelastning ved omorganisering) og **SUS** (usability), sammenlignet med vanlige skillevegger.
+
+          **UbiSurface** (ISS'23): en robotisk berøringsflate for **mid-air**-interaksjon i romskala VR. *Problem:* å tegne og skrive i lufta i VR er ustabilt og gir **armtretthet**. *Studie:* armtretthet og presisjon ved tegning, UbiSurface sammenlignet med tegning i lufta.
+
+          **BouncyScreen** (IEEE VR'21): en robotisk skjerm som beveger seg fysisk og gir **illusorisk haptikk**. Bygger på **pseudo-haptics**: forholdet mellom brukerens bevegelse og det som vises (*gain*, C/D-ratio) påvirker hvor tungt noe føles.
+
+          - Gain = skjermens forflytning / kontrollerens forflytning.
+          - **Gain < 1** (kort bevegelse) oppleves **tungt**. **Gain > 1** (lang bevegelse) oppleves **lett**.
+          - Et **psykofysisk eksperiment** målte PSE (*point of subjective equality*) og JND (*just noticeable difference*). En 7-punkts **Likert-skala** viste at skjermbevegelse ga sterkere **sense of presence** enn bare visuell animasjon.
+
+          :::def NASA-TLX
+          Et subjektivt verktøy som måler **hvor krevende en oppgave føles**, på seks dimensjoner: **mental demand, physical demand, temporal demand, performance, effort, frustration**.
+          :::
+
+          :::def SUS (System Usability Scale)
+          Et standardisert spørreskjema som måler **opplevd usability** og brukervennlighet for et produkt, system, nettsted eller en app.
+          :::
+
+      - id: tv2-gaze
+        title: TV-produksjon (TV 2/Vizrt) – eye-tracking og oppmerksomhet
+        keys: eye tracking · gaze data · cognitive load · focal mode · ambient mode · gaze nudging · AR glasses
+        topics: [l05-tangible, l12-kognisjon]
+        body: |
+          **Prosjekt:** Brukersentrerte kontrollrom for TV-produksjon (MediaFutures, med TV 2 Oslo og TV 2 Bergen). Målet er å forbedre arbeidsflyten til produsentene.
+
+          **Metode:** Mobile **eye-trackere** (infrarøde kameraer, scenekamera, mikrofoner) samler **blikkdata** fra 11 produksjoner (bl.a. *Nyheter* og *God Morgen Norge*). Blikkdata og video analyseres for å forstå **kognitiv belastning** og hvilke skjermer som er viktige (programbilde, studiokameraer, eksterne kilder, kjøreplan, tidsvisning, manus, grafikk).
+
+          :::def Visuell oppmerksomhet: to moduser
+          - **Focal mode:** blikket holder seg innenfor et **smalt område** (fokusert, detaljert prosessering).
+          - **Ambient mode:** blikket **beveger seg over mange skjermer** (oversikt, orientering).
+          :::
+
+          **Fremtidig design:** (1) retningslinjer for skjermoppsett (nøkkelinformasjon sentralt og nær, annet i utkanten), (2) **gaze nudging** for nybegynnere, som leder blikket mot nøkkelinformasjon. Først simulert i VR, deretter i sanntid med AR-briller.
+
+          :::ide
+          Eye-tracking er en **fysiologisk / atferdsbasert kvantitativ metode** som avslører hvor oppmerksomheten faktisk er. Det folk *sier* de ser på, kan være noe annet.
+          :::
+
+      - id: wizard-of-oz
+        title: Generativ AI i VR – Wizard of Oz og elicitation-studier
+        keys: Wizard of Oz · elicitation study · embodied prompts · embodied knowledge · shared memory · common sense · Ostaad
+        topics: [l05-tangible, l04-metoder, l09-prosjekter]
+        body: |
+          **Forskningsspørsmål (DIS'24):** Hvordan ville brukere gi instruksjoner (*prompts*) til generativ AI når de lager interaktive VR-scener?
+
+          :::def Wizard of Oz
+          En prototypemetode der deltakeren tror hen bruker et **ferdig, autonomt system**, mens en **skjult person («the wizard») styrer systemets svar**. Slik kan man studere interaksjon med teknologi som ikke finnes ennå (her: en intelligent VR-agent), billig og tidlig i designprosessen.
+          :::
+
+          **Elicitation study:** deltakerne ser en *referent* (et opptak av ønsket endring i scenen) og skal selv finne på kommandoen som skulle gitt den. 22 deltakere, 10 virtuelle scener og 786 gyldige prompts (stemme og gester ble tatt opp).
+
+          **Analyse:** variasjon i språk: objektnavn («table», «desk», «coffee table»), detaljnivå, uklar plassering («here», «there») og detaljert plassering («in front of me», «middle of the room»).
+
+          **Funn (fire):**
+
+          1. **Embodied prompts:** brukerne kombinerte tale og **gester** («Set up the furniture HERE»).
+          2. **Embodied knowledge:** de forventet at agenten forstod scenen og **brukerens egen posisjon** («to my right»).
+          3. **Shared memory:** de ville referere til tidligere tilstander («Undo that», «Make this desk longer»).
+          4. **Common sense:** de forventet at verktøyet oppførte seg fornuftig («No, open it in a normal way»).
+
+          Funnene ble brukt i prototypen **Ostaad**, et verktøy for å designe interaktive VR-rom med embodied prompts.
+
+      - id: prototyping
+        title: Prototyping (kap. 12) – low-fi, high-fi og Wizard of Oz
+        keys: prototype · low-fidelity · high-fidelity · paper · storyboard · wireframe · Wizard of Oz · horizontal · vertical · throwaway · evolutionary
+        topics: [l05-tangible, l09-prosjekter, aapne]
+        practice: ['h25:17', 'h22:18']
+        body: |
+          :::def Prototype
+          En tidlig representasjon av et design som lar interessenter **samhandle med og vurdere** ideen. Prototyper brukes til å utforske, kommunisere og teste ideer **før** det er dyrt å endre dem.
+          :::
+
+          | | **Low-fidelity** | **High-fidelity** |
+          |---|---|---|
+          | Eksempler | Papirprototyper, skisser, storyboards, kort, wireframes, Wizard of Oz | Klikkbar Figma-prototype, interaktiv nettside, programvareprototype |
+          | Ligner sluttproduktet? | Lite | Mye (utseende, oppførsel, materialer) |
+          | Kostnad og tid | Billig og rask | Dyrere og tregere |
+          | Fordeler | Lett å endre og kaste. Mange alternativer kan utforskes. Brukerne kommenterer **konsept og struktur** og tør å kritisere noe som ser uferdig ut. | Realistisk test av flyt, ordlyd og detaljer. Kan gi tall (tid, feil). Bra for å selge ideen. |
+          | Ulemper | Begrenset for å teste detaljer, ytelse og ekte interaksjon. Krever ofte en «menneskelig datamaskin» som styrer. | Tar lang tid. Brukere kommenterer overflaten (farger, fonter). Utviklere blir motvillige til å endre noe de har brukt tid på. Kan skape urealistiske forventninger. |
+          | Når | Tidlig: utforske og konseptdesign | Senere: finpusse og validere |
+
+          **Andre begreper:**
+
+          - **Horizontal prototype:** bredt, mange funksjoner, lite dybde.
+          - **Vertical prototype:** dypt, få funksjoner som virker helt.
+          - **Throwaway vs. evolutionary prototyping:** kastes etter læring, eller videreutvikles til produktet.
+          - **Wizard of Oz:** et menneske simulerer systemets intelligens.
+
+          :::eksamen
+          «What are the advantages of low-fidelity prototyping over high-fidelity prototyping? Illustrate with one example of each» kom på H22 og H25. Se eksempelsvaret i H25 oppgave 17.
+          :::

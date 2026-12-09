@@ -1,0 +1,79 @@
+parts:
+  - title: "Eldre eksamenstemaer (H22 og H23)"
+    intro: |
+      H22 og H23 hadde flere spørsmål om temaer som ikke er med i årets forelesningsnotater (GOMS, KLM, Fitts' lov, OmniVib, anbefalingssystemer). Årets *Exam Contents* nevner dem ikke, så de er **lite sannsynlige** i år. GOMS nevnes likevel kort i evalueringsforelesningen (model-based evaluation). Les dette hvis du vil forstå de gamle oppgavene.
+    sections:
+      - id: goms-klm
+        title: GOMS og Keystroke-Level Model (KLM)
+        keys: GOMS · goals · operators · methods · selection rules · KLM · K · P · H · D · M · R
+        topics: [eldre, l07-evaluering]
+        practice: ['h23:5', 'h23:6']
+        body: |
+          :::def GOMS (Card, Moran & Newell, 1983)
+          **G**oals, **O**perators, **M**ethods og **S**election rules. En modell av hvordan en ekspertbruker løser oppgaver. **Metoder** brukes til å nå **mål**. Metodene består av **operatorer** på laveste nivå: konkrete steg brukeren gjør, hvert med en bestemt **utføringstid**. Hvis et mål kan nås med **mer enn én metode**, brukes **seleksjonsregler** til å velge.
+          :::
+
+          :::def KLM: fysiske operatorer
+          **K** – keystroking (tastetrykk), **P** – pointing (peke, med **Fitts' lov**), **H** – homing (flytte hånden mellom tastatur og mus), **D** – drawing (tegne linjer). I tillegg: **M** – mental preparation og **R** – system response time.
+          :::
+
+          :::pass
+          Feilalternativene i H22/H23 bytter ett ord: «more than **5** methods», «**waiting** time», «keypointing», «helping», «detecting», «Hick-Hyman Law», «Principle of Pareto».
+          :::
+
+      - id: fitts
+        title: Fitts' lov
+        keys: Fitts' law · distance · size · movement time · a · b
+        topics: [eldre]
+        practice: ['h23:8']
+        body: |
+          :::def Fitts' lov
+          Tiden det tar å peke på et mål øker med **avstanden (D) til målet** og avtar med **størrelsen (S) på målet**: MT = a + b · log₂(D/S + 1), der **a og b er empirisk estimerte konstanter**.
+          :::
+
+          **UI-konsekvens:** viktige knapper bør være **store og nær** der markøren eller fingeren er. Skjermkanter og hjørner er «uendelig store» mål for musepekeren.
+
+      - id: omnivib
+        title: OmniVib – recognizability vs. distinguishability
+        keys: vibrotactile · spatiotemporal · body parts · recognition · distinction · Alvina et al. 2015
+        topics: [eldre, l09-prosjekter]
+        practice: ['h23:7']
+        body: |
+          **OmniVib** (Alvina et al., CHI 2015, med Morten Fjeld): spatio-temporale vibrasjonsmønstre på mobil som skal **gjenkjennes** på arm, håndflate, lår og midje. Funn: absolutt posisjon og retning gjenkjennes dårlig utenfor håndflaten, men brukerne kan pålitelig skille om to vibrasjoner kommer fra **samme sted eller ikke**. Åtte mønstre ga over 80 % gjenkjenning på alle kroppsdelene.
+
+          :::def Recognizability vs. distinguishability
+          - **Distinguishability** (*distinction task*): kan brukeren **skille** stimulus A fra B når de presenteres etter hverandre?
+          - **Recognizability** (*recognition task*): kan brukeren, gitt A alene, **kjenne den igjen som A** blant alternativene?
+
+          Gjenkjenning krever **mer detaljert analyse og hukommelse**. Mønstre kan skilles fra hverandre, men likevel bli feilgjenkjent når de vises alene. Gjenkjenning er altså vanskeligere (lavere rate) enn å skille: **recognizability < distinguishability**.
+          :::
+
+          :::ide
+          Samme designlogikk som i HaptiColor (forelesning 9): finn ut hva brukerne *pålitelig* kan oppfatte (eksperiment), og bygg kodingen på det.
+          :::
+
+      - id: recommender
+        title: Anbefalingssystemer og implisitte data
+        keys: recommender systems · personalization · explicit data · implicit data · clickstream · accessibility · privacy
+        topics: [eldre, aapne]
+        practice: ['h22:14', 'h23:16']
+        body: |
+          **Anbefalingssystemer** foreslår innhold ut fra data om brukeren (og lignende brukere). Det var en egen forelesning tidligere år (Mehdi Elahi), men er ikke med i årets Exam Contents.
+
+          | **Eksplisitte data** (brukeren oppgir bevisst) | **Implisitte data** (utledes av atferd) |
+          |---|---|
+          | Vurderinger, likes, tilbakemelding til en selger på Finn.no | Leste artikler, **clickstream** (lenkestien) |
+          | «Jeg vil anbefale appen til en venn» | Wi-Fi-soner telefonen har vært koblet til |
+          | Innstillinger og preferanser | Kjøpshistorikk i butikken, lesetid |
+
+          **Tilgjengelighet på en nyhetsside med anbefalinger:** tilpass format (lyd/opplesning, enkel tekst, større skrift, video med undertekster), lesenivå og lengde, og løft fram innhold som passer brukerens behov. **Data:** eksplisitte innstillinger (behov, foretrukket format), implisitte signaler (bruk av opplesning, zoom, lesetid, hvilke saker som fullføres) og hjelpeteknologi som brukes. **Personvern:** samtykke, dataminimering og åpenhet om hvorfor noe anbefales.
+
+      - id: hwi
+        title: Human-Workspace Interaction (HWI)
+        keys: knowledge workers · workspace · interactive space · chairs · tables · walls · lighting
+        topics: [eldre, l05-tangible]
+        practice: ['h23:17']
+        body: |
+          **HWI** (H23 Q17): forskningsfeltet som støtter kunnskapsarbeidere ved å gjøre **hele arbeidsrommet interaktivt**. Det gjelder det fysiske eller virtuelle rommet (kontorer, laboratorier) og **alle komponentene** i det: stoler, bord, vegger, gulv, lys og luft.
+
+          **Konseptuell forskjell fra tradisjonell HCI:** HCI handler vanligvis om interaksjonen mellom én bruker og én datamaskin eller ett grensesnitt. I HWI er **rommet selv** grensesnittet. Interaksjonen omfatter kroppen og omgivelsene, flere personer og både digitale og ikke-digitale objekter, og rommet kan tilpasse seg aktiviteten. Se WaddleWalls (forelesning 5), der robotiske skillevegger omorganiserer kontoret.

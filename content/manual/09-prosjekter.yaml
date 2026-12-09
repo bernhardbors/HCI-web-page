@@ -1,0 +1,110 @@
+parts:
+  - title: "Forelesning 9 · Eksempler på HCI-prosjekter: prototyper og evaluering"
+    intro: |
+      13. oktober, Morten Fjeld. **3 spørsmål** på eksamen. Tre forskningsprosjekter: **HaptiColor**, **RAMPARTS** (multi-device dataanalyse rundt tabletops) og **AI Eyes on the Road**. Spørsmålene handler trolig om *hvordan* prosjektene er bygget opp (problem → designmål → forskningsspørsmål → prototype → eksperimenter → funn), metodevalg og begreper, ikke om tallene.
+    sections:
+      - id: hapticolor
+        title: HaptiColor – farger som haptisk feedback for fargeblinde
+        keys: color vision deficiency · distinguish · recognize · compare · design goals · modality · form factor · wristband · RQ1–RQ3 · interpolation
+        topics: [l09-prosjekter, l12-kognisjon, l06-interaksjon]
+        body: |
+          **Problem:** Fargeblindhet (*color vision deficiency*, CVD) rammer ca. 250 millioner, mest menn. Rød–grønn er vanligst, blå–gul sjeldnere, og total fargeblindhet er svært sjelden.
+
+          :::def Tre fargeoppgaver som er vanskelige for fargeblinde
+          1. **Distinguishing:** farge A og B er *forskjellige* («Hvilken stolpe er stol, og hvilken er skap?», «Har jeg på meg like sokker?»).
+          2. **Recognizing:** farge A *er rød* («Se på han i den grønne skjorta!»).
+          3. **Comparing:** A er *nærmere* B enn C («Finn en skjorte som passer til shortsen»).
+          :::
+
+          **Eksisterende hjelpemidler og begrensningene deres:**
+
+          - **Recoloring** (økt kontrast, i apper og Google Glass): må se på en skjerm.
+          - **Fargekorrigerende linser** (EnChroma): dyre, kan påvirke dybdesyn, virker bare i godt lys.
+          - **Mønsterkoding** (Sajadi et al.): krever stort oppsett og skjerm.
+          - **ColourID** (Flatla et al.): må se på en skjerm.
+          - For *comparing* fantes det ingen løsning.
+
+          **Krav til hverdagshjelpemidler:** convenient, non-intrusive, private og familiar.
+
+          **Designmål:** brukes i hverdagen **uten å se på en skjerm**, støtter alle tre oppgavene, lett å lære og entydig, passer med eksisterende wearables, og lite teknisk overhead.
+
+          **Designutfordringer:**
+
+          1. Hvilken **fargerepresentasjon**? Et fargehjul.
+          2. Hvilken **modalitet**? Visuell, auditiv eller **haptisk**.
+          3. Hvilken **form factor**? Hansker, ring eller **armbånd**.
+
+          **Forskningsspørsmål og eksperimenter:**
+
+          | RQ | Spørsmål | Funn |
+          |---|---|---|
+          | **RQ1** (Eksp. 1) | Hvor mange vibrasjonsmotorer kan plasseres rundt håndleddet uten at gjenkjenningen blir dårligere? | Brukerne kjenner pålitelig igjen posisjonen til opptil **4 motorer** (≈88 %). Flere motorer gir lavere presisjon. |
+          | **RQ2** (Eksp. 2) | Hvordan **interpolere** verdier mellom to motorer med ulike vibrasjonsdimensjoner (varighet, pulser, intensitet) og timing? | **Sekvensielle** vibrasjoner er mer presise og raskere enn samtidige. **Varighet** (*duration*) ga høyest presisjon. |
+          | **RQ3** (Eksp. 3) | Kan fargeblinde bruke kodingen til de tre fargeoppgavene? | Med HaptiColor: samme farge 100 %, nærmeste 97 %, fjerneste 94 %. Uten: 94 %, 73 %, 62 %. |
+
+          **Konklusjon:** En spatio-temporal vibrotaktil kode med **3 motorer i et armbånd** kan representere **12 punkter på et hjul**. Løsningen kan utvides til andre formål, f.eks. **navigasjon** (retninger, himmelretninger).
+
+          :::ide Hva HaptiColor viser om HCI-prosjekter
+          Brukerbehov → designmål → designvalg (representasjon, modalitet, form factor) → forskningsspørsmål → **en serie kontrollerte eksperimenter**, der hvert svarer på ett RQ og bygger på det forrige → evaluering med målgruppen.
+          :::
+
+          :::eksamen
+          H25 Q7 (kognitive aspekter) handlet om fargeblinde og knapper. Hovedregelen fra både HaptiColor og forelesning 12: **ikke bruk farge som eneste kanal for informasjon.**
+          :::
+
+      - id: ramparts
+        title: RAMPARTS – multi-device dataanalyse rundt tabletops
+        keys: big data · location-based data · multi-device · tablet-phone · bring your own device · infovis · sensemaking · collaborative analysis · TableTiles · MoldableDisplays
+        topics: [l09-prosjekter, l05-tangible]
+        body: |
+          **Bakgrunn:** Hverdagsaktiviteter lager store datamengder (pendling, matsalg, mobilbruk, oppvarming). Ustrukturerte data knyttet til steder kalles **location-based data**, «data relevant for the context of interaction». Smart bruk av bærbare enheter kan gi vanlige borgere tilgang til å utforske slike data **ad hoc og uformelt**, i stedet for med tunge statistiske metoder. Det kan påvirke hvordan folk deltar i samfunnet.
+
+          **Observasjoner:** tabletops har en lang historie (Müller-Tomfelde & Fjeld, 2012), og mange eier flere enheter (2015: 36 % av amerikanerne eide smarttelefon, PC og nettbrett).
+
+          **Forskningsspørsmål:**
+
+          - Hvordan ser morgendagens mobile multi-device-grensesnitt ut?
+          - Hvordan visualiserer vi store og stedsbaserte data på flere enheter?
+          - Hvordan kan vi utnytte nye mobile sensorer?
+          - Hvilke interaksjonsmønstre passer for komplekse data på flere enheter?
+          - Hvordan kan visualisering og interaksjon støtte **sensemaking**?
+
+          **Trinn 1: mobile tabletops med egne enheter** (*bring your own device*). Taksonomi for kombinasjoner av nettbrett og telefon (hvem gir input, hvem viser output), distribuert visning og kontroll, og sirkulær meny.
+
+          **Trinn 2: utover personlige enheter.** Infovis-teknikker der man utforsker søylediagram, tidsserie og hierarki ved å **flytte telefonen i forhold til nettbrettet**. Romlige sensorer ble **emulert** for å forberede ny teknologi. **Samarbeidsanalyse:** en kriminalgåte (når, hvem, hvordan, hvorfor) med et delt datasett.
+
+          **Empiriske funn (multi-device vs. papir):** **raskere oppgaveløsning**, færre notater flyttet, og **ingen effekt på arbeidsbelastning**.
+
+          **Fremtid:** **situert interaksjon** trengs fortsatt. Eksempler er modulære **TableTiles** og selvformende **MoldableDisplays**.
+
+      - id: ai-eyes
+        title: AI Eyes on the Road – kulturforskjeller i synet på trafikkovervåking
+        keys: survey · 3×3 factorial · between-subjects · within-subjects · vignette · Likert · counterbalanced · TAM-VS · LMEM · culture · public shaming · ethics
+        topics: [l09-prosjekter, l04-metoder, l07-evaluering]
+        body: |
+          **Motivasjon:** AI-kameraer foreslås verden over for å avsløre fartsovertredelser, mobilbruk og ulovlig kryssing av vei. De lover tryggere veier, men reiser spørsmål om **personvern, rettferdighet og misbruk av data**. GDPR og EU AI Act setter rammer. I Kina kobles ansiktsgjenkjenning til offentlige skjermer som henger ut fotgjengere. **Forskningsspørsmål:** Hvordan oppfatter folk AI-forsterket overvåking av offentlige rom, og avhenger det av hvor de bor?
+
+          **Forskningsgap:** tidligere AutomotiveUI-forskning har handlet om grensesnitt i bilen (eHMI, førerskjermer), mens stadig flere sikkerhetstiltak bruker **offentlig infrastruktur** som overvåker.
+
+          :::def Studiedesign: 3 × 3 faktoriell survey
+          - **Region** (between-subjects): Kina, Europa, USA.
+          - **Surveillance mode** (within-subjects): hver deltaker vurderte alle tre: **Conventional** (mennesker ser på kameraene), **AI-Enhanced** (AI finner overtredelser automatisk) og **AI + Public Shaming** (ansiktsgjenkjenning og navn/ID på skjermer langs veien).
+          - **Prosedyre:** bilde + tekst (*vignette*) for hver modus, fire blokker med Likert-spørsmål, **motbalansert** rekkefølge på moduser og spørsmål, bakgrunnsspørsmål, engelsk og kinesisk versjon, 5–10 minutter.
+          :::
+
+          **Avhengige variabler** (7-punkts Likert, fra *Technology Acceptance Model for Video Surveillance*, TAM-VS): **perceived capability, perceived risk, perceived transparency, acceptance**. God reliabilitet (α = 0,87–0,95).
+
+          **Utvalg og analyse:** N = 720, 601 gyldige etter at ufullstendige, feil region og uoppmerksomme svar var fjernet. Lineære mixed-effects-modeller med kjønn og alder som kovariater.
+
+          **Funn:**
+
+          1. **Konvensjonell overvåking** ble vurdert likt i alle regioner. Kjennskap kan bety mer enn kultur.
+          2. **AI er ikke automatisk en forbedring:** europeere og amerikanere så AI-modusene som mindre kapable, mer risikable og mindre transparente.
+          3. **Public shaming mislikes overalt:** lavest aksept og høyest risiko i alle tre regioner.
+          4. **Kulturforskjeller:** kinesiske deltakere var mer positive til AI-modusene og så mindre forskjell mellom modusene.
+
+          **Implikasjoner for design og politikk:** ikke anta at AI oppfattes som fremskritt (kombiner med AI-forståelse, tydelig kommunikasjon og forklarbarhet), tvang og utskamming svekker tillit (velg verdighet og positiv forsterkning), og **one size does not fit all**: tilpass til regionale forventninger innenfor felles prinsipper.
+
+          :::ide Metodelærdom
+          Et **mixed design**: én faktor *between* (region, kan ikke manipuleres) og én *within* (modus, alle ser alle). *Within* krever **motbalansering** for å unngå rekkefølgeeffekter. Survey med vignetter måler **holdninger** (*attitudinal*), ikke faktisk atferd.
+          :::

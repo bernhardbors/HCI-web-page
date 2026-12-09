@@ -1,0 +1,128 @@
+parts:
+  - title: "Forelesning 2 · User Experience (UX)"
+    intro: |
+      25. august, Morten Fjeld. Bok: kap. 1.4, 1.7 og 2, pluss McCarthy & Wright (2004) og Hassenzahl (2008). **3 spørsmål** på eksamen. Kjernen er definisjonene av UX, Hassenzahls hedonisk/pragmatisk-skille og be/do/motor-goals.
+    sections:
+      - id: experience
+        title: Hva er en opplevelse?
+        keys: phenomenology · opplevelse · erfaring · McCarthy & Wright · technology as experience · Shneiderman
+        topics: [l02-ux]
+        body: |
+          **Fenomenologi** er det filosofiske studiet av bevissthetens strukturer slik de oppleves *fra et førstepersonsperspektiv*.
+
+          **Experience** = meningsfulle, personlig opplevde hendelser. Det norske skillet gjør det tydelig:
+
+          - **Opplevelse:** den sansede, følte opplevelsen av hendelser.
+          - **Erfaring:** kunnskapen man får gjennom hendelser.
+
+          :::def McCarthy & Wright (2004): Technology as Experience
+          Opplevelse er vanskelig å definere fordi den er refleksiv og alltid til stede, «as ever-present as swimming in water is to a fish». For å forstå teknologiens plass i livene våre bør vi tolke forholdet mellom mennesker og teknologi som **opplevelse**: «the felt life and the felt or emotional quality of action and interaction».
+          :::
+
+          **Shneiderman (2002):** «The old computing was about what computers could do; the new computing is about what users can do.» Vellykkede teknologier er i harmoni med brukernes behov og beriker opplevelsene deres.
+
+      - id: ux-def
+        title: Definisjoner av UX
+        keys: ISO 9241-210 · Preece · Nielsen & Norman · Hassenzahl · evaluative feeling · UX honeycomb
+        topics: [l02-ux, l01-intro]
+        body: |
+          :::def UX (ISO 9241-210)
+          «A person's **perceptions and responses** resulting from the **use and/or anticipated use** of a product, system or service.» UX omfatter alle brukerens følelser, oppfatninger, preferanser, fysiske og psykologiske reaksjoner, atferd og prestasjoner **før, under og etter** bruk.
+          :::
+
+          Andre definisjoner fra forelesningen:
+
+          - **Preece et al. (2015):** «How a product behaves and is used by people in the real world.»
+          - **Nielsen & Norman (2014):** «All aspects of the end user's interaction with the company, its services, and its products.»
+          - **Rogers et al. (2023):** et viktig aspekt er kvaliteten på opplevelsen. Boka er mindre konkret (se 1.6 og Table 1.1 «UX aspects»).
+          - **Forelesning 1:** UX er hvor fornøyd systemet gjør hver besøkende. Evaluer hvordan brukerne føler om systemet: brukervennlighet, opplevd verdi, nytte og effektivitet. Er det behagelig? Gir det verdi? Er det lett å bruke? (Norman)
+
+          :::def Hassenzahls første UX-definisjon
+          UX er «a **momentary, primarily evaluative feeling (good–bad)** while interacting with a product or service».
+          :::
+
+          **UX Honeycomb** (Peter Morville) var tema i semesteroppgaven: useful, usable, desirable, findable, accessible, credible og valuable.
+
+          :::pass
+          ISO-definisjonen av UX inkluderer *anticipated use*, altså forventet bruk. UX begynner før man har brukt produktet. Usability (ISO 9241-11) handler om bruk, UX (ISO 9241-210) om opplevelsen.
+          :::
+
+      - id: hassenzahl
+        title: Hassenzahl – hedonisk og pragmatisk kvalitet
+        keys: hedonic quality · pragmatic quality · be-goals · do-goals · motor-goals · psychological needs
+        topics: [l02-ux, l07-evaluering]
+        body: |
+          :::def Pragmatic quality
+          Produktets opplevde evne til å støtte **do-goals**, f.eks. «ringe noen», «finne en bok i en nettbokhandel», «sette opp en nettside». Fokus på produktet: nytte (*utility*) og brukbarhet (*usability*) for oppgavene.
+          :::
+
+          :::def Hedonic quality
+          Produktets opplevde evne til å støtte **be-goals**, f.eks. «being competent», «being related to others», «being special» (og i forelesningen «being good»).
+          :::
+
+          **Hassenzahls andre definisjon:** God UX er en konsekvens av å oppfylle menneskelige behov for **autonomy, competency, stimulation** (selvrettet) og **relatedness, popularity** og å gjøre godt (andrerettet) gjennom interaksjon med produktet (hedonisk kvalitet). **Pragmatisk kvalitet legger til rette for** at be-goals kan oppfylles.
+
+          Samlet: du føler deg bra *fordi behovene dine blir oppfylt*. Forelesningen koblet dette til **Maslows behovshierarki** (1943).
+
+          **Design for UX på tre nivåer (Hassenzahl):**
+
+          | Nivå | Mål | Kvalitet | Eksempel (nettbokhandel) |
+          |---|---|---|---|
+          | **Why?** | **Be-goals** | Hedonisk | Å føle seg kompetent, belest, spesiell |
+          | **What?** | **Do-goals** | Pragmatisk | Å finne og kjøpe en bok |
+          | **How?** | **Motor-goals** | Konkret design | Klikke på søkeknappen |
+
+          :::ord
+          **Why → What → How = Be → Do → Motor.** Start med «hvorfor» (be-goals), så «hva» (do-goals), og til slutt «hvordan» (motor-goals, det konkrete designet).
+          :::
+
+          :::pass
+          *Hedonic* ≠ bare «pent». Hedonisk kvalitet handler om psykologiske behov (kompetanse, tilhørighet, stimulering, å være spesiell). Et vakkert, luksuriøst objekt kan støtte be-goals som «being special».
+          :::
+
+          Hedonisk og pragmatisk kvalitet kan måles med **AttrakDiff** (se Evaluering).
+
+      - id: user-history
+        title: En kort historie om «brukeren»
+        keys: cognitivist models · social actor · consumers · age of UX · Bødker
+        topics: [l02-ux]
+        body: |
+          Hvorfor prøver vi å forstå brukere? Fordi mange designbeslutninger må tas ut fra en forståelse av mennesker (Rogers et al.). Synet på brukeren har endret seg:
+
+          | Periode | Syn på brukeren |
+          |---|---|
+          | **70–80-tallet: kognitivistiske modeller** | En person foran skjerm og tastatur som gjør hverdagslige, veldefinerte oppgaver. Forenklet modell for å lage brukbare systemer (Card, Moran & Newell, 1983; GOMS). |
+          | **80–90-tallet: brukeren som sosial aktør** | Hverdagsaktivitet og *meningsskaping* tas med. All handling er «richly contextualized», så interessen for den menneskelige opplevelsen vokser. |
+          | **90–00-tallet: forbrukere og «UX»** | Kultur, følelser og opplevelse tas med. Applikasjoner som er «non-work, non-purposeful, non-rational» (Bødker, 2006). |
+          | **2000-tallet–nå: «UX»-alderen** | Mangfold i samfunnet. UX er blitt et håndverk for designere og utviklere. Inkludering, tilgjengelighet og kulturforskjeller. |
+
+          **Fremtiden:** Harari spår at mennesker smelter sammen med teknologi. Poenget i forelesningen: som HCI-designer er du med på å forme fremtiden, og du har et **etisk ansvar**.
+
+      - id: ux-design
+        title: UX-design, double diamond og etikk
+        keys: can UX be designed? · double diamond · designing the right thing · target group · failure
+        topics: [l02-ux, l06-interaksjon]
+        body: |
+          :::ide Kan man designe en brukeropplevelse?
+          **Nei.** UX avhenger av brukeren og konteksten i tillegg til produktet, og du kan ikke designe brukeren eller konteksten. Men å forstå dem hjelper deg å designe *for* UX.
+          :::
+
+          **Livssyklusmodellen for interaksjonsdesign** og **Double Diamond** (Design Council, bok kap. 2.2):
+
+          - **Første diamant: «Designing the right thing»** (*problem space*): Discover (divergent) → Define (konvergent).
+          - **Andre diamant: «Designing the thing right»** (*design space*): Develop (divergent) → Deliver (konvergent).
+
+          **Beskriv målgruppen:** hvem de er (og ikke er), problemene deres, verdiene deres, hvordan en dag eller uke ser ut, målene og konteksten. Sett deg i deres sko.
+
+          **Du kommer til å feile:** Jobs («people don't know what they want until you show it to them»), Adams («underestimate the ingenuity of complete fools»), de Beauvoir og Maxwell («Fail early, fail often, but always fail forward»). Poenget: iterér.
+
+          **Forskningseksempel: multi-device interaction** (Fjeld). Studentene skulle foreslå en multi-device-applikasjon og motivere den med be-goals og do-goals.
+
+          :::ide Hovedpoenger fra forelesningen
+          - Databehandling, og dermed HCI, er vevd inn i hverdagen.
+          - Bruker og brukskontekst er avgjørende for UX (og usability).
+          - UX er en «evaluative feeling» av pragmatiske og hedoniske kvaliteter (do-goals og be-goals).
+          - Spør først *hvorfor*, så *hva*, så *hvordan*.
+          - Som designer har du et etisk ansvar.
+          - Tør å se forbi de pragmatiske kvalitetene.
+          :::

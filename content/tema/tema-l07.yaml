@@ -1,0 +1,206 @@
+id: tema-l07
+title: "Forelesning 7: Evaluering og empiriske metoder"
+short: "F7 · Evaluering"
+kind: temasett
+topic: l07-evaluering
+order: 7
+blurb: Cognitive walkthrough, Nielsens heuristikker, lab vs. felt, variabler, within/between, think aloud, NASA-TLX, PAD og AttrakDiff. 14 nye oppgaver.
+note: |
+  14 nye flervalgsoppgaver om forelesning 7, temaet som har gitt flest eksamensspørsmål. Les gjerne [manualen](manual.html#eval-goals) først.
+sections:
+  - title: Forelesning 7
+    tasks:
+      - prompt: |
+          In a cognitive walkthrough, what is the second of the four questions asked for each action?
+        options:
+          - text: Will users see that the action is available?
+            correct: true
+            why: Rekkefølgen er 1) effekt = mål? 2) ser de handlingen? 3) vet de at det er riktig handling? 4) forstår de feedbacken?
+          - text: Is the effect of the action the same as the user's goal at that point?
+            why: Spørsmål 1.
+          - text: After the action is taken, will users understand the feedback they get?
+            why: Spørsmål 4.
+          - text: Will users remember the action next time?
+            why: Ikke et av de fire spørsmålene.
+
+      - prompt: |
+          What is the main focus of a cognitive walkthrough?
+        options:
+          - text: How easy the system is to learn through exploration
+            correct: true
+            why: Learnability for nye brukere som utforsker grensesnittet.
+          - text: How satisfied expert users are after long-term use
+            why: Ikke fokuset.
+          - text: How fast the system responds to input
+            why: Ytelse, ikke CW.
+          - text: How beautiful the interface is
+            why: Estetikk.
+
+      - prompt: |
+          A website shows the error "Error 0x80070057" when a user enters an invalid date. Which of Nielsen's heuristics is most clearly violated?
+        options:
+          - text: Help users recognize, diagnose, and recover from errors
+            correct: true
+            why: Feilmeldinger skal være i klart språk, si hva som er galt og foreslå en løsning.
+          - text: Flexibility and efficiency of use
+            why: Handler om snarveier for eksperter.
+          - text: Aesthetic and minimalist design
+            why: Handler om irrelevant informasjon.
+          - text: User control and freedom
+            why: Handler om angre og nødutganger.
+
+      - prompt: |
+          An app offers keyboard shortcuts for expert users while keeping menus for beginners. Which heuristic does this support?
+        options:
+          - text: Flexibility and efficiency of use
+            correct: true
+            why: Akseleratorer for eksperter uten å forvirre nybegynnere.
+          - text: Consistency and standards
+            why: Handler om at like ting er like.
+          - text: Error prevention
+            why: Handler om å hindre feil.
+          - text: Help and documentation
+            why: Handler om hjelpetekster.
+
+      - prompt: |
+          A drop-down list shows recently used addresses so users do not have to type them from memory. Which heuristic is applied?
+        options:
+          - text: Recognition rather than recall
+            correct: true
+            why: Synlige valg som brukeren kjenner igjen, i stedet for at hen må huske dem.
+          - text: Visibility of system status
+            why: Handler om å vise hva systemet gjør.
+          - text: Match between system and the real world
+            why: Handler om brukerens språk og begreper.
+          - text: User control and freedom
+            why: Handler om å angre og avbryte.
+
+      - prompt: |
+          According to the lecture, which is an advantage of laboratory studies?
+        options:
+          - text: Specialist equipment is available and the environment is uninterrupted.
+            correct: true
+            why: Pluss gjentatte målinger. Ulempen er at konteksten mangler.
+          - text: The natural context of use is preserved.
+            why: Det er en fordel med feltstudier.
+          - text: Longitudinal studies are easy.
+            why: Feltstudier egner seg bedre.
+          - text: It is easy to observe several users cooperating.
+            why: Forelesningen nevnte dette som en *ulempe* med lab.
+
+      - prompt: |
+          In an experiment, every participant tries both interface A and interface B. Which design is this, and what is a typical risk?
+        options:
+          - text: Within-groups design; transfer of learning between conditions
+            correct: true
+            why: Samme deltakere i alle betingelser. Motvirkes med motbalansering.
+          - text: Between-groups design; transfer of learning between conditions
+            why: Between har én betingelse per deltaker, så det er ingen læringsoverføring.
+          - text: Within-groups design; it requires more participants
+            why: Within krever *færre* deltakere.
+          - text: Between-groups design; it is less costly
+            why: Between krever flere deltakere og er dyrere.
+
+      - prompt: |
+          The hypothesis "error rate will increase as font size decreases" has the null hypothesis:
+        options:
+          - text: There is no change in error rate with font size.
+            correct: true
+            why: Nullhypotesen sier at det ikke er noen forskjell, og målet er å forkaste den.
+          - text: Error rate will decrease as font size decreases.
+            why: En annen (motsatt) alternativ hypotese.
+          - text: Font size is the dependent variable.
+            why: Fontstørrelse er IV.
+          - text: Error rate always increases.
+            why: Ikke en nullhypotese.
+
+      - prompt: |
+          Which statement about parametric and non-parametric tests is correct according to the lecture?
+        options:
+          - text: Parametric tests assume a normal distribution and are powerful; non-parametric tests do not assume normality, are less powerful but more reliable.
+            correct: true
+            why: Skillet fra forelesningen.
+          - text: Non-parametric tests assume normal distribution.
+            why: Motsatt.
+          - text: Parametric tests can only be used on qualitative data.
+            why: Feil.
+          - text: Both test types mainly tell how accurate an estimate is.
+            why: Begge svarer mest på om det *er* en forskjell.
+
+      - prompt: |
+          Which is a disadvantage of the think-aloud method?
+        options:
+          - text: The act of describing what you do may alter how you perform the task.
+            correct: true
+            why: Pluss at metoden er subjektiv og selektiv.
+          - text: It requires expensive eye-tracking equipment.
+            why: Think aloud krever lite utstyr og ekspertise.
+          - text: It cannot reveal how the system is actually used.
+            why: Det er nettopp en fordel.
+          - text: It never involves real users.
+            why: Think aloud bruker ekte brukere.
+
+      - prompt: |
+          In cooperative evaluation, how does the method differ from standard think aloud?
+        options:
+          - text: The user collaborates in the evaluation, and both user and evaluator can ask each other questions.
+            correct: true
+            why: Mindre begrenset, oppfordrer til kritikk, og ting kan avklares.
+          - text: The evaluator works alone without any user.
+            why: Det er en inspeksjonsmetode.
+          - text: Users fill in an online questionnaire at home.
+            why: Det er en survey.
+          - text: The user is never allowed to speak.
+            why: Motsatt.
+
+      - prompt: |
+          Which pair is correct for interviews versus questionnaires in evaluation?
+        options:
+          - text: Interviews can explore issues more fully but are time-consuming; questionnaires reach many users quickly but are less flexible.
+            correct: true
+            why: Fordeler og ulemper fra forelesningen.
+          - text: Interviews reach many users quickly; questionnaires explore issues more fully.
+            why: Motsatt.
+          - text: Both are objective physiological methods.
+            why: Begge er selvrapportering.
+          - text: Questionnaires are more probing than interviews.
+            why: Spørreskjema er mindre utforskende.
+
+      - prompt: |
+          Which of these is NOT a NASA-TLX dimension?
+        options:
+          - text: Satisfaction
+            correct: true
+            why: Dimensjonene er mental, physical og temporal demand, performance, effort og frustration.
+          - text: Effort
+            why: En av de seks.
+          - text: Frustration
+            why: En av de seks.
+          - text: Physical demand
+            why: En av de seks.
+
+      - prompt: |
+          A team wants to measure both the pragmatic and the hedonic quality of a new music app. Which method fits best?
+        options:
+          - text: AttrakDiff
+            correct: true
+            why: Måler pragmatisk og hedonisk kvalitet (Hassenzahl).
+          - text: NASA-TLX
+            why: Måler arbeidsbelastning.
+          - text: GSR (galvanic skin response)
+            why: Måler fysiologisk arousal.
+          - text: Fitts' law
+            why: Forutsier pekertid.
+
+      - prompt: |
+          The Pleasure-Arousal-Dominance (PAD) model is used to:
+        options:
+          - text: quantify emotional states along three nearly orthogonal dimensions
+            correct: true
+            why: Mehrabian (1996).
+          - text: measure task completion time
+            why: Det er efficiency.
+          - text: predict pointing time
+            why: Det er Fitts' lov.
+          - text: list design errors found by experts
+            why: Det er heuristic evaluation.

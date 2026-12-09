@@ -1,0 +1,228 @@
+parts:
+  - title: "Forelesning 12 · Kognitive aspekter: persepsjon, minne, oppmerksomhet"
+    intro: |
+      Pavel Okopnyi, to deler (Cognitive Aspects 1 og 2), med Jeff Johnsons *Designing with the Mind in Mind* som grunnlag. **3 spørsmål** på eksamen. H25 hadde fire scenariobaserte spørsmål herfra (fargeblinde, gruppering uten overskrifter, menylinjen, dobbeltklikk på «Send»). Lær prinsippet **og** UI-konsekvensen.
+    sections:
+      - id: perception-bias
+        title: Persepsjonen er farget – erfaring, kontekst og mål
+        keys: design guidelines · perception bias · priming · context · goals · selective attention · inattentional blindness · change blindness
+        topics: [l12-kognisjon]
+        body: |
+          :::def Design guidelines
+          Sett med anbefalinger om hvordan man bruker designprinsipper for å gi en positiv brukeropplevelse: stil, layout, komponenter, tilgjengelighet og mønstre.
+          :::
+
+          **Persepsjonen påvirkes av:**
+
+          - **Fortiden, altså erfaring:** **priming** betyr at én stimulus påvirker hvordan vi reagerer på den neste. *BREAD – JUICE – MEAT – SO_P* gir SOUP, mens *BATH – SHOWER – SHAMPOO – SO_P* gir SOAP.
+          - **Nåtiden, altså kontekst:** objekter og hendelser i nærheten, og minner som vekkes. Kan virke **på tvers av sanser**.
+          - **Fremtiden, altså mål:** når vi har et mål, leter hjernen etter det som er relevant og **filtrerer bort resten**. Vi ser sjelden alt i ett blikk. Det gjelder også lyd (å følge én samtale i en folkemengde).
+
+          :::def Selective attention
+          Også kalt *inattentional blindness* eller *perceptual blindness*, i slekt med **change blindness**. Vi **oppfatter ikke uventede stimuli** fordi vi er opptatt med en oppgave og tror at det viktige er i forgrunnen. Eksempler: *The Invisible Gorilla*, *The Door Study* (personen man snakker med byttes ut uten at man merker det).
+          :::
+
+          **Designkonsekvenser:**
+
+          - **Unngå tvetydighet**, og sjekk at alle brukere tolker skjermen likt.
+          - **Vær konsekvent** med plassering, farger og skyggelegging.
+          - **Forstå brukernes mål.**
+          - **Sørg for at informasjonen de trenger, er tilgjengelig** der de leter.
+
+      - id: gestalt
+        title: Gestaltlovene
+        keys: closure · continuity · similarity · proximity · symmetry · figure/ground · common fate · visual structure
+        topics: [l12-kognisjon]
+        practice: ['h25:8']
+        body: |
+          **Bakgrunn:** Vi kan ikke oppfatte for mange objekter samtidig (~7). Synet vårt er **holistisk**: vi prøver å se hele strukturer, ikke deler. Hjernen pålegger bildene struktur, og vi er «hardwired» til å se hele objekter, kropper og ansikter.
+
+          | Lov | Vi … | UI-eksempel |
+          |---|---|---|
+          | **Closure** | fyller inn hull og ser hele former selv om de er ufullstendige | Ikoner og logoer med åpne linjer |
+          | **Continuity** | ser en sammenhengende linje i stedet for separate elementer, og følger retningen selv når den krysser andre former | Slidere, tidslinjer |
+          | **Similarity** | grupperer ting som **ligner** (form, størrelse, farge) | Alle lenker har samme farge |
+          | **Proximity** | ser ting som er **nær hverandre** som beslektet | Avstand mellom grupper i et skjema eller en innstillingsliste |
+          | **Symmetry** | deler komplekse bilder i enklere, symmetriske figurer | Balansert layout |
+          | **Figure/ground** | deler bildet i **forgrunn** (figur) og **bakgrunn** | Modale dialoger over et nedtonet bakteppe |
+          | **Common fate** | grupperer ting som **beveger seg** i samme retning, med samme fart og bevegelse | Elementer som animeres sammen |
+
+          Flere prinsipper virker ofte samtidig. Gestaltprinsippene brukes til å lage **visuell struktur**: gruppere elementer, fremheve det viktige og gjøre det lettere å skanne. Vi leter ikke bare etter hele former, men etter struktur (**pattern recognition**).
+
+          :::eksamen
+          H25 Q8: åtte brytere (fire *Privacy*, fire *Notifications*) i én lang liste. Løs forvirringen **uten overskrifter og med enhetlig stil** → **større mellomrom mellom bryter 4 og 5** (*proximity*). Andre farger, fonter, bakgrunner eller størrelser bryter med den enhetlige stilen.
+          :::
+
+      - id: vision-color
+        title: Synsfelt, farger og kontrast
+        keys: field of view · fovea · blind spot · rods · cones · color subtraction · color blindness · contrast · saturation · patch size · distance
+        topics: [l12-kognisjon, l09-prosjekter]
+        practice: ['h25:7']
+        body: |
+          **Synsfelt:** ca. 190–200 grader. Høyest oppløsning har vi i **fovea**, andre områder har svært lav oppløsning. Vi har en **blind flekk** vi ikke merker. Vi skanner hele tiden, og hjernen setter sammen helheten.
+
+          **Fargesyn:** netthinnen har to typer reseptorer. **Staver** (*rods*) registrerer lysnivå, **tapper** (*cones*) registrerer farger. Fargesynet bygger på **subtraksjon mellom fargekanaler** (RGB).
+
+          :::def Fargeblindhet / color vision deficiency
+          Personen ser farger, men subtraksjonen mellom fargekanalene fungerer dårlig. Vanligst er **rød–grønn**. I Nord-Europa gjelder det **ca. 8 % av menn og 0,5 % av kvinner**. Andre typer er sjeldnere.
+          :::
+
+          **Kontrast:** synet er optimalisert for å se **kontrast, ikke lysstyrke**. Kontrast er forskjellen i lyshet mellom forgrunn og bakgrunn (*color contrast* er forskjellen mellom farger).
+
+          **Hvor godt vi skiller farger, avhenger av:**
+
+          - **Metning:** blekhet gjør det vanskeligere.
+          - **Størrelsen** på fargeflatene: små flater er vanskeligere.
+          - **Avstanden** mellom fargeflatene: langt fra hverandre er vanskeligere.
+
+          I tillegg varierer det med skjermtype og innstillinger.
+
+          :::ide
+          **Ikke bruk farge som eneste informasjonsbærer.** Kombiner med tekst, ikoner, form eller posisjon (redundant koding). Sørg for god kontrast.
+          :::
+
+          :::eksamen
+          H25 Q7: Grønn «OK» og rød «Cancel» forveksles av mange fargeblinde. Den enkleste trygge forbedringen er å **legge til tydelige tekstetiketter**, en redundant kanal som ikke avhenger av farge og som alle forstår likt. Lysere farger løser ikke rød–grønn-problemet. Ikoner og ulike former hjelper, men er mindre entydige.
+          :::
+
+      - id: peripheral
+        title: Perifert syn og skanning
+        keys: peripheral vision · movement · urgent messages · F-pattern · color filtering · minimalism · accessibility · typography
+        topics: [l12-kognisjon]
+        body: |
+          **Perifert syn er dårlig:** det oppdager **bevegelse**, men ikke detaljer. Tenk på det når du designer
+
+          - **søk etter relevant informasjon:** brukeren ser bare skarpt der hen fester blikket, og
+          - **visning av hastemeldinger og advarsler:** en liten rød tekst i hjørnet blir ikke sett. Bruk plassering nær fokus, bevegelse eller lyd (med måte).
+
+          **Øyebevegelsesmønstre:** på tekstsider leser vi ofte i et **F-mønster** (to horisontale sveip øverst og et vertikalt sveip ned langs venstre kant). **Skanning:** vi filtrerer informasjon etter farge og struktur.
+
+          **UI-retningslinjer:** felles UI-elementer (knapper, inputfelt, avkrysningsbokser, navigasjonslinjer, verktøylinjer) og felles prinsipper:
+
+          - **Minimalisme:** unngå for mange visuelle elementer og for mye informasjon.
+          - **Tilgjengelighet:** design for ulike grupper.
+          - **Typografi, farger og mellomrom** gir visuell struktur.
+
+      - id: memory
+        title: Korttids- og langtidsminne
+        keys: short-term memory · ~4 items · item-features · volatility · modes · mode errors · long-term memory · lossy · false memories · Mandela effect · augment memory
+        topics: [l12-kognisjon]
+        body: |
+          | | **Korttidsminne** | **Langtidsminne** |
+          |---|---|---|
+          | Varighet | Sekunder, opptil et minutt | Minutter til år |
+          | Kapasitet | **~4 urelaterte enheter** (persepsjoner, hentede minner, mål, ord, lyder). Relaterte enheter slås sammen til ett mønster. Nyere forskning: vi husker *item-features*. | Ukjent, ingen anslag |
+          | Svakheter | **Flyktig:** retter du oppmerksomheten mot noe nytt, forsvinner det gamle (du går inn i et rom og glemmer hvorfor) | **Upresist og tapsbasert** (vi husker fremtredende trekk som skjegg og briller, ikke øyenfarge). Minner er **fordelte mønstre**, farget av **følelser**. **Falske minner** og **Mandela-effekten** (falske minner mange deler). |
+
+          **UI-konsekvenser av korttidsminnet:**
+
+          1. **Unngå moduser** (*modes*): samme handling gir ulike resultater i ulike moduser (f.eks. vim). Moduser kan være greit i kompleks programvare (tekstbehandling, video, CAD, IDE) hvis de gjøres godt, men de kan gi **mode errors**: brukeren glemmer hvilken modus systemet er i.
+          2. **Vis søkeordene** som ga resultatene, siden brukerne glemmer hva de søkte på (særlig ved smart søk med synonymer).
+          3. **Vis instruksjoner og fremhev neste steg** (som markøren for neste mål i et rollespill).
+          4. **Minn om tidligere handlinger og målet**, f.eks. vis handlekurven gjennom hele kjøpet.
+
+          **UI-konsekvenser av langtidsminnet:**
+
+          5. **Komplekse menyer er vanskelige å huske.** Brukere husker kommandoene de bruker mest. **Gjenkjenning** av menyer er viktig for nye brukere. **Standardmenyer** (File, Edit, View) går igjen i mange programmer fordi retningslinjer sikrer konsistens. Det gjelder også spillmekanikk (Warcraft 3, StarCraft 2, Stormgate).
+          6. **Teknologi må støtte hukommelsen:** notater, lister, varsler og lysark. **Ikke be brukerne huske ting** (social login, ønskelister, påminnelser).
+
+          :::eksamen
+          H25 Q9: Hvorfor har de fleste skrivebordsprogrammer fortsatt menylinjen File – Edit – View i 2025? → **Brukerne har lært mønsteret, så det er lettere å komme i gang med et nytt program** (gjenkjenning, konsistens og langtidsminne). Det er ikke et krav fra Apple, Microsoft eller ISO.
+          :::
+
+      - id: attention
+        title: Oppmerksomhet, mål og flow
+        keys: limited attention · distraction · flow · Csikszentmihalyi · external aids · focus on goal · repeated actions · familiarity · clean-up actions · ATM
+        topics: [l12-kognisjon]
+        practice: ['h25:10']
+        body: |
+          **Oppmerksomheten er begrenset**, og vi blir lett distrahert (sosiale medier). Brukerne er sjelden klar over hvor ufullkomment minnet og oppmerksomheten deres er.
+
+          :::def Flow (Csikszentmihalyi, 1970-tallet)
+          «A mental state of **complete absorption** in the current experience.» Oppstår når utfordring og ferdighet er i balanse.
+          :::
+
+          **Hjelp oppmerksomheten:** vi bruker eksterne verktøy (bokmerker, notater, markere teksten vi leser). **UI:** fremhev neste inputfelt i et skjema, merk steg som ferdige, og skill «to do» fra «done».
+
+          **Vi fokuserer på målet** og prøver å ignorere det irrelevante. Vi leter etter informasjon og handlinger som passer målet (jf. priming).
+
+          **UI-konsekvenser:**
+
+          - **Forsterk målene i UI-et.** Anerkjenn at brukerne vet hva de gjør, men kan glemme og miste fokus. Eksempel: «Modify» vs. «Modify or cancel» i et bestillingssystem.
+          - **Håndter gjentatte handlinger forutsigbart** (refresh, nytt klikk, en ekstra kopi). Spotify spør om du vil legge til en sang som allerede er i spillelisten.
+
+          **Vi foretrekker det kjente** (QWERTY). En mer effektiv løsning kan forbli uoppdaget, og mange legger aldri merke til hurtigtaster.
+
+          :::def Vi glemmer opprydding (clean-up actions)
+          Når målet er nådd, glemmer vi det som gjenstår, fordi det ikke lenger er relevant for målet: lokket på syltetøyglasset, åpne faner, roaming, innlogging på offentlige PC-er, **bankkortet i minibanken**. Derfor gir minibanker deg **kortet tilbake før pengene**.
+          :::
+
+          :::eksamen
+          H25 Q10: Brukerne trykker «Send» gjentatte ganger fordi serveren bruker 1,2 sekunder. Enkleste løsning i UI-et: **deaktiver «Send»-knappen til serveren svarer.** Det hindrer duplikater og gir umiddelbar feedback. Å vise meldingen som allerede sendt gir feil systemstatus, og kunstig forsinkelse eller en knapp som forsvinner gjør det verre.
+          :::
+
+      - id: recognition-recall
+        title: Gjenkjenning vs. gjenkalling, læring og problemløsning
+        keys: recognition · recall · suggestions · thumbnails · learning from experience · overgeneralization · automatic · tacit knowledge · problem solving · diagnostics
+        topics: [l12-kognisjon, l07-evaluering]
+        body: |
+          :::def Recognition vs. recall
+          - **Recognition:** reaktivering av nevrale mønstre **som ligner input**. Lett, vi kjenner igjen svært komplekse mønstre.
+          - **Recall:** reaktivering av mønstre **uten tilsvarende input**. Vanskelig (derfor misliker vi pugging av navn og årstall).
+          :::
+
+          **UI-konsekvenser (recognition rather than recall, jf. Nielsens heuristikk 6):** forslag i stedet for fritekst, knapper i stedet for konsollkommandoer, bilder for gjenkjenning (avatarer, ikoner), miniatyrbilder, gallerivisning, forhåndsvisning og hint til passord og PIN.
+
+          **Læring:**
+
+          - **Fra erfaring:** lett og ofte ubevisst. Vi leter etter mønstre og generaliserer («Brann = fare»).
+          - **Fra komplekse situasjoner:** vanskelig. Vi **overgeneraliserer** fra ufullstendig informasjon, finner ikke den egentlige årsaken og påvirkes av andres erfaringer.
+          - **Handlinger:** «Repetisjon er læringens mor». Med repetisjon blir handlinger **automatiske**. **Tacit knowledge** er kunnskap vi ikke kan sette ord på (sykle, spille gitar). Vi foretrekker automatiserte måter.
+
+          **Problemløsning er vanskelig.** Vi hopper til konklusjoner. Ukjente problemer aktiverer cortex (som også stopper impulsive valg). Korttidsminnet er begrenset, så avbrytelser gjør at vi mister tråden. **Tekniske problemer** krever forståelse av teknologien. *Har systemet diagnoseverktøy i UI-et?* (videospilleren viser at lyden er slått av).
+
+          **Vanlige brukerproblemer:** glemt innlogging, glemt rabattkode, feil adresse eller postnummer, vet ikke hvordan man lagrer, mister oversikten.
+
+          **UI-konsekvenser:**
+
+          - **Vis systemstatus:** er systemet på nett, og blir fremdriften lagret?
+          - **Vis brukerens fremdrift:** hvor lenge til ferdig?
+          - **Led mot målet:** hvilke steg gjenstår?
+          - **Gi eksakt informasjon:** ikke la brukeren gjette.
+          - **Ikke la brukeren diagnostisere problemer.**
+          - **Persepsjon fremfor beregning:** vis antall sider i stedet for at brukeren må regne.
+          - **Gjør systemet kjent og gjenkjennelig.**
+
+          Boktips: Daniel Kahneman, *Thinking, Fast and Slow*.
+
+      - id: task-design
+        title: Oppgavebasert design og tid
+        keys: gulf of execution · task analysis · conceptual model · objects/actions matrix · simplicity · consistency · distinctiveness · responsiveness · busy indicators · progress indicators
+        topics: [l12-kognisjon, l06-interaksjon]
+        body: |
+          :::def Gulf of execution
+          Gapet mellom **det brukeren vil** og **operasjonene verktøyet tilbyr**. Brukeren må oversette behovene sine til tilgjengelige operasjoner («Hvordan setter jeg inn et bilde fra nettet i lysbildene?»). **Jo mindre gap, desto mindre innsats og kognitiv belastning.**
+          :::
+
+          Vi gjør sjelden oppgaver for oppgavenes skyld. Vi åpner ikke YouTube for å åpne YouTube, men for å se kattevideoer. **Før vi designer UI-et**, må vi gjøre en **oppgaveanalyse** og lage en **conceptual model**.
+
+          **Oppgaveanalyse:** Hvilke mål har brukerne? Hvilke oppgaver er vanlige og hvilke sjeldne, viktige og mindre viktige? Hvilke steg har hver oppgave? Hvor kommer informasjonen fra? Hvem gjør hva? Hvilke problemer og feil er vanlige, hva forårsaker dem, og hvor alvorlige er de? Hvilken terminologi bruker brukerne? Hvordan henger oppgavene sammen?
+
+          **Conceptual model:** forklarer funksjonene, hvilke begreper brukerne må kjenne, og kobler verktøy og funksjoner til brukernes mål. Kan uttrykkes som **objekter** (tekst, tekstfelt, vare, ordre, konto) og **handlinger** (skrive, bestille, sammenligne, laste opp, kommentere) i en **objekt/handling-matrise**.
+
+          **UI-konsekvenser:**
+
+          - **Så enkelt som mulig:** det er fristende å legge til flere funksjoner. La være.
+          - **Konsistens:** utløser en stor grønn knapp sluttsteget ett sted, skal den gjøre det overalt.
+          - **Distinktivitet:** unngå begreper som ligner (*membership/subscription*, *load/upload*). «Subscribe» betyr ulike ting på YouTube og Twitch.
+
+          **Tid:** aktiviteter tar tid, og du vet ofte ikke hvor lang tid en handling tar. Persepsjon tar også tid (lese, reagere, kjenne igjen).
+
+          **Responsivitet:** systemet holder brukeren informert om prosessen (fremdriftsindikatorer, ordtelling), gir feedback på handlinger (varsler, feilmeldinger) og forutser input (forslag, autofyll).
+
+          **UI-konsekvenser:**
+
+          - **Busy indicators:** «Laster …».
+          - **Fremdriftsindikatorer med estimat:** «15 sekunder igjen».
+          - **Viktig informasjon først:** overskrifter og menyer før hovedinnholdet, progressiv lasting av bilder.
+          - **Jobb i forkant av brukeren:** beregn resultater for forventede handlinger på forhånd, slik Google gjør i søk.

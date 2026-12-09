@@ -1,0 +1,167 @@
+id: tema-l09
+title: "Forelesning 9: Eksempler på HCI-prosjekter"
+short: "F9 · HCI-prosjekter"
+kind: temasett
+topic: l09-prosjekter
+order: 9
+blurb: HaptiColor, RAMPARTS (multi-device rundt tabletops) og AI Eyes on the Road. Metoder, designvalg og funn. 12 nye oppgaver.
+note: |
+  12 nye flervalgsoppgaver om forelesning 9. Oppgavene handler om *hvordan* prosjektene er bygget opp og hvilke metoder de bruker, ikke om tallene. Les gjerne [manualen](manual.html#hapticolor) først.
+sections:
+  - title: Forelesning 9
+    tasks:
+      - prompt: |
+          HaptiColor identified three colour tasks that are difficult for colour-blind people. "Is my shirt the same colour as my socks?" is an example of:
+        options:
+          - text: distinguishing colours
+            correct: true
+            why: Å avgjøre om to farger er forskjellige.
+          - text: recognizing colours
+            why: Recognizing er å vite at noe *er* rødt.
+          - text: comparing colours
+            why: Comparing er å vurdere hvilken farge som er *nærmest* en annen.
+          - text: perceiving brightness
+            why: Ikke en av de tre oppgavene.
+
+      - prompt: |
+          Why did the HaptiColor team choose haptic feedback in a wristband rather than recoloring images on a phone screen?
+        options:
+          - text: Existing visual aids require looking at a display; a wearable haptic aid can be used in everyday life without looking at a screen.
+            correct: true
+            why: Et av designmålene var bruk i hverdagen uten å se på en skjerm.
+          - text: Haptic feedback is cheaper than any screen.
+            why: Ikke hovedgrunnen.
+          - text: Colour-blind people cannot use smartphones.
+            why: Feil.
+          - text: Wristbands can display more colours than screens.
+            why: Feil.
+
+      - prompt: |
+          HaptiColor's design challenges included three choices. Which set is correct?
+        options:
+          - text: Colour representation, modality, and form factor
+            correct: true
+            why: Fargehjul, haptisk modalitet og armbånd.
+          - text: Programming language, price, and battery
+            why: Ikke designutfordringene fra forelesningen.
+          - text: Sampling, interviews, and surveys
+            why: Metoder, ikke designutfordringer.
+          - text: Font, colour palette, and layout
+            why: Visuelt design.
+
+      - prompt: |
+          The first HaptiColor experiment (RQ1) asked how many vibration motors can be placed around the wrist without losing recognition accuracy. What was found?
+        options:
+          - text: Users could reliably identify the position of up to about four motors.
+            correct: true
+            why: Rundt 88 % presisjon med 4 motorer. Flere motorer ga lavere presisjon.
+          - text: Users could identify twelve motors perfectly.
+            why: Presisjonen falt med flere motorer.
+          - text: One motor was enough to encode all colours.
+            why: Feil.
+          - text: The number of motors did not matter.
+            why: Det gjorde det.
+
+      - prompt: |
+          In HaptiColor's second experiment (interpolating values between two motors), which result was reported?
+        options:
+          - text: Sequential vibrations were more accurate and faster than simultaneous ones, and the duration dimension gave the highest accuracy.
+            correct: true
+            why: Funnet fra eksperiment 2.
+          - text: Simultaneous vibrations were always best.
+            why: Motsatt.
+          - text: Intensity was the only dimension users could perceive.
+            why: Varighet ga høyest presisjon.
+          - text: Interpolation was impossible.
+            why: Det lyktes.
+
+      - prompt: |
+          What does the structure of the HaptiColor project illustrate about HCI research?
+        options:
+          - text: User needs lead to design goals and research questions, which are answered by a series of controlled experiments, ending with evaluation with the target group.
+            correct: true
+            why: Problem → designmål → RQ → eksperimenter → evaluering.
+          - text: The prototype is built first and users are only asked at the very end.
+            why: Prosjektet startet med brukernes problemer.
+          - text: HCI research only uses qualitative interviews.
+            why: HaptiColor brukte kontrollerte eksperimenter.
+          - text: One experiment is always enough.
+            why: Tre eksperimenter, som bygget på hverandre.
+
+      - prompt: |
+          In the multi-device tabletop work (RAMPARTS), what is "location-based data"?
+        options:
+          - text: Unstructured data connected to specific places, relevant for the context of interaction
+            correct: true
+            why: Definisjonen fra forelesningen.
+          - text: Data stored on a single tabletop computer
+            why: Feil.
+          - text: GPS coordinates only
+            why: For snevert.
+          - text: Data that cannot be visualised
+            why: Feil.
+
+      - prompt: |
+          What did the RAMPARTS studies find when comparing the multi-device interface with paper for collaborative analysis?
+        options:
+          - text: Faster task completion, fewer notes moved, and no impact on workload
+            correct: true
+            why: De empiriske funnene som ble presentert.
+          - text: Paper was faster and caused less workload.
+            why: Motsatt.
+          - text: Users refused to use multiple devices.
+            why: Feil.
+          - text: Workload increased dramatically.
+            why: Ingen effekt på arbeidsbelastning.
+
+      - prompt: |
+          The RAMPARTS researchers "emulated embedded spatial sensors" when building their prototypes. Why?
+        options:
+          - text: To prepare for new technology that was not yet available in consumer devices
+            correct: true
+            why: Emulering gjør det mulig å studere fremtidige interaksjonsmønstre nå, slik Wizard of Oz gjør.
+          - text: Because real sensors are illegal
+            why: Feil.
+          - text: To avoid testing with users
+            why: Feil.
+          - text: Because tabletops cannot display data
+            why: Feil.
+
+      - prompt: |
+          The "AI Eyes on the Road" study used Region (China, Europe, USA) and Surveillance mode (three modes, rated by every participant). Which design is this?
+        options:
+          - text: A mixed 3 × 3 factorial design with region between-subjects and mode within-subjects
+            correct: true
+            why: Region kan ikke manipuleres (between), og alle vurderte alle moduser (within).
+          - text: A fully between-subjects design
+            why: Modus var within.
+          - text: A fully within-subjects design
+            why: Region var between.
+          - text: A single-factor A/B test
+            why: To faktorer, og ikke en live A/B-test.
+
+      - prompt: |
+          Why was the order of the surveillance modes counterbalanced across participants in the AI traffic-surveillance survey?
+        options:
+          - text: To avoid order effects, since each participant rated all three modes (within-subjects)
+            correct: true
+            why: Motbalansering hindrer at rekkefølgen påvirker resultatene.
+          - text: To increase the number of participants
+            why: Påvirker ikke antallet.
+          - text: Because the survey was in two languages
+            why: Ikke grunnen.
+          - text: To make the survey shorter
+            why: Ikke grunnen.
+
+      - prompt: |
+          Which finding was reported across all three regions in the AI traffic-surveillance study?
+        options:
+          - text: AI with public shaming was the least accepted and highest-risk mode.
+            correct: true
+            why: Public shaming var minst akseptert overalt.
+          - text: AI-enhanced surveillance was rated as more capable than conventional surveillance everywhere.
+            why: Europeere og amerikanere vurderte AI som *mindre* kapabel.
+          - text: Culture had no influence on acceptance.
+            why: Kinesiske deltakere var mer positive til AI-modusene.
+          - text: Conventional surveillance was rejected in all regions.
+            why: Konvensjonell overvåking ble vurdert likt i alle regioner.

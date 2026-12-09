@@ -1,0 +1,154 @@
+id: tema-l14
+title: "Forelesning 14: VR/AR 2 – bruk og etikk"
+short: "F14 · VR/AR 2"
+kind: temasett
+topic: l14-vr2
+order: 14
+blurb: Immersiv journalistikk, empati-maskinen, sosial VR, medisinsk VR, dual use, samtykke, komfort og tilgjengelighet. 11 nye oppgaver.
+note: |
+  11 nye flervalgsoppgaver om forelesning 14. Les gjerne [manualen](manual.html#vr-use) først.
+sections:
+  - title: Forelesning 14
+    tasks:
+      - prompt: |
+          Immersive journalism (de la Peña et al., 2010) is best described as:
+        options:
+          - text: first-person experiences of news and lived realities in immersive VR
+            correct: true
+            why: Definisjonen fra forelesningen.
+          - text: writing news articles about VR products
+            why: Feil.
+          - text: news delivered by chatbots
+            why: Feil.
+          - text: live-streaming news on social media
+            why: Feil.
+
+      - prompt: |
+          A meta-analysis (Martingano et al., 2021) on VR and empathy found that VR improves:
+        options:
+          - text: emotional but not cognitive empathy
+            correct: true
+            why: Et viktig forbehold mot ideen om VR som «empati-maskin».
+          - text: cognitive but not emotional empathy
+            why: Motsatt.
+          - text: neither emotional nor cognitive empathy
+            why: Fant effekt på emosjonell empati.
+          - text: all forms of empathy equally
+            why: Ikke det funnet sa.
+
+      - prompt: |
+          Which of the following was presented as a RISK of using VR as an "empathy machine"?
+        options:
+          - text: Empathic rejection, psychological distress, ideological manipulation and improper distance
+            correct: true
+            why: Kritikken som ble presentert.
+          - text: VR always makes users more ethical
+            why: Det er løftet, ikke en risiko, og det er omstridt.
+          - text: VR cannot show other people
+            why: Feil.
+          - text: Presence is impossible in documentaries
+            why: Feil.
+
+      - prompt: |
+          VRChat, Rec Room and Meta Horizon Worlds are examples of platforms where users share a virtual space with others. The key affordance here is:
+        options:
+          - text: co-presence, the feeling of being there together
+            correct: true
+            why: Sentralt i sosial VR.
+          - text: augmented virtuality
+            why: Ikke poenget.
+          - text: 3DoF tracking
+            why: Ikke poenget.
+          - text: the gulf of execution
+            why: Ikke relevant.
+
+      - prompt: |
+          Why can VR be used for treatment such as exposure therapy (e.g. Bravemind for PTSD)?
+        options:
+          - text: If people respond as if the situation were real (presence), feared situations can be faced step by step in a controlled setting.
+            correct: true
+            why: «If you respond as if it were real, it can be used to treat» (Slater & Sanchez-Vives).
+          - text: Because VR removes all emotional responses.
+            why: Motsatt. Behandlingen bygger på emosjonelle reaksjoner.
+          - text: Because VR is cheaper than any other therapy.
+            why: Ikke argumentet.
+          - text: Because patients cannot feel presence.
+            why: Feil.
+
+      - prompt: |
+          SnowWorld, used during burn-wound care, is an example of VR used for:
+        options:
+          - text: pain distraction
+            correct: true
+            why: Virtuelle verdener kan redusere opplevd smerte.
+          - text: military training
+            why: Feil.
+          - text: social VR
+            why: Feil.
+          - text: immersive journalism
+            why: Feil.
+
+      - prompt: |
+          "The same tool can serve care and harm", for example the same VR technology used in therapy and in military training. This ethical concern is called:
+        options:
+          - text: dual use
+            correct: true
+            why: Madary & Metzinger. Palmer Luckey ble brukt som case.
+          - text: co-presence
+            why: Ikke et etisk begrep.
+          - text: plausibility illusion
+            why: Et presence-begrep.
+          - text: non-maleficence
+            why: Prinsippet om å ikke skade. Relatert, men ikke begrepet som beskrives.
+
+      - prompt: |
+          The documentary "Meeting You" recreated a deceased child in VR for her mother. Which ethical question was raised in the lecture?
+        options:
+          - text: Can the dead consent, and who should decide whether to recreate them?
+            correct: true
+            why: Spørsmålene om samtykke, hvem som har nytte og hvem som kan skades.
+          - text: Is the headset resolution high enough?
+            why: Et teknisk spørsmål.
+          - text: Should the experience use teleportation or continuous locomotion?
+            why: Et designspørsmål.
+          - text: Is the VR experience 3DoF or 6DoF?
+            why: Et teknisk spørsmål.
+
+      - prompt: |
+          Feeling that your surroundings are unreal after long VR use is called:
+        options:
+          - text: derealisation
+            correct: true
+            why: Depersonalisering er å føle seg løsrevet fra seg selv.
+          - text: depersonalisation
+            why: Depersonalisering gjelder deg selv, ikke omgivelsene.
+          - text: cybersickness
+            why: Kvalme fra mismatch mellom syn og bevegelse.
+          - text: the Proteus effect
+            why: Avataren påvirker atferden.
+
+      - prompt: |
+          Which of the following is an accessibility concern for VR mentioned in the lecture?
+        options:
+          - text: Many experiences assume standing, reach and two working hands.
+            correct: true
+            why: Kropper, sanser, tilgang (kostnad, plass) og tid.
+          - text: VR headsets are too cheap.
+            why: Kostnad er en barriere.
+          - text: Everyone has the same sensitivity to motion.
+            why: Motsatt. Følsomheten for bevegelse varierer.
+          - text: VR does not record any body data.
+            why: VR registrerer blikk, ansikt, hender og bevegelser.
+
+      - prompt: |
+          Before an intense VR experience (e.g. simulating solitary confinement), participants should receive a briefing and afterwards a debriefing. Which ethical principle does this support?
+        options:
+          - text: Informed consent
+            correct: true
+            why: Intense opplevelser trenger briefing og debriefing.
+          - text: Dual use
+            why: Ikke relevant.
+          - text: Power
+            why: Handler om plattformenes kontroll.
+          - text: Representation
+            why: Handler om hvem som vises og snakker.

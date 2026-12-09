@@ -1,0 +1,133 @@
+parts:
+  - title: "Forelesning 6 · Interaction & interfaces"
+    intro: |
+      22. september, Paulina Becerril Palma. Bok: kap. 3 (Conceptualizing interaction) og kap. 7 (Interfaces). **2 spørsmål** på eksamen. Kjernen er problem space vs. design space, conceptual models, interface metaphors, de fem interaksjonstypene og oversikten over grensesnitt.
+    sections:
+      - id: problem-space
+        title: Problem space og design space
+        keys: conceptualizing interaction · Google Glass · double diamond · problem space · design space · assumptions · claims
+        topics: [l06-interaksjon]
+        body: |
+          **Det er ikke lett å konseptualisere interaksjon.** Google Glass (2012) var et eksempel på hva som kan gå galt: lansert som forbrukerprodukt uten god forståelse av bruken, og senere en overraskende suksess i *industri*. Man må forstå AR og konteksten.
+
+          **«The right way»:** start med å forstå **problem space**, så gjør du godt arbeid i **design space**. Double diamond: «designing the right thing» → «designing the thing right».
+
+          **Forstå problem space:**
+
+          - *Forbedre et eksisterende produkt:* Har dagens produkt eller brukeropplevelse problemer? Hvorfor?
+          - *Designe en ny brukeropplevelse:* Hvordan vil designet ditt støtte, endre eller utvide måten ting gjøres på i dag?
+          - **Utfordre antakelsene dine og verifiser påstandene dine.**
+
+          **Fra problem space til design space:** God forståelse av problem space hjelper deg å definere design space: hva slags grensesnitt, oppførsel og funksjonalitet du skal tilby. Før du bestemmer det, trenger du en klar **conceptual model**.
+
+          :::ide Do og don't
+          **Do:** bruk et rammeverk (f.eks. double diamond), utforsk problem space, definer en conceptual model, finn nyttige interface metaphors, og velg **noen få** viktige designmål.
+          **Don't:** gjør ubekreftede antakelser og påstander, eller overlesset prosjektet med designmål.
+          :::
+
+      - id: conceptual-model
+        title: Conceptual models
+        keys: conceptual model · metaphors and analogies · concepts · relationships · user experience · Amazon 1998
+        topics: [l06-interaksjon, l12-kognisjon]
+        practice: ['h22:9']
+        body: |
+          :::def Conceptual model
+          En **høynivåplan** som designeren lager for hvordan produktet skal virke og henge sammen: «a framework of general concepts and their interrelations» (Preece et al.).
+          :::
+
+          **Hovedkomponenter:**
+
+          1. **Metaphors and analogies** til velkjente konsepter.
+          2. **Concepts and their relationships.**
+          3. **Concepts and the user experience** (handlingene brukeren kan gjøre).
+
+          :::eksempel Amazon (1998)
+          - **Metafor:** nettbokhandel.
+          - **Konsepter:** produkt, bok, emne/sjanger.
+          - **Relasjoner:** en bok er et produkt, en bok tilhører ett eller flere emner.
+          - **UX:** brukeren kan bla i bøker etter emne.
+          :::
+
+          Å uttrykke ideer som et sett med konsepter gjør ønsketenkning om til mer konkrete modeller av hvordan produktet skal virke, hvilke funksjoner det skal ha og hvor mye funksjonalitet som trengs.
+
+          :::pass
+          Wireframes, personas og feilmeldinger er *ikke* del av en conceptual model. De er henholdsvis prototyper, kravartefakter og konkret UI-design (H22 Q9). En conceptual model er ikke det samme som brukerens **mental model** (det brukeren tror om systemet). Designerens conceptual model bør støtte en god mental model.
+          :::
+
+          I forelesning 12 kom conceptual model igjen, som del av **task-based design**: modellen kobler verktøy og funksjoner til brukernes mål, ofte uttrykt med **objekter og handlinger** i en matrise.
+
+      - id: metaphors
+        title: Interface metaphors
+        keys: metaphor · familiar · intuitive · carousel · desktop · shopping cart · benefits and issues
+        topics: [l06-interaksjon]
+        body: |
+          :::def Interface metaphor
+          En metafor som gir en struktur som **ligner noe kjent**, men som også har **egne egenskaper og oppførsel**. Metaforen skal gjøre det lett å forstå den underliggende conceptual model og vite hva man skal gjøre.
+          :::
+
+          - **Familiar:** bygger på kjente entiteter.
+          - **Intuitive:** brukeren forstår raskt hva som er mulig.
+
+          **Eksempler:** *carousel* (karusell med bilder som roterer), *desktop*, *folders*, *trash/bin*, *shopping cart*, *bookmarks*, *tabs*.
+
+          **Fordeler:** lettere å lære og forstå, og brukeren kan overføre kunnskap fra den fysiske verden.
+
+          **Ulemper:** metaforen kan bryte med reglene i den virkelige verden (en ekte søppelbøtte på skrivebordet er rar), kan begrense designerens fantasi, kan være kulturavhengig, og kan gjøre at brukeren ikke oppdager funksjoner som går utover metaforen.
+
+      - id: interaction-types
+        title: De fem interaksjonstypene
+        keys: instructing · conversing · manipulating · exploring · responding · direct manipulation
+        topics: [l06-interaksjon]
+        body: |
+          Interaksjonstyper beskriver **hvordan folk samhandler med et system: hvem som leder, og hva de handler på** (Rogers, Preece & Sharp, 2023).
+
+          | Type | Retning | Beskrivelse | Eksempel |
+          |---|---|---|---|
+          | **Instructing** | Bruker → system | Brukeren forteller systemet hva det skal gjøre: kommandoer, menyer, knapper, stemme | Klikke «Print», «Alexa, set a timer» |
+          | **Conversing** | Bruker ↔ system | Systemet er en **samtalepartner** som svarer tur for tur | Chatbots, stemmeassistenter |
+          | **Manipulating** | Bruker → objekter | Brukeren handler **direkte på virtuelle eller fysiske objekter** | Dra til søppelkurven, pinch-to-zoom |
+          | **Exploring** | Bruker → rom | Brukeren **beveger seg gjennom** et virtuelt eller fysisk rom | VR-verdener, Street View, smarte rom |
+          | **Responding** | System → bruker | **Systemet tar initiativet**, og brukeren velger om hen vil reagere | En klokke som ber deg reise deg |
+
+          Typene blandes ofte. En stemmeassistent er både *instructing* og *conversing*.
+
+          :::ord
+          Spør: **Hvem starter, og hva handles det på?** System starter → responding. Objekter → manipulating. Rom → exploring. Dialog → conversing. Kommando → instructing.
+          :::
+
+      - id: interfaces
+        title: Oversikt over grensesnitt (kap. 7)
+        keys: command line · GUI · WIMP · multimedia · XR · web · mobile · appliances · voice · pen · touch · gesture · haptic · multimodal · shareable · tangible · wearables · robots · BCI · smart
+        topics: [l06-interaksjon, l05-tangible]
+        practice: ['h23:4', 'h22:4']
+        body: |
+          Forelesningen gikk gjennom 19 grensesnittyper fra boka. For hver ble det spurt om **styrker, utfordringer og innovative eksempler**.
+
+          | Grensesnitt | Kjennetegn |
+          |---|---|
+          | **Command line** | Input og output er tekst (f.eks. `netstat -a`). Kraftig og rask for eksperter, men vanskelig å lære (*recall* framfor *recognition*). |
+          | **GUI / WIMP** | **Windows, Icons, Menus, Pointer.** Utviklet ved Xerox PARC i 1973 og gjort populært av Apple Macintosh i 1984. |
+          | **Multimedia** | Kombinerer tekst, video, lyd og bilder i ett grensesnitt. |
+          | **XR (VR/AR/MR)** | Paraplybegrep. Reality–virtuality continuum. Se forelesning 11. |
+          | **Web** | Fra «virtuelt bibliotek» (informasjon, usability) til «virtuell verden» (UX, estetikk, tilpasning, tilgjengelighet). |
+          | **Mobile** | Fra kommunikasjonsenhet til sensorfylt verktøy. |
+          | **Appliances** | Kort, intuitiv og enkel interaksjon (ovn, vaskemaskin). Fokus på **usability og sikkerhet**, sjelden UX («vi blir ikke begeistret av kjøleskapet»). |
+          | **Voice** | Brukeren snakker til systemet, systemet til brukeren, eller begge. |
+          | **Pen / touch** | Touch er overalt. Penn brukes mest til grafisk design. |
+          | **Gesture** | Håndfri interaksjon, oftest med kamera og iblant dybdesensor. |
+          | **Haptic** | Vibrasjon og andre fysiske krefter mot brukeren. Termisk haptikk (varme/kulde) er sjeldnere. |
+          | **Multimodal** | Input og output i flere **modaliteter** (lyd, syn, berøring). Kan være **redundante** (samme info i flere kanaler, f.eks. undertekster til tale) eller **komplementære** (ulike kanaler gir ulik info, f.eks. «put *that* *there*» med stemme + peking). |
+          | **Shareable** | Store enheter for samtidig bruk av flere (tabletops, veggskjermer) og virtuelle delingsplattformer. |
+          | **Tangible** | Sensorbasert interaksjon med fysiske objekter. |
+          | **Wearables** | Smartklokker, aktivitetsmålere, smarte klær og briller. Må være **komfortable og estetiske**. |
+          | **Robots and drones** | Maskiner som utfører oppgaver automatisk (fabrikk, farlige situasjoner, hjemme, sosiale roboter). Droner: ubemannede fly. |
+          | **BCI** | Brain–computer interface: styre enheter med hjernebølger. |
+          | **Smart** | Internettbasert, kontekstbevisst, AI-drevet og personalisert. **Implisitt og indirekte** interaksjon. |
+
+          Forelesningen viste også **redirected walking** i VR (få brukeren til å gå i sirkel mens hen tror hen går rett) og **heads-up computing**.
+
+          :::eksamen
+          H22/H23 Q4: Kan WIMP beskrive interaksjon med en mobiltelefon? → **Bare delvis.** WIMP ble laget for mus og skrivebordsskjerm, mens mobilen har liten skjerm og multitouch.
+          :::
+
+          **Forskningseksempel: HaptiColor** (se forelesning 9).

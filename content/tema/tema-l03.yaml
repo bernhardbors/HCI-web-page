@@ -1,0 +1,167 @@
+id: tema-l03
+title: "Forelesning 3: Requirements gathering & analysis"
+short: "F3 · Krav"
+kind: temasett
+topic: l03-krav
+order: 3
+blurb: Kravtyper, innsamlingsmetoder, triangulering, kvalitativ og kvantitativ analyse, personas, user stories og scenarioer. 12 nye oppgaver.
+note: |
+  12 nye flervalgsoppgaver om forelesning 3. Les gjerne [manualen](manual.html#krav-def) først.
+sections:
+  - title: Forelesning 3
+    tasks:
+      - prompt: |
+          "The photo upload must take less than 5 seconds." What type of requirement is this?
+        options:
+          - text: Non-functional requirement
+            correct: true
+            why: Beskriver *hvordan* systemet skal yte, ikke *hva* det skal gjøre.
+          - text: Functional requirement
+            why: Den funksjonelle delen er «brukeren kan laste opp et bilde».
+          - text: Data requirement
+            why: Data requirements handler om hvilke data som lagres og hvordan de er.
+          - text: Environmental requirement
+            why: Handler om brukskonteksten.
+
+      - prompt: |
+          A hospital app will be used by nurses wearing gloves, in noisy wards with poor lighting, often while interrupted. These statements are mainly:
+        options:
+          - text: environmental requirements
+            correct: true
+            why: "Beskriver konteksten: fysiske forhold (støy, lys, hansker) og sosiale og organisatoriske forhold (avbrytelser)."
+          - text: functional requirements
+            why: Sier ikke hva systemet skal gjøre.
+          - text: data requirements
+            why: Handler ikke om data.
+          - text: usability goals
+            why: Usability goals er kvaliteter ved bruken, ikke beskrivelser av konteksten.
+
+      - prompt: |
+          Which requirement gathering method was described as "low cost and low effort" and "a standard first step in any rigorous research practice"?
+        options:
+          - text: Desk research
+            correct: true
+            why: Informasjon fra nett og andre kilder om lignende produkter, målgruppen og konteksten.
+          - text: Focus groups
+            why: Krever rekruttering og fasilitering.
+          - text: Ethnography
+            why: Svært tidkrevende.
+          - text: Controlled experiments
+            why: Brukes til evaluering og krever mye forberedelse.
+
+      - prompt: |
+          A team wants to understand the shared norms and attitudes of a group of teenage gamers. Which method is particularly good for this?
+        options:
+          - text: A focus group with 6–12 participants
+            correct: true
+            why: Fokusgrupper er fasiliterte samtaler mellom flere og er gode til å avdekke normer.
+          - text: Web analytics
+            why: Viser atferd i tall, ikke normer.
+          - text: A structured questionnaire with closed questions
+            why: Gir lite innsikt i hvordan gruppen snakker om temaet.
+          - text: A controlled lab experiment
+            why: Måler effekten av variabler, ikke normer.
+
+      - prompt: |
+          A survey shows that 70 % of users like a new feature. Interviews are then used to understand why some users don't. This combination of methods is called:
+        options:
+          - text: triangulation
+            correct: true
+            why: Å se et fenomen fra flere perspektiver ved å bruke metoder som utfyller hverandre.
+          - text: snowball sampling
+            why: En utvalgsstrategi.
+          - text: priming
+            why: Et psykologisk fenomen.
+          - text: a between-groups design
+            why: Et eksperimentelt design.
+
+      - prompt: |
+          Which of the following is an example of indirect observation?
+        options:
+          - text: Asking participants to keep diaries and analysing interaction logs
+            correct: true
+            why: Indirekte observasjon bruker dagbøker, sensorer og logger. Forskeren ser ikke på direkte.
+          - text: Watching users in their workplace while they work
+            why: Direkte observasjon i felt.
+          - text: Observing a participant through a one-way mirror in a usability lab
+            why: Direkte observasjon i kontrollerte omgivelser.
+          - text: Joining a community as a participant-observer
+            why: Direkte (deltakende) observasjon, som i etnografi.
+
+      - prompt: |
+          Which statement about qualitative and quantitative data is correct?
+        options:
+          - text: Qualitative data capture individual perspectives and experiences and are often analysed with thematic analysis; quantitative data are numeric and analysed statistically.
+            correct: true
+            why: Skillet fra forelesningen.
+          - text: Qualitative data are always more reliable than quantitative data.
+            why: De svarer på ulike spørsmål. Ingen er alltid bedre.
+          - text: Quantitative data can only be collected through interviews.
+            why: Typisk fra spørreskjema, logger og målinger.
+          - text: "\"It is cold\" is an example of quantitative data."
+            why: Det er en subjektiv opplevelse, altså kvalitativt. «17 grader» er kvantitativt.
+
+      - prompt: |
+          In qualitative analysis, themes that you find in the data but did not expect beforehand are called:
+        options:
+          - text: emergent
+            correct: true
+            why: Emergent temaer kommer fra dataene. Pre-specified kategorier bestemmes på forhånd.
+          - text: pre-specified
+            why: Bestemmes før analysen.
+          - text: outliers
+            why: Uteliggere er enkeltobservasjoner som skiller seg ut.
+          - text: dependent variables
+            why: Et eksperimentelt begrep.
+
+      - prompt: |
+          Which of the following follows the user story format presented in the lecture?
+        options:
+          - text: As a student, I want to submit my assignment so that I get good grades.
+            correct: true
+            why: «As a [user], I want [behavior] so that [goal].»
+          - text: The system shall store all assignments for five years.
+            why: Et tradisjonelt systemkrav, ikke en user story.
+          - text: Sam, 21, is a stressed computer science student.
+            why: Starten på en persona.
+          - text: Actor, Customer. Precondition, logged in. Main flow, 1–5.
+            why: Strukturen i et use case-scenario.
+
+      - prompt: |
+          In a use-case scenario, the steps describing what happens when the customer enters a wrong PIN at an ATM belong to the:
+        options:
+          - text: alternate/exception flow
+            correct: true
+            why: Det som skjer når noe går galt eller tar en annen vei.
+          - text: main flow
+            why: Main flow er veien der alt går bra.
+          - text: precondition
+            why: Precondition er det som må være sant før scenarioet starter.
+          - text: actor
+            why: Aktøren er den som handler.
+
+      - prompt: |
+          Which statement about personas is correct?
+        options:
+          - text: A persona is a fictional profile based on real data, used to build empathy with users.
+            correct: true
+            why: Fiktiv, men basert på data om ekte brukere.
+          - text: A persona is a real participant from your interviews, described with their real name.
+            why: Personas er fiktive, og ekte navn bryter med personvernet.
+          - text: A persona is an invented character that does not need to be based on any data.
+            why: Personas skal bygge på data.
+          - text: A persona describes the step-by-step interaction with the system.
+            why: Det er et scenario.
+
+      - prompt: |
+          You run an online survey and ask for respondents' e-mail, workplace, age and diagnosis, although you only need their opinions about an app. According to the lecture, what is the main problem?
+        options:
+          - text: You collect personal information you do not need; combined, these details can identify individuals, and you need informed consent.
+            correct: true
+            why: Data kan identifisere personer indirekte når de kombineres. Ikke samle mer enn du trenger.
+          - text: Online surveys can never collect personal data.
+            why: De kan det, men med samtykke og bare når det trengs.
+          - text: Diagnosis is not personal information.
+            why: Diagnose er sensitiv personinformasjon.
+          - text: There is no problem as long as you do not ask for names.
+            why: Personer kan identifiseres indirekte gjennom en kombinasjon av opplysninger.

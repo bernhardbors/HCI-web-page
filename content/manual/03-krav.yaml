@@ -1,0 +1,116 @@
+parts:
+  - title: "Forelesning 3 · Requirements gathering & analysis"
+    intro: |
+      1. september, Pavel Okopnyi. Bok: kap. 8–11. **2 spørsmål** på eksamen. H25 spurte om *environmental requirements* og om når ustrukturerte intervjuer passer.
+    sections:
+      - id: krav-def
+        title: Hva er et krav, og hvilke typer finnes?
+        keys: requirement · functional · non-functional · data · environmental · user characteristics · types of users
+        topics: [l03-krav]
+        practice: ['h25:5']
+        body: |
+          :::def Requirement
+          En påstand om et produkt som **spesifiserer hva det skal gjøre eller hvordan det skal yte**. Den må være **spesifikk, entydig og klar**. Krav hjelper oss fra *problem space* til *design space*.
+          :::
+
+          | Type | Spørsmål | Eksempel |
+          |---|---|---|
+          | **Functional** | *Hva* skal systemet gjøre? Hvilke funksjoner? | «Brukeren må kunne laste opp et bilde.» |
+          | **Non-functional** | *Hvordan* skal systemet yte eller virke? | «Opplastingen må ta under 5 sekunder.» |
+          | **Data** | Hvilke data lagres, og hvilke egenskaper har de? | Opphav (brukere, nett, logger), medier (tekst, bilde, lyd, video), personlige eller ikke |
+          | **Environmental** | **Brukskonteksten** (*context of use*) | Fysisk (lys, støy, støv), sosialt (deling, samarbeid), organisatorisk (støtte, kultur), teknisk (plattform, kompatibilitet) |
+          | **User characteristics** | Hvem er brukerne? | Evner, ferdigheter, utdanning, preferanser, fysiske og mentale forutsetninger |
+          | **Types of users** | Hvilke brukergrupper? | Nybegynner, ekspert, sporadisk og hyppig bruker |
+
+          :::eksempel Samme situasjon, ulike typer krav
+          - Functional: «Studentene må levere oppgavene sine.»
+          - Non-functional: «Studentene må levere før fristen.»
+          - Functional: «Bilen må kjøre fremover.» Non-functional: «Bilen må kjøre i 60 km/t eller saktere.»
+          :::
+
+          :::pass
+          *Environmental requirements* handler om **konteksten** produktet brukes i, ikke om funksjonen, brukerne eller dataene (H25 Q5). «Hvor raskt» er et non-functional krav, ikke et functional krav.
+          :::
+
+      - id: krav-metoder
+        title: Metoder for kravinnsamling
+        keys: desk research · interviews · focus groups · questionnaires · workshops · observation · ethnography · web analytics · triangulation
+        topics: [l03-krav, l04-metoder]
+        practice: ['h25:6']
+        body: |
+          | Metode | Kjennetegn |
+          |---|---|
+          | **Desk research** | Informasjon fra nett og lignende kilder om lignende produkter, dokumentasjon, målgruppen og konteksten. Lav kostnad og innsats. «Should be a standard first step.» |
+          | **Interviews** | «A conversation with a purpose.» Strukturert, semistrukturert eller ustrukturert. Kan være *in-depth*, før eller etter test (*pre-/post-test*). |
+          | **Focus groups** | Fasilitert samtale mellom flere (6–12). Bra for å finne **normene** i en gruppe. |
+          | **Questionnaires / surveys** | Synspunktene til **mange**, på en måte som kan analyseres statistisk. Åpne og lukkede spørsmål, meninger og fakta. Krever nøye forberedte spørsmål og villige deltakere. |
+          | **Workshops** | Organisert aktivitet om designet: *ideation workshop* (divergent tenkning, mange ulike ideer), *design workshop* (generere og diskutere konkrete ideer raskt), *evaluation and validation workshop* (tilbakemelding, planlegge testing). |
+          | **Observations** | Nyttig i alle faser. **Direkte** (i felt, *in the wild*, eller kontrollert) eller **indirekte** (dagbøker, sensorer, interaksjonslogger). Delta eller ikke delta. *Ethnography*: hvordan samfunn og aktivitetene deres er organisert. |
+          | **Web analytics / log analysis** | Måle, samle, analysere og rapportere bruk. Tall og aggregater (hvor mange besøkte, klikket) og konvertering og trakter (hvor mange av alle besøkende booket rommet). |
+
+          **Typer intervjuer:**
+
+          - **Strukturert:** faste spørsmål i fast rekkefølge, gir sammenlignbare svar. Passer når målene er klare.
+          - **Semistrukturert:** en intervjuguide, men rom for oppfølgingsspørsmål.
+          - **Ustrukturert:** åpen samtale rundt et tema, utforskende. Passer **tidlig**, når du vil samle informasjon **i et bredere perspektiv** og ikke vet hva du ikke vet (H25 Q6).
+
+          :::def Triangulation
+          Å se et fenomen fra **flere perspektiver** ved å bruke flere metoder som utfyller hverandre. En survey kan vise *hvilke* funksjoner folk liker, intervjuer kan avdekke *hvorfor*.
+          :::
+
+          **Hvordan velge metode?** Ofte ut fra ressursene, og ut fra hvilke spørsmål du må svare på: Hvem er de typiske brukerne? Hvorfor slutter folk å bruke systemet? Liker brukerne det nye fargevalget? Ville den nye funksjonen fungere, og hvorfor?
+
+          **Personvern:** Informasjon er personlig hvis den kan identifisere enkeltpersoner direkte (navn, fødselsnummer), indirekte (kombinasjon av bosted, arbeidssted, alder, kjønn, yrke, diagnose …) eller via e-post eller IP-adresse. Ikke samle personopplysninger du ikke trenger, og innhent **informert samtykke**.
+
+      - id: krav-analyse
+        title: Dataanalyse og tolkning
+        keys: quantitative · qualitative · mean · median · mode · thematic analysis · emergent · critical incidents
+        topics: [l03-krav, l04-metoder]
+        body: |
+          | | **Kvantitativ** | **Kvalitativ** |
+          |---|---|---|
+          | Data | Tall | Individuelle perspektiver, subjektive opplevelser |
+          | Antakelse | Målbar virkelighet | Flere perspektiver |
+          | Analyse | Statistikk | Ofte tematisk analyse |
+          | Eksempel | «Det er 17 grader.» «80 % stopper ved siste steg i kjøpet.» | «Det er kaldt.» «Jeg vil bare finne ut hva frakten koster.» |
+
+          **Enkel kvantitativ analyse:** sentralmål (*mean, median, mode*), fordeling (klokkeformet? skjev?) og spredning (*range, variance*), pluss visualiseringer. Vær forsiktig så du ikke villeder med tall eller figurer.
+
+          **Enkel kvalitativ analyse:** se etter gjentakende mønstre eller temaer, enten **emergent** (det du fant, men ikke ventet) eller styrt av rammeverket for observasjonen (det du ventet å finne). Kategoriser data (*emergent* eller *pre-specified*). Se etter **critical incidents** (nøkkelhendelser) og uteliggere.
+
+          **Tolkning:** Start under eller rett etter datainnsamlingen. Gjør en grunn første tolkning før dypere analyse. I design kan analyse og tolkning gå samtidig.
+
+      - id: krav-presentasjon
+        title: Presentere krav – personas, user stories, scenarios
+        keys: requirements list · persona · user story · use-case scenario · storyboard · use-case diagram
+        topics: [l03-krav, aapne]
+        body: |
+          **Måter å beskrive krav på:** kravlister, personas, use case-scenarioer, storyboards og use case-diagrammer.
+
+          :::def User story
+          **«As a [user], I want [behavior] so that [goal].»** For eksempel: «As a content creator, I want to schedule my uploads so that I can engage with users when I am unable to use the system.»
+          :::
+
+          :::def Use-case scenario
+          En steg-for-steg-fortelling om hvordan en bruker samhandler med et system for å nå et mål. Har fire deler:
+
+          - **Actor:** hvem som handler (f.eks. «Bank Customer»).
+          - **Precondition:** hva som må være sant før (f.eks. «Customer has a valid card»).
+          - **Main flow:** nummererte steg der alt går bra.
+          - **Alternate/exception flow:** hva som skjer hvis noe går galt (f.eks. feil PIN: feilmelding og nytt forsøk).
+          :::
+
+          - **Storyboard:** en illustrasjon av et scenario steg for steg, med vekt på kontekst, omgivelser og brukerens følelser. Nyttig for å vise systemet til andre.
+          - **Use-case diagram:** et visuelt kart over forholdet mellom **aktører** (personer, organisasjoner, eksterne systemer) og måtene de samhandler med systemet på (**use cases**).
+
+          :::def Persona
+          En **fiktiv profil basert på ekte data**: atferdsmønstre, mål, ferdigheter, holdninger og bakgrunn. Målet er **empati**: Hva føler de når de bruker systemet? Hva er målene deres utenfor systemet? Hva frykter de, vet de og verdsetter de?
+          :::
+
+          :::eksempel Persona fra forelesningen
+          *Sam, 21, overwhelmed student.* Tredjeårs informatikkstudent med deltidsjobb og stramt budsjett. Karrieredrevet, bruker mobilen mye. **Mål:** finne emner som går bare tirsdag og torsdag, og få ærlige tilbakemeldinger om arbeidsmengde. **Pain point:** liker ikke å snakke med andre folk.
+          :::
+
+          :::pass
+          En persona er **fiktiv, men basert på data**. Den er ikke en ekte deltaker, og den skal ikke være oppdiktet uten grunnlag.
+          :::

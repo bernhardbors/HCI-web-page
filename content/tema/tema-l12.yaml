@@ -1,0 +1,193 @@
+id: tema-l12
+title: "Forelesning 12: Kognitive aspekter"
+short: "F12 · Kognisjon"
+kind: temasett
+topic: l12-kognisjon
+order: 12
+blurb: Persepsjon, Gestaltlover, farger, perifert syn, minne, oppmerksomhet, recognition vs. recall og gulf of execution. 14 nye oppgaver.
+note: |
+  14 nye flervalgsoppgaver om forelesning 12, i samme scenariostil som H25. Les gjerne [manualen](manual.html#perception-bias) først.
+sections:
+  - title: Forelesning 12
+    tasks:
+      - prompt: |
+          After reading BATH – SHOWER – SHAMPOO, people complete "SO_P" as "SOAP". After BREAD – JUICE – MEAT they write "SOUP". This phenomenon is called:
+        options:
+          - text: priming
+            correct: true
+            why: Én stimulus påvirker reaksjonen på den neste.
+          - text: change blindness
+            why: Å ikke merke endringer.
+          - text: the Mandela effect
+            why: Falske minner som mange deler.
+          - text: flow
+            why: En tilstand av full oppslukthet.
+
+      - prompt: |
+          Users focused on completing a checkout fail to notice a large banner announcing free shipping. Which phenomenon explains this?
+        options:
+          - text: Selective attention (inattentional blindness)
+            correct: true
+            why: Målet filtrerer bort det uventede.
+          - text: Law of closure
+            why: Å fylle inn ufullstendige former.
+          - text: Recognition over recall
+            why: Ikke relevant.
+          - text: Homuncular flexibility
+            why: Et VR-begrep.
+
+      - prompt: |
+          Icons made of incomplete lines are still perceived as whole shapes. Which Gestalt law is this?
+        options:
+          - text: Closure
+            correct: true
+            why: Vi fyller inn hullene og ser hele former.
+          - text: Proximity
+            why: Nærhet gir gruppering.
+          - text: Common fate
+            why: Ting som beveger seg sammen.
+          - text: Similarity
+            why: Ting som ligner hverandre.
+
+      - prompt: |
+          In a web page, all clickable links have the same blue colour and underline, so users see them as one group. Which Gestalt law is used?
+        options:
+          - text: Similarity
+            correct: true
+            why: Gruppering basert på likhet (farge, form).
+          - text: Continuity
+            why: Linjer og retning.
+          - text: Symmetry
+            why: Symmetriske figurer.
+          - text: Figure/ground
+            why: Forgrunn og bakgrunn.
+
+      - prompt: |
+          A modal dialog appears on top of a dimmed page. Users immediately focus on the dialog. Which principle explains this?
+        options:
+          - text: Figure/ground
+            correct: true
+            why: Vi deler bildet i forgrunn (dialogen) og bakgrunn (den nedtonede siden).
+          - text: Closure
+            why: Ikke relevant.
+          - text: Common fate
+            why: Ikke relevant.
+          - text: Law of continuity
+            why: Ikke relevant.
+
+      - prompt: |
+          According to the lecture, approximately how many unrelated items can short-term memory hold at once?
+        options:
+          - text: About 4
+            correct: true
+            why: Forelesningen sa ~4 urelaterte enheter. Relaterte enheter slås sammen til ett mønster.
+          - text: About 20
+            why: For mange.
+          - text: Unlimited
+            why: Korttidsminnet har lav kapasitet.
+          - text: Exactly 1
+            why: For få.
+
+      - prompt: |
+          In a graphics editor, pressing the same key either types text or switches tool depending on the current state, and users often make mistakes because they forget the state. This is called a:
+        options:
+          - text: mode error
+            correct: true
+            why: Brukeren glemmer hvilken modus systemet er i. Unngå moduser, eller vis dem tydelig.
+          - text: false affordance
+            why: Ikke relevant.
+          - text: gulf of evaluation
+            why: Ikke begrepet fra forelesningen.
+          - text: priming error
+            why: Ikke et begrep.
+
+      - prompt: |
+          An online shop shows the items in the cart throughout the checkout steps. Which cognitive limitation does this mainly address?
+        options:
+          - text: Short-term memory is volatile; users may forget what they were doing and which items they chose.
+            correct: true
+            why: Minn om tidligere handlinger og det opprinnelige målet.
+          - text: Peripheral vision detects movement.
+            why: Ikke relevant.
+          - text: Long-term memory has unlimited capacity.
+            why: Ikke relevant.
+          - text: Colour vision is based on subtraction.
+            why: Ikke relevant.
+
+      - prompt: |
+          Why do ATMs return your card before giving you the cash?
+        options:
+          - text: People tend to forget clean-up actions once their goal (getting cash) is achieved.
+            correct: true
+            why: Eksempelet fra forelesningen.
+          - text: To make the transaction faster.
+            why: Ikke grunnen.
+          - text: Because of the law of proximity.
+            why: Ikke relevant.
+          - text: To prime the user for the next transaction.
+            why: Ikke relevant.
+
+      - prompt: |
+          A search field suggests matching items as you type instead of requiring you to type a full product name. This mainly supports:
+        options:
+          - text: recognition rather than recall
+            correct: true
+            why: Det er lettere å kjenne igjen enn å huske.
+          - text: the flow state
+            why: Ikke hovedpoenget.
+          - text: the law of common fate
+            why: Ikke relevant.
+          - text: transfer of learning
+            why: Ikke relevant.
+
+      - prompt: |
+          A critical warning is shown as small red text in the corner of the screen, far from where the user is looking. Why is this poor design?
+        options:
+          - text: Peripheral vision is poor at details; it mainly detects movement, so the warning may not be noticed.
+            correct: true
+            why: Plasser hastemeldinger nær fokus eller bruk bevegelse og lyd med måte.
+          - text: Red cannot be perceived by anyone.
+            why: Feil, men rød–grønn-fargeblinde kan ha problemer.
+          - text: The fovea has the lowest resolution.
+            why: Motsatt. Fovea har høyest oppløsning.
+          - text: Warnings should never be shown.
+            why: Feil.
+
+      - prompt: |
+          Which statement about colour perception is correct according to the lecture?
+        options:
+          - text: Our vision is optimised for contrast rather than absolute brightness; pale colours, small patches and patches far apart are harder to distinguish.
+            correct: true
+            why: "Tre faktorer: metning, størrelse og avstand."
+          - text: Rods detect colours and cones detect light levels.
+            why: Motsatt. Staver registrerer lys, tapper registrerer farger.
+          - text: About 50 % of men in Northern Europe are red–green colour-blind.
+            why: Ca. 8 % av menn og 0,5 % av kvinner.
+          - text: Peripheral vision has the highest resolution.
+            why: Fovea har høyest oppløsning.
+
+      - prompt: |
+          A user wants to insert an image from the internet into a slide but cannot figure out which operations in the tool achieve this. This gap is called:
+        options:
+          - text: the gulf of execution
+            correct: true
+            why: Gapet mellom det brukeren vil og operasjonene verktøyet tilbyr.
+          - text: selective attention
+            why: Ikke relevant.
+          - text: the Proteus effect
+            why: Et VR-begrep.
+          - text: a type 2 error
+            why: Et statistisk begrep.
+
+      - prompt: |
+          A file upload takes about 30 seconds. Which UI solution best follows the lecture's guidance on time and responsiveness?
+        options:
+          - text: Show a progress indicator with an estimate such as "15 seconds left".
+            correct: true
+            why: Hold brukeren informert, gjerne med et estimat.
+          - text: Freeze the screen until the upload is done.
+            why: Ingen feedback.
+          - text: Show nothing so as not to distract the user.
+            why: Bryter med visibility of system status.
+          - text: Ask the user to calculate the remaining time themselves.
+            why: Persepsjon framfor beregning. Ikke la brukeren regne.

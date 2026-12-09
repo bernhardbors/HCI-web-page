@@ -1,0 +1,180 @@
+id: tema-l04
+title: "Forelesning 4: Research methods i HCI"
+short: "F4 · Research methods"
+kind: temasett
+topic: l04-metoder
+order: 4
+blurb: Utvalgsstrategier, kvalitative og kvantitative metoder, contextual inquiry, diary studies, tematisk analyse, statistikk. 13 nye oppgaver.
+note: |
+  13 nye flervalgsoppgaver om forelesning 4. H25 hadde fire scenariooppgaver herfra, så øv på å koble situasjon og metode. Les gjerne [manualen](manual.html#sampling) først.
+sections:
+  - title: Forelesning 4
+    tasks:
+      - prompt: |
+          A university wants to survey its students. It divides the population into faculties and then randomly selects students from each faculty. Which sampling method is this?
+        options:
+          - text: Stratified sampling
+            correct: true
+            why: Populasjonen deles i strata (fakulteter), og det trekkes tilfeldig fra hvert stratum.
+          - text: Cluster sampling
+            why: I cluster sampling trekker man hele grupper og tar med alle i dem.
+          - text: Quota sampling
+            why: Quota er ikke-tilfeldig. Man fyller kvoter med dem som passer kriteriene.
+          - text: Systematic sampling
+            why: Systematisk betyr hver N-te person.
+
+      - prompt: |
+          A researcher randomly selects 10 schools in Norway and includes every student in those schools in the study. This is:
+        options:
+          - text: Cluster sampling
+            correct: true
+            why: Tilfeldige grupper (skoler) velges, og alle i dem tas med.
+          - text: Stratified sampling
+            why: Da ville man trukket noen elever fra *hver* skole eller gruppe.
+          - text: Snowball sampling
+            why: Snowball betyr at deltakerne rekrutterer andre.
+          - text: Convenience sampling
+            why: Utvalget er trukket tilfeldig, ikke valgt fordi det var tilgjengelig.
+
+      - prompt: |
+          A student team needs feedback on their prototype by tomorrow and asks classmates sitting in the canteen. Which sampling method is this?
+        options:
+          - text: Convenience sampling
+            correct: true
+            why: De tar dem som er tilgjengelige. Raskt og billig, men lite representativt.
+          - text: Purposive sampling
+            why: Purposive betyr å velge de mest informative med vilje.
+          - text: Simple random sampling
+            why: Ingen tilfeldig trekning fra en populasjon.
+          - text: Stratified sampling
+            why: Ingen inndeling i strata.
+
+      - prompt: |
+          A team designing software for air-traffic controllers deliberately recruits six experienced controllers because they know the work best. This is:
+        options:
+          - text: Purposive sampling
+            correct: true
+            why: De mest informative personene velges med vilje.
+          - text: Quota sampling
+            why: Quota fyller fastsatte antall i kategorier.
+          - text: Systematic sampling
+            why: Hver N-te person.
+          - text: Cluster sampling
+            why: Tilfeldige grupper.
+
+      - prompt: |
+          Which of the following pairs is correct?
+        options:
+          - text: Qualitative methods ask how and why; quantitative methods ask how many or how much.
+            correct: true
+            why: Skillet fra forelesningen.
+          - text: Qualitative methods test hypotheses; quantitative methods explore unknown fields.
+            why: Motsatt.
+          - text: Qualitative methods are mostly used in summative evaluation.
+            why: Kvalitative metoder brukes mest formativt.
+          - text: Quantitative methods focus on uncovering underlying mechanisms through interpretation.
+            why: Det beskriver kvalitative metoder.
+
+      - prompt: |
+          In contextual inquiry, which principle means that both the researcher and the participant direct the conversation?
+        options:
+          - text: Partnership
+            correct: true
+            why: De fire prinsippene er context, partnership, interpretation og focus. Partnership er at begge styrer samtalen.
+          - text: Context
+            why: Context betyr at observasjonen skjer i det naturlige miljøet.
+          - text: Interpretation
+            why: Interpretation betyr å utvikle en felles tolkning med tilbakemelding fra brukeren.
+          - text: Focus
+            why: Focus betyr at observasjonen følger forskningsmålene.
+
+      - prompt: |
+          A team wants to understand how people use a meal-planning app over a month, in their own homes, without researchers being present. Which method fits best?
+        options:
+          - text: A diary study
+            correct: true
+            why: Innsikt over tid og i kontekst, eksternt og asynkront.
+          - text: A controlled lab experiment
+            why: Kort tid og kunstige omgivelser.
+          - text: A one-off focus group
+            why: Gir ikke data over tid.
+          - text: A/B testing
+            why: Måler konvertering, ikke opplevelser over tid.
+
+      - prompt: |
+          In a lab study, researchers vary the size of a button (small, medium, large) and measure how quickly participants click it. The button size is the:
+        options:
+          - text: independent variable
+            correct: true
+            why: Det forskeren endrer.
+          - text: dependent variable
+            why: Klikktiden er avhengig variabel (det som måles).
+          - text: controlled variable
+            why: En kontrollert variabel holdes konstant.
+          - text: null hypothesis
+            why: En hypotese er ikke en variabel.
+
+      - prompt: |
+          What is the correct order of Braun & Clarke's six steps of thematic analysis?
+        options:
+          - text: Familiarization → coding → generating themes → reviewing themes → defining and naming themes → writing up
+            correct: true
+            why: F-C-G-R-D-W.
+          - text: Coding → familiarization → writing up → generating themes → reviewing themes → naming themes
+            why: Du må bli kjent med dataene før du koder, og skrive til slutt.
+          - text: Generating themes → coding → familiarization → reviewing → naming → writing up
+            why: Temaer bygges *fra* koder.
+          - text: Familiarization → generating themes → coding → naming → reviewing → writing up
+            why: Koding kommer før temaene.
+
+      - prompt: |
+          A study finds p = 0.03 when comparing task times for two interfaces. With the usual threshold, how should this be interpreted?
+        options:
+          - text: The difference is statistically significant, so we reject the null hypothesis of no difference.
+            correct: true
+            why: p < 0,05 regnes vanligvis som signifikant.
+          - text: The result proves that interface A causes 3 % faster task times.
+            why: p-verdien sier ikke noe om hvor stor forskjellen er.
+          - text: The difference is not significant because p is smaller than 0.05.
+            why: Motsatt. Lav p-verdi gir signifikans.
+          - text: There is a 3 % chance that the alternative hypothesis is true.
+            why: En vanlig feiltolkning av p-verdien.
+
+      - prompt: |
+          Researchers conclude that a new design improves performance, but in reality it does not. Which error have they made?
+        options:
+          - text: Type 1 error (false positive)
+            correct: true
+            why: De forkastet en sann nullhypotese.
+          - text: Type 2 error (false negative)
+            why: Type 2 er å ikke forkaste en usann nullhypotese, altså å overse en ekte effekt.
+          - text: Sampling error
+            why: For generelt. Spørsmålet gjelder hypotesetesting.
+          - text: Double-barrel error
+            why: Et problem med spørsmål i spørreskjema.
+
+      - prompt: |
+          "How satisfied are you with the speed and the design of the app?" What is the main problem with this questionnaire item?
+        options:
+          - text: It is a double-barrel question.
+            correct: true
+            why: To spørsmål i ett, så svaret er umulig å tolke.
+          - text: It uses negation.
+            why: Det er ingen nektelse i spørsmålet.
+          - text: It contains hot-button words.
+            why: Ingen politisk ladede ord.
+          - text: It is an open-ended question.
+            why: Spørsmålet ber om en vurdering. Problemet er at det spør om to ting.
+
+      - prompt: |
+          A researcher wants to scrape thousands of public forum posts about a health app for topic modelling. According to the lecture, what should they do first?
+        options:
+          - text: Check GDPR, because data that seem publicly available can still be personal data.
+            correct: true
+            why: Forelesningen understreket å sjekke GDPR før man skraper brukerdata.
+          - text: Nothing, because public data can always be used freely.
+            why: Feil. Offentlig tilgjengelig betyr ikke fritt fram.
+          - text: Run a t-test on the posts.
+            why: En t-test er ikke relevant her.
+          - text: Use snowball sampling to select posts.
+            why: Snowball er en rekrutteringsstrategi for deltakere.

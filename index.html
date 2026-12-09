@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>INFO162 · Eksamensøving</title>
+  <meta name="description" content="Prøveeksamener, tidligere eksamener, temasett, manual og flashcards for INFO162 Innføring i HCI (UiB).">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231d4d4f'/><path d='M11 7l11 9-5 1 3 7-3 1-3-7-3 4z' fill='white'/></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="./"><span class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 7l11 9-5 1 3 7-3 1-3-7-3 4z" fill="currentColor"/></svg></span> INFO162 <span class="muted">· Eksamensøving</span></a>
+      <nav class="top-links">
+        <a href="manual.html">Manual</a>
+        <a href="flashcards.html">Flashcards</a>
+        <a href="prosjekt.html">Prosjektkort</a>
+        <a href="#radar-sec">Studieradar</a>
+        <a href="#om">Om eksamen</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Øv til eksamen i INFO162</h1>
+        <p class="lead">Skriftlig eksamen 16. desember 2026 kl. 15:00 · 3 timer · Inspera · ingen hjelpemidler utenom ordbok. 24 flervalg (ca. 3 % hver) og 3 åpne oppgaver (ca. 9 % hver). Eksamen teller 60 % av karakteren.</p>
+        <p id="countdown" class="countdown"></p>
+      </div>
+      <div class="feature-row">
+        <div id="featured"></div>
+        <a class="featured manual-card" href="manual.html"><span class="feat-tag">Oppslagsverk</span><b>Manual: alle forelesningene</b><span>Begreper, definisjoner, metoder og eksamenstips for hver forelesning, koblet til oppgaver du kan øve på.</span><span class="go">Les →</span></a>
+        <a class="featured project-card" href="prosjekt.html"><span class="feat-tag">Åpne oppgaver</span><b>Prosjektkort</b><span>Skriv ned hvilke design- og evalueringsmetoder gruppen brukte og hvorfor. To av tre åpne oppgaver handler trolig om dette.</span><span class="go">Fyll ut →</span></a>
+        <a class="featured flash-card" href="flashcards.html"><span class="feat-tag">Repetisjon</span><b>Flashcards</b><span>Definisjoner og begreper per forelesning. Merk kortene du kan, og øv på resten.</span><span class="go">Start →</span></a>
+      </div>
+    </section>
+
+    <section class="block" id="prove-sec">
+      <div class="block-head">
+        <h2>Prøveeksamener</h2>
+        <p class="muted">Nye sett med samme format som årets eksamen: 24 flervalg og 3 åpne oppgaver, fordelt på forelesningene slik kunngjøringen sier. Flervalg gir 1 poeng, åpne oppgaver 3 poeng (som H25).</p>
+      </div>
+      <div class="grid" id="prove"></div>
+    </section>
+
+    <section class="block" id="tidligere-sec">
+      <div class="block-head">
+        <h2>Tidligere eksamener</h2>
+        <p class="muted">Ekte eksamenssett, oppgave for oppgave. Det finnes ingen offisiell fasit, så løsningsforslagene er våre egne, begrunnet med forelesningene.</p>
+      </div>
+      <div class="grid" id="tidligere"></div>
+    </section>
+
+    <section class="block" id="temasett-sec">
+      <div class="block-head">
+        <h2>Temasett</h2>
+        <p class="muted">Ett sett per forelesning, uten tidtaker, med forklaring etter hvert svar. Oppgaver fra tidligere eksamener om samme tema ligger til slutt i settet.</p>
+      </div>
+      <div class="grid" id="temasett"></div>
+    </section>
+
+    <section class="block" id="runs-sec">
+      <div class="block-head">
+        <h2>Mine forsøk</h2>
+        <p class="muted">Lagres bare i denne nettleseren.</p>
+      </div>
+      <div id="runs"></div>
+    </section>
+
+    <section class="block" id="radar-sec">
+      <div class="block-head">
+        <h2>Studieradar</h2>
+      </div>
+      <div id="radar"></div>
+    </section>
+
+    <section class="block prose" id="om">
+      <h2>Om eksamen</h2>
+      <ul>
+        <li><strong>Tid og sted:</strong> 16. desember 2026 kl. 15:00, 3 timer, Inspera med Safe Exam Browser. Ta med egen PC, gyldig legitimasjon og studentkort. UiB kan flytte starttiden til mellom 09:00 og 15:00 frem til 14 dager før.</li>
+        <li><strong>Hjelpemidler:</strong> bare ordbok godkjent av fakultetet. Ingen notater eller lærebok.</li>
+        <li><strong>Format:</strong> 24 flervalgsoppgaver (ca. 3 % hver, 72 % totalt) og 3 åpne oppgaver (ca. 9 % hver, 27 % totalt). Spørsmålene hentes fra forelesningene, så forelesningsnotatene er viktigst. Kunngjøringen sier «26 questions», men 24 + 3 er 27, og fordelingen under summerer også til 27.</li>
+        <li><strong>Ingen minuspoeng:</strong> foreleser sa at spørsmålet som ga minuspoeng er fjernet. Svar på alt.</li>
+        <li><strong>Åpne oppgaver:</strong> beskriv, forklar og begrunn. Typiske eksempler fra foreleser: «Hvilken designmetode brukte du i prosjektet, og hvorfor?» og «Hvilken evalueringsmetode brukte du, og hvorfor?». Det er ikke en ny vurdering av prosjektet, men av om du forstår og kan bruke metodene. Ordgrensen er ikke kunngjort ennå. Tidligere år var den 130–200 ord, så vi øver med 150.</li>
+        <li><strong>Definisjoner:</strong> kan komme (f.eks. usability: effectiveness, efficiency, satisfaction), men mange flervalg kan løses ved å resonnere og utelukke feil alternativer. Detaljer om forskningseksemplene spørres det ikke om, bare begrepene de illustrerer.</li>
+        <li><strong>Utdrag:</strong> du kan få et utdrag eller et abstract fra en artikkel og spørsmål om hvordan forfatteren definerer et begrep (som OmniVib-spørsmålet i H22/H23).</li>
+        <li><strong>Spørsmål underveis:</strong> du kan be om å få kontakt med faglærer på telefon hvis noe i oppgaveteksten er uklart.</li>
+      </ul>
+      <h3>Fordeling per forelesning</h3>
+      <div id="dist"></div>
+      <p class="muted small">Laget av studenter for studenter. Ikke en offisiell UiB-side. Løsningsforslag, eksempelsvar og prøveeksamener er våre egne og kan ha feil. Si fra hvis du finner noe.</p>
+    </section>
+  </main>
+
+  <footer class="site-foot"><div class="wrap muted small">INFO162 eksamensøving · Oppgavetekster fra tidligere eksamener tilhører UiB · Fremgangen din lagres lokalt i nettleseren</div></footer>
+
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

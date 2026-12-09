@@ -1,0 +1,167 @@
+id: tema-l06
+title: "Forelesning 6: Interaction & interfaces"
+short: "F6 · Interaction & interfaces"
+kind: temasett
+topic: l06-interaksjon
+order: 6
+blurb: Problem space, conceptual models, interface metaphors, de fem interaksjonstypene og grensesnittyper. 12 nye oppgaver.
+note: |
+  12 nye flervalgsoppgaver om forelesning 6. Les gjerne [manualen](manual.html#problem-space) først.
+sections:
+  - title: Forelesning 6
+    tasks:
+      - prompt: |
+          According to the lecture, what should designers do before deciding what kind of interface, behaviour and functionality to provide?
+        options:
+          - text: Understand the problem space and develop a clear conceptual model
+            correct: true
+            why: Problem space → conceptual model → design space.
+          - text: Build a high-fidelity prototype
+            why: Kommer senere.
+          - text: Choose the programming language
+            why: Implementasjon kommer mye senere.
+          - text: Define as many design goals as possible
+            why: Forelesningen advarte mot for mange designmål.
+
+      - prompt: |
+          Which of the following are the main components of a conceptual model, as presented in the lecture?
+        options:
+          - text: Metaphors and analogies; concepts and their relationships; concepts and the user experience
+            correct: true
+            why: De tre hovedkomponentene.
+          - text: Wireframes, personas and colour palettes
+            why: Prototyper, kravartefakter og visuelt design.
+          - text: Functional, non-functional and data requirements
+            why: Kravtyper.
+          - text: Effectiveness, efficiency and satisfaction
+            why: ISO-usability.
+
+      - prompt: |
+          For Amazon in 1998, "a book is a product, and a book belongs to one or many subjects" describes which part of the conceptual model?
+        options:
+          - text: Relationships between concepts
+            correct: true
+            why: Hvordan begrepene (produkt, bok, emne) henger sammen.
+          - text: The interface metaphor
+            why: Metaforen var «online bookshop».
+          - text: The user experience
+            why: UX-delen var «brukeren kan bla i bøker etter emne».
+          - text: A non-functional requirement
+            why: Ikke et krav om ytelse.
+
+      - prompt: |
+          The "shopping cart" on e-commerce websites is an example of:
+        options:
+          - text: an interface metaphor
+            correct: true
+            why: Bygger på noe kjent, men har egne egenskaper (handlekurven blir aldri full).
+          - text: a false affordance
+            why: Handlekurven virker.
+          - text: a mental model
+            why: En mental model er brukerens egen forståelse av systemet.
+          - text: a constraint
+            why: Begrenser ingen handlinger.
+
+      - prompt: |
+          Which is a potential problem with interface metaphors?
+        options:
+          - text: They can break real-world rules or limit the design to what the familiar object can do.
+            correct: true
+            why: Metaforer kan villede, begrense fantasien og være kulturavhengige.
+          - text: They always make interfaces harder to learn.
+            why: Tvert imot. De gjør det ofte lettere å lære.
+          - text: They can only be used in VR.
+            why: Metaforer finnes i alle typer grensesnitt.
+          - text: They are not allowed by Nielsen's heuristics.
+            why: «Match between system and the real world» støtter tvert imot kjente begreper.
+
+      - prompt: |
+          A smartwatch vibrates and suggests "Time to stand up!" without the user asking. Which interaction type is this?
+        options:
+          - text: Responding
+            correct: true
+            why: Systemet tar initiativet, og brukeren velger om hen vil reagere.
+          - text: Instructing
+            why: Instructing er når brukeren gir kommandoer.
+          - text: Conversing
+            why: Conversing er en dialog tur for tur.
+          - text: Exploring
+            why: Exploring er å bevege seg gjennom et rom.
+
+      - prompt: |
+          Dragging a file to the bin and pinching to zoom on a photo are examples of which interaction type?
+        options:
+          - text: Manipulating
+            correct: true
+            why: Brukeren handler direkte på (virtuelle) objekter.
+          - text: Instructing
+            why: Ingen kommando gis.
+          - text: Exploring
+            why: Brukeren beveger seg ikke gjennom et rom.
+          - text: Responding
+            why: Det er brukeren som tar initiativet.
+
+      - prompt: |
+          Walking around in Google Street View or a VR world is mainly an example of:
+        options:
+          - text: Exploring
+            correct: true
+            why: Brukeren beveger seg gjennom et virtuelt eller fysisk rom.
+          - text: Conversing
+            why: Ingen dialog.
+          - text: Manipulating
+            why: Brukeren manipulerer ikke objekter.
+          - text: Instructing
+            why: Ikke kommandoer.
+
+      - prompt: |
+          In a multimodal interface, a user says "put that there" while pointing at an object and a location. The voice and the pointing are:
+        options:
+          - text: complementary, because each modality gives information the other lacks
+            correct: true
+            why: Stemmen sier *hva* som skal skje, pekingen sier *hvilket objekt* og *hvor*.
+          - text: redundant, because both give the same information
+            why: Redundant er når samme info går i flere kanaler (f.eks. undertekster til tale).
+          - text: unimodal
+            why: Det er to modaliteter.
+          - text: a false affordance
+            why: Ikke relevant.
+
+      - prompt: |
+          According to the lecture, appliances (e.g. ovens, washing machines) should ideally offer:
+        options:
+          - text: short, intuitive and simple interaction focused on usability and safety
+            correct: true
+            why: «We are not delighted by our fridge». UX-fokus er sjelden.
+          - text: rich, immersive experiences with many features
+            why: Motsatt.
+          - text: command-line interaction for maximum flexibility
+            why: Uegnet for hvitevarer.
+          - text: conversational interfaces as the only input
+            why: Ikke det forelesningen sa.
+
+      - prompt: |
+          Which interface type is described as "internet based, context aware, AI powered and personalized, with implicit and indirect interaction"?
+        options:
+          - text: Smart interfaces
+            correct: true
+            why: Definisjonen fra forelesningen.
+          - text: Command line
+            why: Eksplisitt tekstbasert interaksjon.
+          - text: Shareable interfaces
+            why: Store enheter for flere samtidige brukere.
+          - text: Appliances
+            why: Enkle hvitevaregrensesnitt.
+
+      - prompt: |
+          Google Glass (2012) was used in the lecture as an example of:
+        options:
+          - text: how hard it is to conceptualise interaction; it failed as a consumer product but later found success in industry
+            correct: true
+            why: Poenget er å forstå problem space og konteksten (AR i arbeid).
+          - text: a perfect conceptual model from the start
+            why: Motsatt.
+          - text: a command-line interface
+            why: Feil.
+          - text: the first tabletop interface
+            why: Feil.

@@ -1,0 +1,192 @@
+parts:
+  - title: "Forelesning 11 · VR/AR 1: immersive systemer"
+    intro: |
+      27. oktober, Sérgio Galvão Roxo. **2 spørsmål** på eksamen. H25 spurte om VR-form factor (CAVE) og om *augmented virtuality*. Sentralt: XR-begrepene, reality–virtuality-kontinuumet, form factors, tracking, DoF, input og locomotion, og presence/immersion/embodiment.
+    sections:
+      - id: xr-def
+        title: XR, VR, AR og MR
+        keys: XR · extended reality · VR · AR · MR · umbrella · Milgram & Kishino · smart glasses · HUD · passthrough
+        topics: [l11-vr1, l14-vr2]
+        practice: ['h23:11', 'h22:12']
+        body: |
+          :::ide Utgangspunktet for forelesningen
+          Immersiv teknologi defineres ikke bare av hva brukeren *ser*, men av **forholdet den skaper mellom brukerens kropp, omgivelsene og det datatekniske systemet**.
+          :::
+
+          | Begrep | Betydning |
+          |---|---|
+          | **XR (extended reality)** | **Paraplybegrep** for immersive systemer: alle kombinerte virkelige og virtuelle miljøer og menneske–maskin-interaksjoner laget av datateknologi og wearables. **X** står for alle nåværende og fremtidige varianter av *spatial computing* (Reis, 2021). |
+          | **VR (virtual reality)** | Den virkelige verden **erstattes helt**. |
+          | **AR (augmented reality)** | **Digitalt innhold legges til** den virkelige verden, registrert til steder, objekter eller ansikter (Pokémon Go, ansiktsfiltre, møbler i stua, HoloLens). |
+          | **MR (mixed reality)** | Virkelig og virtuelt **blandes og reagerer på hverandre** (f.eks. instruksjoner forankret der arbeidet skjer, Dynamics 365 Guides på HoloLens 2). |
+
+          :::def Hva er virtual reality?
+          - En teknologi i nye og immersive medier som gir brukeren mulighet for **immersjon og/eller interaksjon i simulerte virtuelle miljøer** (Roxo, 2023).
+          - En kategori ut fra hvordan informasjon vises (Milgram & Kishino, 1994): **full okklusjon av det virkelige rommet** med et **head-mounted display (HMD)**.
+          - «A window into the virtual world» (Zhang & Carroll, 2024).
+          - Boka/forelesning 6: «The illusion of participation in a synthetic environment rather than external observation of such an environment» (Stone, 1993).
+          :::
+
+          :::def AR-applikasjon (H22/H23)
+          En applikasjon som **integrerer et digitalt, ofte visuelt lag i brukerens virkelige omgivelser og tillater interaksjon**.
+          :::
+
+          :::pass Smarte briller er ikke (alltid) AR
+          - **Wearable HUD:** viser informasjon i synsfeltet (meldinger, veibeskrivelse), men den er **ikke forankret i verden**.
+          - **AR:** innholdet er **registrert i 3D-rommet** og blir liggende på bordet når du beveger deg.
+          - Det betyr ulik interaksjon og ulike personvernspørsmål (kameraer i ansiktet). Eksempler: Google Glass (2013), Meta Ray-Ban Display (2025).
+          :::
+
+          **Passthrough:** headsettet filmer rommet og blander det med virtuelt innhold. Det gir MR, og i noen tilfeller *augmented virtuality* (Quest 3).
+
+          **Bruksområder i dag:** arbeid (veiledet reparasjon, montering, vedlikehold), trening (farlige eller dyre oppgaver uten risiko), design (se gjennom produkter og rom før de bygges) og helse (terapi, rehabilitering, kirurgisk planlegging). VR brukes også i dokumentarer, sosial VR, utdanning, underholdning, turisme, militæret, journalistikk, psykologi og film.
+
+      - id: continuum
+        title: Reality–virtuality-kontinuumet
+        keys: Milgram & Kishino 1994 · real environment · AR · augmented virtuality · virtual environment · mixed reality
+        topics: [l11-vr1]
+        practice: ['h25:4']
+        body: |
+          Milgram & Kishino (1994) plasserer systemene på en skala fra helt virkelig til helt virtuell:
+
+          | Virkelig miljø | Augmented reality (AR) | Augmented virtuality (AV) | Virtuelt miljø (VR) |
+          |---|---|---|---|
+          | Rommet du sitter i | **Virtuelle objekter lagt oppå den virkelige verden** (instruksjoner på en maskin) | **Virkelige objekter tatt inn i en virtuell verden** (en ekte gjenstand eller hånd vist i VR) | En helt syntetisk verden |
+
+          **Mixed reality** er hele området **mellom** ytterpunktene, altså AR og AV.
+
+          :::ord
+          Ordet til slutt sier hva som er **grunnlaget**: augmented *reality* = virkeligheten med virtuelt oppå. Augmented *virtuality* = det virtuelle med virkelige ting oppå.
+          :::
+
+          :::eksamen
+          H25 Q4: «What is augmented virtuality?» → **Virtual objects with overlay of real objects.** «Real objects with overlay of virtual objects» er AR.
+          :::
+
+      - id: vr-history
+        title: VR-historie i tre bølger
+        keys: stereoscopy · Wheatstone 1838 · View-Master · Sensorama 1962 · Sword of Damocles 1968 · NASA VIEW · DataGlove · VPL · Virtual Boy · Oculus Rift · Quest
+        topics: [l11-vr1]
+        body: |
+          **Stereoskopi:** to litt forskjellige bilder, ett til hvert øye, gir dybde. Fra Wheatstones stereoskop (1838) via View-Master (1939) til Google Cardboard (2014), som bruker samme idé.
+
+          | Bølge | Milepæler |
+          |---|---|
+          | **1** | Stereoskop (1838), View-Master (1939), **Sensorama** (1962, Morton Heilig: 3D-film med lyd, vibrasjon, vind og lukt), **The Sword of Damocles** (1968, Ivan Sutherland: «the ultimate display», det første HMD-et) |
+          | **2** | **NASA Ames VIEW** (fra 1985: stereo-HMD, DataGlove, 3D-lyd, tale, gester), **VPL Research** (Jaron Lanier, DataGlove med fiberoptiske sensorer og EyePhone, VR som produkt sent på 1980-tallet). 1990-tallet: VR kommer hjem og **feiler**: Sega VR (1993, aldri sluppet), **Nintendo Virtual Boy** (1995, flopp). |
+          | **3** | **Oculus Rift DK1** (Kickstarter 2012), Facebook kjøper Oculus (2014), HTC Vive og PlayStation VR (2016), mobil-VR (Cardboard, Daydream), **Quest 2** (2020, 11 millioner solgt innen 2022) |
+
+          **CAVE** (Cruz-Neira et al., 1992): **rommet er skjermen.** Projektorer på 3–6 vegger i et rom gir **romavgrenset** virtuelt innhold (H25 Q3).
+
+      - id: vr-tech
+        title: Teknologi – tracking, innhold, DoF og latency
+        keys: inside-out · outside-in · 360 video · 3D world · 3DoF · 6DoF · motion-to-photon latency · cybersickness · simulators · treadmills
+        topics: [l11-vr1]
+        body: |
+          **Form factors:** head-mounted display (HMD), **CAVE** (projeksjon på vegger, romavgrenset), håndholdt (mobil-AR), smarte briller, og bevegelsessimulatorer/arkadekapsler.
+
+          :::def Grader av immersjon (H22/H23 Q12)
+          - **Non-immersive VR:** desktop-VR på en vanlig skjerm. Du ser rommet rundt deg.
+          - **Semi-immersive VR:** store skjermer, projeksjon eller simulatorer som fyller deler av synsfeltet. Rommet er fortsatt delvis synlig.
+          - **Immersive VR:** HMD med **full okklusjon**. Bare her er brukeren **visuelt isolert** fra de fysiske omgivelsene.
+          :::
+
+          **Tracking, altså hvordan systemet vet hvor du er:**
+
+          - **Inside-out:** kameraer **på headsettet** leser rommet.
+          - **Outside-in:** sensorer **i rommet** følger headsettet (f.eks. SteamVR-basestasjoner).
+          - Det som spores kan være hode, hender, øyne, ansikt og noen ganger hele kroppen.
+
+          **To typer innhold:**
+
+          - **360-video:** en filmet eller rendret sfære. Du ser deg rundt fra et **fast punkt**.
+          - **3D-verden:** bygget geometri. Du kan **bevege deg** i den og handle på ting.
+
+          :::def Degrees of freedom (DoF)
+          - **3DoF:** bare **rotasjon** (pitch, yaw, roll). Passer til 360-video, som bare følger hodet.
+          - **6DoF:** rotasjon **pluss posisjon** (venstre/høyre, opp/ned, frem/tilbake). En 3D-verden kan følge hele kroppen.
+          :::
+
+          :::def Motion-to-photon latency
+          Tiden fra du beveger deg til du ser det nye bildet. **Høy bildefrekvens og lav latency reduserer cybersickness.**
+          :::
+
+          **Utover headsettet:** bevegelsessimulatorer, arkadekapsler, tredemøller som går i alle retninger og bevegelige gulv (Disney HoloTile) gir også **vestibulær sans** (balanse).
+
+      - id: vr-interaction
+        title: Interaksjon – input, haptikk, locomotion, multimodalitet
+        keys: output · input · gaze · eye tracking · controllers · hand tracking · voice · full-body tracking · haptic gloves · teleportation · continuous · room-scale · ShareVR
+        topics: [l11-vr1, l06-interaksjon]
+        body: |
+          **Systemer viser, sporer og reagerer** (Slater, 2003). Output er det systemet viser, input er det det leser fra deg.
+
+          **Input:** blikk (*gaze*: se og hold blikket, *dwell*), **eye tracking** (Vision Pro, Quest Pro), sporede kontrollere, **hand tracking** og gester (klype, gripe), stemme, ansiktssporing, **full body tracking** (overkropp og bein), haptiske hansker og nevrale armbånd.
+
+          **Haptikk:** drakter, hansker og rekvisitter gir berøring, fra vibrasjon til kraft-feedback (f.eks. *Wireality* for vegger og rekkverk).
+
+          | Locomotion | Hvordan | Fordel | Ulempe |
+          |---|---|---|---|
+          | **Teleportation** | Pek og hopp | **Behagelig** | **Bryter kontinuiteten** |
+          | **Continuous** | Gli med tommelstikken | **Naturlig** | **Kan gi cybersickness** |
+          | **Room-scale** | Gå med egne bein | Mest naturlig | **Begrenset av rommet** |
+
+          **Multimodalitet:** syn, lyd, berøring og lukt.
+
+          **Delte opplevelser:** ikke alle i rommet har headset. *ShareVR* (Gugenheimer et al., 2017) lar personer med og uten HMD dele opplevelsen.
+
+      - id: presence
+        title: Presence, immersion og embodiment
+        keys: presence · place illusion · plausibility · immersion · Slater · Witmer & Singer · McMahan · Burbules · body ownership · homuncular flexibility · Proteus effect · co-presence
+        topics: [l11-vr1, l14-vr2]
+        body: |
+          **VRs viktigste affordances, «not possible with other media» (Slater, 2021):**
+
+          1. **Presence:** «som om» du er der, en nesten øyeblikkelig følelse av å ha forlatt den fysiske verden. En **subjektiv** følelse. Immersjon kan øke den, men garanterer den ikke.
+          2. **Immersion:** oppstår gjennom aktivt engasjement med det virtuelle miljøet.
+          3. **Body ownership:** hjernen godtar den virtuelle kroppen som sin egen.
+          4. **Co-presence:** å dele et virtuelt rom med andre, «being there together». Sentralt i sosial VR.
+
+          :::def Immersion vs. presence (Slater, 2003)
+          **Immersion** er en **objektiv egenskap ved systemet** (det teknologien leverer). **Presence** er brukerens **subjektive respons** (det du føler). **Interactivity** er det du kan endre.
+          :::
+
+          **Andre syn på immersion:**
+
+          - **Witmer & Singer (1998):** en psykologisk tilstand av å føle seg omsluttet.
+          - **McMahan (2003):** å blokkere sansene fra omverdenen.
+          - **Burbules (2004):** fire faktorer: **interest** (ikke iboende), **involvement** (et personlig mål), **imagination** (fylle inn og utvide detaljer) og **interactivity**.
+
+          :::def Presence = response-as-if-real (Slater, 2009)
+          - **Place illusion:** følelsen av å *være på stedet*. Systemet følger kroppen din: snur du hodet, beveger verden seg motsatt vei (*sensorimotor contingencies*).
+          - **Plausibility illusion:** illusjonen av at *hendelsene virkelig skjer*. Kan oppstå selv med sterkt redusert realisme (*fidelity*).
+          - Pluss **virtual body ownership**.
+          :::
+
+          **Hvor langt kan en kropp strekkes?**
+
+          - **Body ownership:** en plastisitetsrespons i hjernen gjør at den virtuelle kroppen føles som min.
+          - **Avatar anthropomorphism:** selvoppfatningen forskyves mot et annet kjønn, en annen alder eller en annen kropp (Lugrin et al., 2015).
+          - **Homuncular flexibility:** hjernen lærer å styre ikke-menneskelige kropper, til og med ekstra lemmer, som en åttebeint hummer (Won et al., 2015).
+          - **Proteus effect** (Yee & Bailenson, 2007): avatarens utseende påvirker brukerens **atferd**, også utenfor VR.
+
+      - id: vr-needs
+        title: Behovshierarkiet for UX i VR og HCI-spørsmålene
+        keys: Kelling et al. 2020 · physical comfort · usability · audiovisual quality · storytelling · satisfaction · comfort · task fit · access
+        topics: [l11-vr1, l02-ux]
+        body: |
+          :::def Hierarchy of needs for UX in VR (Kelling et al., 2020), nedenfra og opp
+          1. **Physical comfort:** kvalme, komfort, dissosiasjon fra kroppen.
+          2. **Usability:** ikoner, navigasjon, sceneoverganger.
+          3. **Audiovisual quality:** oppløsning, uskarphet, lydkvalitet.
+          4. **Storytelling:** utforsking, fortelling, engasjement.
+          5. **Satisfaction:** følelsesmessig tilknytning, glede, lyst til å komme tilbake.
+
+          De tre nederste gir **immersion**, de to øverste **presence**. **Problemer nederst hindrer alt over:** føler brukeren seg uvel, når selv den beste historien ikke frem.
+          :::
+
+          **HCI-spørsmålene bak hver demo:**
+
+          1. **Comfort:** hvor lenge kan noen ha det på? Vekt, varme, kvalme og tretthet gjennom en hel dag.
+          2. **Usability:** kan en ny bruker lære det raskt, og hva skjer ved feil? Lærbare kontroller, tydelig feedback, feil som kan rettes.
+          3. **Task fit:** er XR faktisk bedre enn en papirmanual eller en skjerm? **Noen ganger ikke.**
+          4. **Access:** hvem kan *ikke* bruke det på grunn av kroppen, språket, budsjettet eller arbeidsplassen sin?

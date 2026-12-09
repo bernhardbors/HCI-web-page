@@ -1,0 +1,99 @@
+parts:
+  - title: "Forelesning 14 · VR/AR 2: bruk og etikk"
+    intro: |
+      17. november, Sérgio Galvão Roxo. **2 spørsmål** på eksamen. Hva immersjon brukes til (journalistikk, sosial VR, medisin, fengsel, militæret) og etikken rundt: empati-maskinen og kritikken av den, dual use, samtykke, kroppsdata, komfort og tilgjengelighet.
+    sections:
+      - id: vr-use
+        title: Immersiv journalistikk og «empati-maskinen»
+        keys: immersive journalism · de la Peña · Hunger in LA · Kiya · Carne y Arena · Clouds Over Sidra · 6x9 · Notes on Blindness · empathy · witnessing · risks
+        topics: [l14-vr2]
+        body: |
+          :::def Immersive journalism (de la Peña et al., 2010)
+          **Førstepersonsopplevelser av nyheter og levde virkeligheter** i immersiv VR.
+          :::
+
+          **Eksempler:**
+
+          - *Stress position* (Event Lab Barcelona, 2010).
+          - *Hunger in Los Angeles* (2012): en person i diabetisk koma i en matkø, bygget på ekte lydopptak.
+          - *Kiya* (2015): vold i nære relasjoner, bygget på ekte lydopptak.
+          - *Clouds Over Sidra* (2015).
+          - *Carne y Arena* (2017, Iñárritu): «virtually present, physically invisible».
+          - *6x9* (The Guardian, 2016): isolasjonscelle.
+          - *Notes on Blindness* (2016).
+          - *Body of Mine* (2023): embodiment og kjønnsdysfori.
+
+          Dokumentar-VR tester hva det vil si å stå i en annens situasjon.
+
+          | Løftet | Kritikken (risikoene) |
+          |---|---|
+          | **Presence fremmer empati** (Martingano et al., 2021, fant at VR øker *emosjonell*, men ikke *kognitiv* empati; Ventura et al., 2020) | **Psykisk belastning** (Seinfeld et al., 2022) |
+          | **Immersive witnessing** (Nash, 2018) og deltakelse (Oh et al., 2016, «Virtually old», mindre aldersdiskriminering) | **Empathic rejection** (Weisz & Zaki): folk avviser følelsen |
+          | | **Ideologisk manipulasjon** (Nakamura, 2020) |
+          | | **Improper distance** (Nash, 2018): feil avstand til de lidende |
+
+      - id: social-vr
+        title: Sosial VR og co-presence
+        keys: VRChat · social VR · co-presence · Horizon Worlds · Workrooms · Rec Room · embodied visibility · machinima
+        topics: [l14-vr2, l11-vr1]
+        body: |
+          **VRChat:** VR + spill + sosialt = **sosial VR**, den mest brukte plattformen for sosial VR (Davenport, 2024).
+
+          **Co-presence-plattformer** («being there together»: sosialt, arbeid, lek): VRChat, Meta Horizon Worlds, **Meta Horizon Workrooms** (arbeid) og Rec Room.
+
+          **Embodied visibility:** brukere uttrykker identitet gjennom avatarer (Freeman & Acena, 2022, om skeiv identitet i sosial VR). Kunstnere lager musikkvideoer i VRChat (Starheart, 2024), og filmer lages inne i virtuelle verdener (**machinima**, metaverse-film).
+
+      - id: medical-vr
+        title: Medisinsk og annen bruk
+        keys: presence as treatment · SnowWorld · pain distraction · surgical training · exposure therapy · Bravemind · PTSD · rehabilitation · prisons · military · FPV drones · Palmer Luckey
+        topics: [l14-vr2]
+        body: |
+          :::ide Medisinsk VR: behandling gjennom presence
+          **Hvis du reagerer som om det var virkelig, kan det brukes til behandling** (Slater & Sanchez-Vives, 2016).
+          :::
+
+          - **Smertedistraksjon:** *SnowWorld*, der virtuelle verdener reduserer opplevd smerte under behandling av brannskader.
+          - **Kirurgisk trening** med mixed reality.
+          - **Eksponeringsterapi:** *Bravemind* (PTSD) lar pasienten møte fryktede situasjoner **trinn for trinn i kontrollerte virtuelle omgivelser**.
+          - **Rehabilitering:** motiverer og registrerer gjentatte øvelser (balanse, gange, bevegelsesutslag), f.eks. med tredemølle som går i alle retninger.
+
+          **VR i fengsler:** California gir VR-headset til innsatte i isolasjon («terapeutiske» kapsler: reise, øve på rutiner som å handle). Tilsynelatende positive resultater, **men den diskriminerende virkeligheten de vender tilbake til, er den samme**.
+
+          **Militæret:** trening og desensibilisering av soldater, behandling av PTSD, og FPV-dronepiloter med immersive briller.
+
+          **Case: Palmer Luckey.** Bygde headsettet til de la Peñas immersive journalistikk. Oculus Rift DK1 (Kickstarter 2012), solgt til Facebook (2014). Startet forsvarsselskapet Anduril (2017). Meta og Anduril samarbeider om militær XR (2025), og Anduril overtok hærens IVAS-kontrakt (22 mrd. dollar) i 2025. Et poeng om **dual use**.
+
+      - id: vr-ethics
+        title: Etikk – dual use, samtykke, komfort, tilgjengelighet
+        keys: dual use · Madary & Metzinger · Meeting You · consent · cybersickness · depersonalization · derealisation · accessibility · non-maleficence · informed consent · body data · representation · power · Chalmers
+        topics: [l14-vr2, l11-vr1]
+        body: |
+          :::def Dual use
+          **Samme verktøy kan brukes til omsorg og til skade.** «VR is a technology, and technologies change the objective world» (Madary & Metzinger, 2016). Det er også en *dual-use research concern* (Grinbaum & Adomaitis, 2024), knyttet til økonomisk gevinst og instrumentalisering (Miller & Selgelid, 2007).
+          :::
+
+          **Case: *Meeting You*** (MBC, Sør-Korea, 2020): en mor møter en VR-gjenskaping av sin avdøde datter. Hvem har nytte av det: familien, produsentene eller publikum? Hvem kan bli skadet: de etterlatte, som kan få vansker med å gi slipp, eller den gjenskapte? **Kan de døde samtykke?** Hvem skal bestemme?
+
+          **Komfort, sikkerhet og langtidseffekter:**
+
+          1. **Cybersickness:** mismatch mellom det du ser og det du føler, og forsinkelse (*lag*).
+          2. **Blind for rommet:** fall og kollisjoner når headsettet skjuler verden.
+          3. **Langtidseffekter:** lite forskning ennå. **Depersonalisering** (å føle seg løsrevet fra seg selv) og **derealisering** (å føle at omgivelsene er uvirkelige).
+
+          **Tilgjengelighet, altså hvem som blir utelatt:**
+
+          - **Kropper:** mange opplevelser forutsetter at du står, når langt og har to fungerende hender.
+          - **Sanser:** stereosyn, hørsel og følsomhet for bevegelse.
+          - **Tilgang:** kostnaden for utstyr og plass hjemme.
+          - **Tid:** hvor lenge før ubehaget kommer.
+
+          :::def Mer enn samtykke: seks etiske prinsipper
+          1. **Non-maleficence:** ingen ufrivillig lidelse eller varig skade.
+          2. **Informed consent:** intense opplevelser trenger **briefing og debriefing**.
+          3. **Body data:** blikk, ansikt, hender og bevegelser registreres.
+          4. **Representation:** hvem vises, og hvem snakker for dem?
+          5. **Power:** plattformene bestemmer hva som lages og vises.
+          6. **Dual use:** samme verktøy tjener omsorg og skade.
+          :::
+
+          **Virtuelle opplevelser er virkelige opplevelser.** I autentisitetsdebatten (er det som skjer i VR «ekte»?) er poenget at **hvis opplevelsen er virkelig, er konsekvensene det også** (Chalmers, 2022). VR vil føre til både fantastiske og forferdelige ting, akkurat som den fysiske virkeligheten.

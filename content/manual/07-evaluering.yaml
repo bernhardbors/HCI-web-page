@@ -1,0 +1,239 @@
+parts:
+  - title: "Forelesning 7 · Evaluering og empiriske metoder"
+    intro: |
+      29. september, Morten Fjeld («Empirical Methods»). Bok: kap. 14–16. **3 spørsmål** på eksamen. Dette er temaet som har gitt flest eksamensspørsmål: ISO usability, cognitive walkthrough, Nielsens heuristikker, NASA-TLX, variabler og valg av evalueringsmetode. Det er også grunnlaget for den åpne oppgaven om evalueringsmetoden i prosjektet.
+    sections:
+      - id: eval-goals
+        title: Mål og typer evaluering
+        keys: comparative evaluation · benchmark · goals of evaluation · desktop methods · lab studies · field studies
+        topics: [l07-evaluering]
+        body: |
+          **Sammenlignende evaluering av grensesnitt er ingen ny idé:** kuleramme mot tangible-grensesnitt, regnestav mot HP 12c med RPN.
+
+          **Evaluering sammenligner enten:**
+
+          1. ett nytt system mot ett eksisterende (**benchmark**), eller
+          2. nytt alternativ A mot nytt alternativ B.
+
+          **Mål med evaluering:**
+
+          1. Vurdere systemets **funksjonalitet**.
+          2. Vurdere **effekten av grensesnittet på bruken**.
+          3. Finne **konkrete problemer**.
+
+          **Typer evaluering:**
+
+          | Type | Eksempler |
+          |---|---|
+          | **Desktop-metoder** («no lab») | Cognitive walkthrough, heuristic evaluation, review-based, model-based (GOMS), design rationale |
+          | **Laboratoriestudier** («lab required») | Eksperimenter, think aloud, cooperative evaluation, intervju og spørreskjema, fysiologiske metoder |
+          | **Feltstudier** («no desktop, no lab») | Studier i naturlige omgivelser, *in the wild* |
+
+          ISO-definisjonen av usability er **nødvendig, men ikke tilstrekkelig**. Man trenger også UX-mål (hedonisk kvalitet, følelser).
+
+      - id: cognitive-walkthrough
+        title: Cognitive walkthrough
+        keys: Polson · learnability · exploration · four questions · action sequence · expert
+        topics: [l07-evaluering]
+        practice: ['h25:2', 'h23:13']
+        body: |
+          :::def Cognitive walkthrough (Polson et al.)
+          En detaljert gjennomgang av en **sekvens av handlinger** som grensesnittet krever for å løse en oppgave. **Hovedfokus: hvor lett systemet er å lære gjennom utforsking** (*learning through exploration*). Gjøres vanligvis av en ekspert i kognitiv psykologi, som «går gjennom» designet og finner mulige problemer ut fra psykologiske prinsipper. Skjemaer brukes til å styre analysen.
+          :::
+
+          **For hver handling svarer evaluatoren på fire spørsmål:**
+
+          1. **Is the effect of the action the same as the user's goal at that point?**
+          2. **Will users see that the action is available?**
+          3. **Once users have found the correct action, will they know it is the one they need?**
+          4. **After the action is taken, will users understand the feedback they get?**
+
+          :::ord
+          **Mål → Se → Kjenne igjen → Forstå feedback.** Første spørsmål handler om *målet*, det siste om *tilbakemeldingen*.
+          :::
+
+          **Øvelse fra forelesningen:** «Add a new contact». Del opp i 2–3 handlinger og still de fire spørsmålene for hver.
+
+          :::eksamen
+          H23 spurte om det **første** spørsmålet, og H25 om det **fjerde** (siste). Feilalternativene er laget av ord som ligner: «Will the system understand the user's feedback?», «Will the user remember how to do this action next time?», «Will the user interpret the system's response correctly and choose the right follow-up action?».
+          :::
+
+          :::pass
+          Cognitive walkthrough handler om **learnability for nye brukere** og krever ingen brukere. Det er en inspeksjonsmetode. Ikke bland den med think-aloud, der ekte brukere snakker høyt.
+          :::
+
+      - id: heuristics
+        title: Nielsens ti usability-heuristikker
+        keys: heuristic evaluation · visibility of system status · match · user control · consistency · error prevention · recognition rather than recall · flexibility · minimalist · recover from errors · help
+        topics: [l07-evaluering, l12-kognisjon]
+        practice: ['h23:9', 'h22:10']
+        body: |
+          1. **Visibility of system status:** hold brukeren informert om hva som skjer, med tilbakemelding i rimelig tid.
+          2. **Match between system and the real world:** brukerens språk og begreper, i naturlig og logisk rekkefølge.
+          3. **User control and freedom:** «emergency exit», angre og gjør om (*undo/redo*).
+          4. **Consistency and standards:** samme ord og handlinger betyr det samme, og plattformkonvensjoner følges.
+          5. **Error prevention:** forhindre feil før de skjer (bekreftelser, begrensninger).
+          6. **Recognition rather than recall:** gjør valg og informasjon synlige, så brukeren ikke må huske dem.
+          7. **Flexibility and efficiency of use:** snarveier for eksperter (*accelerators*), uten at nybegynnere forvirres.
+          8. **Aesthetic and minimalist design:** ingen irrelevant informasjon som konkurrerer med den relevante.
+          9. **Help users recognize, diagnose, and recover from errors:** feilmeldinger i klart språk, som sier hva problemet er og foreslår en løsning.
+          10. **Help and documentation:** lett å søke i, oppgaveorientert og konkret.
+
+          :::def Heuristic evaluation
+          En **inspeksjonsmetode** der eksperter vurderer et grensesnitt opp mot heuristikkene. Ifølge forelesningen kan **5–6 eksperter finne opptil 80 % av designfeilene**.
+          :::
+
+          :::ord
+          «5–6 eksperter → 80 %». Feilalternativene er «8–9 → 60 %» og «1–2 → 90 %» (H22/H23).
+          :::
+
+          **Fordeler:** billig og raskt, krever ingen brukere, og kan gjøres tidlig på skisser og prototyper. **Ulemper:** ekspertene er ikke ekte brukere, så de kan overse reelle problemer eller rapportere «falske alarmer».
+
+      - id: other-desktop
+        title: Andre desktop-metoder – review-based, model-based, design rationale
+        keys: review-based · model-based · GOMS · design rationale
+        topics: [l07-evaluering, eldre]
+        body: |
+          - **Review-based evaluation:** resultater fra litteraturen brukes til å støtte eller avvise deler av designet. Sjekk at resultatene kan overføres til det nye designet.
+          - **Model-based evaluation:** kognitive modeller brukes til å sile designalternativer, f.eks. **GOMS** for å forutsi hvor raskt brukere løser oppgaver. Se delen om eldre eksamenstemaer.
+          - **Design rationale:** en loggbok over designbeslutningene og begrunnelsene for dem.
+
+      - id: experiments
+        title: Laboratoriestudier og eksperimenter
+        keys: lab advantages · subjects · variables · hypothesis · null hypothesis · within-groups · between-groups · parametric · non-parametric
+        topics: [l07-evaluering, l04-metoder]
+        practice: ['h23:10', 'h22:11']
+        body: |
+          **Laboratoriestudier.** *Fordeler:* spesialutstyr, ingen forstyrrelser og gjentatte målinger. *Ulemper:* mangler kontekst, og det er vanskelig å observere flere brukere som samarbeider. *Passer* når systemets bruksmiljø er farlig eller upraktisk. Usability-lab: fasilitator, deltaker, kamera, mikrofon, enveisspeil og teknikere.
+
+          **Eksperimentell evaluering** krever et artefakt (simulering, prototype eller ferdig system). Den er en *kontrollert* evaluering av bestemte sider ved interaktiv atferd: evaluatoren velger hypoteser, betingelsene skiller seg bare i verdien av én kontrollert variabel, og endringer i atferd tilskrives betingelsene.
+
+          **Fire eksperimentelle faktorer:**
+
+          - **Subjects:** hvem? Representative, og et stort nok utvalg.
+          - **Variables:** det som endres og det som måles.
+          - **Hypothesis:** det du vil vise.
+          - **Experimental design:** hvordan du gjør det.
+
+          :::def Variabler
+          - **Independent variable (IV):** det du **endrer** for å lage betingelser, f.eks. grensesnittstil eller antall menyvalg.
+          - **Dependent variable (DV):** det du **måler**, f.eks. tid eller antall feil.
+          :::
+
+          **Hypotese:** en forutsigelse uttrykt med IV og DV, f.eks. «error rate will increase as font size decreases». **Nullhypotesen** sier at det ikke er noen forskjell («no change in error rate with font size»), og målet er å **forkaste** den.
+
+          | | **Within-groups** | **Between-groups** |
+          |---|---|---|
+          | Hva | **Samme deltakere** testes i **alle** betingelser | **Hver deltaker** testes i **én** betingelse |
+          | Fordeler | Færre deltakere, billigere, mindre påvirket av variasjon mellom brukere | Ingen overføring av læring |
+          | Ulemper | **Læringseffekt** (*transfer of learning*), som motvirkes med motbalansering (f.eks. Latin square) | Krever flere brukere, og variasjon mellom gruppene kan gi skjeve resultater |
+
+          **Dataanalyse:** se på dataene og ta vare på originalene før du gjør statistikk. Valg av test avhenger av datatype (diskret eller kontinuerlig) og hvilken informasjon du trenger.
+
+          - **Parametriske tester:** antar normalfordeling. Robuste og med stor styrke.
+          - **Ikke-parametriske tester:** antar ikke normalfordeling. Mindre styrke, men mer pålitelige.
+          - **Kontingenstabell:** klassifiserer data etter diskrete egenskaper og teller i hver gruppe.
+
+          Begge testtypene svarer mest på «*er* det en forskjell?», mindre på «hvor stor?» og «hvor nøyaktig?».
+
+      - id: think-aloud
+        title: Think aloud, cooperative evaluation, intervjuer og spørreskjema
+        keys: think aloud · cooperative evaluation · MirrorTablet · interviews · questionnaires · question styles
+        topics: [l07-evaluering, l03-krav]
+        body: |
+          :::def Think aloud
+          Brukeren observeres mens hen løser en oppgave og blir bedt om å beskrive **hva hen gjør og hvorfor**, og hva hen tror skjer.
+          :::
+
+          **Fordeler:** enkelt og krever lite ekspertise, gir nyttig innsikt og viser hvordan systemet faktisk brukes. **Ulemper:** subjektivt og selektivt, og **å beskrive det man gjør kan endre hvordan man gjør oppgaven**.
+
+          **Cooperative evaluation** er en variant av think aloud der brukeren *samarbeider* i evalueringen. Både bruker og evaluator kan stille spørsmål underveis. Det er mindre begrenset og lettere å bruke, brukeren oppfordres til å kritisere, og ting kan avklares. Evaluering av *grupper* er vanskeligere enn enkeltbrukere (gruppesammensetning, oppgavevalg, datainnsamling og analyse). Eksempel fra forelesningen: MirrorTablet.
+
+          | | **Intervjuer** | **Spørreskjema** |
+          |---|---|---|
+          | Hva | Analytiker spør én bruker om gangen, vanligvis med forberedte spørsmål | Faste spørsmål til mange brukere |
+          | Fordeler | Kan tilpasses konteksten, temaer kan utforskes grundigere, finner uventede problemer | Raskt, når mange, kan analyseres grundigere (statistisk) |
+          | Ulemper | Veldig subjektivt, tidkrevende | Mindre fleksibelt og mindre utforskende |
+
+          **Spørsmålsstiler i spørreskjema:** generelle, åpne, skala (*scalar*, f.eks. Likert), flervalg og rangering.
+
+      - id: field-studies
+        title: Feltstudier
+        keys: field study · natural environment · context · longitudinal · in the wild
+        topics: [l07-evaluering]
+        body: |
+          **Fordeler:** naturlige omgivelser, konteksten bevares (selv om observasjon kan endre den), og **langtidsstudier** (*longitudinal*) er mulige. **Ulemper:** distraksjoner og støy. **Passer** der konteksten er avgjørende, og for langtidsstudier.
+
+          :::ide Lab vs. felt
+          Lab gir **kontroll** (sammenlignbare målinger), felt gir **realisme** (ekte kontekst, *ecological validity*). Velg ut fra hva du må vite.
+          :::
+
+      - id: measures
+        title: Målemetoder – NASA-TLX, eye-tracking, fysiologi, PAD, AttrakDiff
+        keys: NASA-TLX · raw TLX · weighting · Tobii · SmartEye · Pupil Labs · GSR · EMG · EEG · PAD · Mehrabian · AttrakDiff · UbiSwarm
+        topics: [l07-evaluering, l02-ux]
+        practice: ['h23:1', 'h22:1', 'h23:3']
+        body: |
+          :::def NASA-TLX (Task Load Index)
+          Måler **subjektiv arbeidsbelastning** på seks dimensjoner: **Mental Demand, Physical Demand, Temporal Demand, Performance, Frustration, Effort.**
+          :::
+
+          :::ord
+          **M-P-T-P-F-E:** Mental, Physical, Temporal, Performance, Frustration, Effort. Det finnes **ingen «Memory Demand»** (H22/H23 Q1).
+          :::
+
+          **Er alle dimensjonene like viktige?** Hvis nei: individuell vekting (sammenligning av kort i par). Hvis ja: **Raw TLX**. Kan gis på papir eller PC. Eksempel fra forelesningen: astronaut Christer Fuglesang.
+
+          **Eye-tracking:** Tobii (Stockholm), SmartEye (Göteborg), Noldus (NL), SMI (kjøpt av Apple i 2017) og Pupil Labs. Viser hvor brukeren ser, og hvor lenge.
+
+          **Fysiologiske målinger:** følelsesmessige reaksjoner henger sammen med fysiske endringer, som kan si noe om brukerens reaksjon på et grensesnitt.
+
+          - Hjerteaktivitet: blodtrykk, volum og puls.
+          - Svettekjertler: **Galvanic Skin Response (GSR)**.
+          - Muskler: **elektromyogram (EMG)**.
+          - Hjernen: **elektroencefalogram (EEG)**.
+
+          :::def PAD (Pleasure–Arousal–Dominance)
+          Mehrabians emosjonsmodell (1996). Tre **nesten ortogonale** dimensjoner gir en tilstrekkelig beskrivelse av emosjonelle tilstander. Brukes til å tallfeste følelser, f.eks. i TUI-er og mobile grensesnitt.
+          :::
+
+          :::def AttrakDiff
+          Et spørreskjema (semantiske differensialer) som måler **pragmatisk og hedonisk kvalitet** (Hassenzahl), altså både usability og design. Hedonisk kvalitet er de sidene som appellerer til ønsket om glede og å unngå kjedsomhet og ubehag: det morsomme, originale, interessante, engasjerende og kule.
+          :::
+
+          **Eksempel: UbiSwarm** (2017), et aktuert tangible-grensesnitt der abstrakt bevegelse fra små roboter fungerer som display. Evaluert med **PAD og AttrakDiff**.
+
+          :::pass
+          - AttrakDiff måler **ikke** kognitiv belastning, det gjør NASA-TLX.
+          - NASA-TLX måler **ikke** hvor *raskt* brukere fullfører en oppgave, det måler opplevd belastning.
+          - Eye-tracking viser *hvor* folk ser, ikke *hvorfor* de er forvirret.
+
+          Alle tre er feilalternativer i H22/H23 Q3.
+          :::
+
+          :::eksamen
+          H22/H23 Q3: Jane får klager på at nettsiden er forvirrende og vanskelig å navigere. Riktig svar: **cognitive walkthrough** med en UX-forsker for å finne det som kan være forvirrende, deretter **triangulering** med kontrollert eksperiment og observasjon av brukere.
+          :::
+
+          **Sluttråd fra forelesningen:** les lærebøker, prøv metodene, bli kjent med dem. **Det finnes ingen perfekt metode.**
+
+      - id: choose-eval
+        title: Hvilken evalueringsmetode passer når?
+        keys: method selection · formative · summative · inspection · user testing · triangulation
+        topics: [l07-evaluering, aapne]
+        body: |
+          | Situasjon | God metode | Hvorfor |
+          |---|---|---|
+          | Tidlig design, ingen brukere tilgjengelig | **Heuristic evaluation** eller **cognitive walkthrough** | Billig og raskt, finner mange problemer før brukertesting |
+          | Vil vite om nye brukere klarer å lære systemet | **Cognitive walkthrough** | Fokus på læring ved utforsking |
+          | Vil forstå *hvorfor* brukerne sliter | **Usability test med think aloud** og intervju | Avdekker tankene bak handlingene |
+          | Vil sammenligne to design med tall | **Kontrollert eksperiment** (IV = design, DV = tid/feil) eller **A/B-test** live | Statistisk sammenligning |
+          | Vil måle opplevd belastning | **NASA-TLX** | Seks dimensjoner av arbeidsbelastning |
+          | Vil ha en rask usability-score | **SUS** | Standardisert og sammenlignbar |
+          | Vil måle hedonisk og pragmatisk kvalitet | **AttrakDiff** | Både usability og opplevelse |
+          | Vil måle følelser | **PAD**, fysiologi (GSR, EEG) | Pleasure, arousal, dominance |
+          | Bruken avhenger sterkt av kontekst, eller over tid | **Feltstudie** / in-the-wild, diary study | Ekte kontekst, longitudinelt |
+
+          :::ide
+          De beste svarene **kombinerer** metoder (*triangulering*): f.eks. heuristisk evaluering for å finne problemer, usability-test med think aloud for å bekrefte dem med ekte brukere, og SUS eller NASA-TLX for å tallfeste forbedringen.
+          :::

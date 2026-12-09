@@ -1,0 +1,207 @@
+parts:
+  - title: "Forelesning 4 · Research methods i HCI"
+    intro: |
+      8. september, Paulina Becerril Palma. Bok: kap. 8–11. **2 spørsmål** på eksamen. H25 hadde fire scenariobaserte spørsmål herfra: velg forskningstilnærming (2) og velg utvalgsstrategi (2). Øv på å koble *situasjonen* til *metoden*.
+    sections:
+      - id: sampling
+        title: Utvalg (sampling)
+        keys: target population · probability · random · systematic · cluster · stratified · convenience · purposive · snowball · quota
+        topics: [l04-metoder]
+        practice: ['h25:13', 'h25:14']
+        body: |
+          Start med å forstå **målpopulasjonen**: hvem du trenger, hvordan du rekrutterer og kontakter dem, og om studien er fysisk eller på nett.
+
+          **Probability sampling** (tilfeldig utvelgelse, alle har en kjent sjanse):
+
+          | Metode | Slik gjør du |
+          |---|---|
+          | **Simple random** | Velg individer tilfeldig fra hele populasjonen. |
+          | **Systematic** | Velg hver N-te person. |
+          | **Cluster** | Velg tilfeldige **grupper** (klynger) og ta med **alle** i dem. |
+          | **Stratified** | Del populasjonen i **strata** (undergrupper) og velg tilfeldig **fra hvert stratum**. |
+
+          **Non-probability sampling:**
+
+          | Metode | Slik gjør du | Passer når … |
+          |---|---|---|
+          | **Convenience** | Ta dem som er tilgjengelige. | Det må gå raskt og billig, og representativitet er mindre viktig. |
+          | **Purposive** | Velg de **mest informative** individene med vilje. | Du trenger en bestemt, sjelden gruppe (f.eks. via pasientorganisasjoner). |
+          | **Snowball** | Be deltakerne **henvise til andre**. | Populasjonen er skjult eller uten register og nås gjennom nettverk. |
+          | **Quota** | Velg individer som passer bestemte kriterier, til du har nok i hver gruppe. | Du vil ha en bestemt fordeling, men ikke tilfeldig utvalg. |
+
+          :::ord
+          **Cluster = hele grupper. Stratified = litt fra hver gruppe. Snowball = deltakerne rekrutterer. Purposive = du velger de mest informative.**
+          :::
+
+          :::eksamen
+          H25 Q13: app for personer med alvorlige motoriske funksjonsnedsettelser (0,3 % av befolkningen, vanskelige å rekruttere) → **purposive sampling** via funksjonshemmedes organisasjoner, spesialistklinikker og hjelpemiddelmiljøer. H25 Q14: frilansdesignere i Sørøst-Asia uten register, som jobber gjennom lokale nettverk → **snowball sampling**.
+          :::
+
+          :::pass
+          Tilfeldig utvalg fra et register høres «vitenskapelig» ut, men er ubrukelig når gruppen er sjelden (du treffer nesten ingen) eller ikke står i noe register. Convenience sampling på campus gir feil populasjon.
+          :::
+
+      - id: qual-quant
+        title: Kvalitativ, kvantitativ og mixed; formativ og summativ
+        keys: qualitative · quantitative · mixed · attitudinal vs. behavioral · formative · summative · NN/g landscape
+        topics: [l04-metoder]
+        body: |
+          | | **Kvalitativ** | **Mixed** | **Kvantitativ** |
+          |---|---|---|---|
+          | Spørsmål | **Hvordan og hvorfor** skjer det? | Begge | **Hvor mye / hvor mange**? |
+          | Perspektiv | Subjektivt | Begge i samme studie | Objektive målinger |
+          | Formål | Forstå fenomener, utforske feltet, avdekke underliggende mekanismer | | Måle, beregne, sammenligne, teste hypoteser |
+
+          I tillegg skilles det mellom **attitudinal** (hva folk *sier*) og **behavioral** (hva folk *gjør*). Dette er de to aksene i Nielsen Norman Groups oversikt over UX-forskningsmetoder.
+
+          **Formativ vs. summativ:**
+
+          - **Formative** metoder brukes *underveis* for å forme designet. Her er **kvalitative** metoder vanligst, fordi man vil forstå fenomenet.
+          - **Summative** metoder brukes for å vurdere hvor godt systemet presterer. Her er **kvantitative** metoder vanligst.
+
+          :::ide
+          Ukjent felt, lite forskning, du må forstå *hvordan folk tenker* → kvalitativt og utforskende (kontekstuell undersøkelse, dybdeintervjuer). Kjente problemer, flere løsninger, du må vite *hvilken som virker best* blant ekte brukere → kvantitativt (A/B-test, eksperiment).
+          :::
+
+      - id: qual-methods
+        title: Kvalitative metoder – intervju, contextual inquiry, diary studies
+        keys: interview · in situ · contextual · retrospective · contextual inquiry · context · partnership · interpretation · focus · diary study
+        topics: [l04-metoder, l03-krav]
+        practice: ['h25:11']
+        body: |
+          **Intervjuer** kan varieres på flere måter:
+
+          - En eller flere personer.
+          - Strukturert, semistrukturert eller ustrukturert.
+          - *In situ*, på nett, på et «tredje sted» eller i lab. **Stedet kan påvirke resultatene.**
+          - **Contextual** (avdekker vanlige og *ubevisste* vaner mens personen gjør aktiviteten) eller **retrospective** (personen reflekterer i etterkant over en aktivitet og nøkkelelementene).
+
+          :::def Contextual inquiry (Holtzblatt et al.)
+          **Observer og intervju brukere i deres naturlige miljø.** Fire prinsipper:
+
+          1. **Context:** observasjonene skal skje i det naturlige miljøet.
+          2. **Partnership:** begge parter styrer samtalen (mester–lærling).
+          3. **Interpretation:** utvikle en felles tolkning med tilbakemelding fra brukeren.
+          4. **Focus:** observasjon og intervju følger forskningsmålene.
+          :::
+
+          :::def Diary studies
+          Samler innsikt om brukeres atferd, aktiviteter og opplevelser **over tid og i kontekst**. Gjøres **eksternt og asynkront**: deltakerne fører dagbok over interaksjonene sine med et system.
+          :::
+
+          Planlegging av en diary study: når deltakerne skal skrive, studiens lengde, antall deltakere og profil, insentiver og krav til svar, verktøy, kommunikasjonsmaler, **pilotstudie**, brief før studien og intervju etterpå.
+
+      - id: quant-methods
+        title: Kvantitative metoder – eksperiment, survey, fysiologi, A/B, logging
+        keys: controlled experiment · independent · dependent · controlled variable · SUS · Likert · eye-tracking · GSR · A/B testing · interaction logging
+        topics: [l04-metoder, l07-evaluering]
+        practice: ['h25:12', 'h23:10']
+        body: |
+          | Metode | Hva det er |
+          |---|---|
+          | **Controlled experiments** | Lab-studier der forskeren manipulerer **uavhengige variabler** (f.eks. knappestørrelse) og måler **avhengige variabler** (f.eks. klikkhastighet eller feilrate). |
+          | **Surveys and questionnaires** | Standardiserte tallskalaer, som **System Usability Scale (SUS)** eller **Likert-skalaer**, som tallfester subjektiv tilfredshet, arbeidsbelastning eller stress. |
+          | **Physiological measurements** | Maskinvare som måler biometriske data: **eye-tracking**, puls eller **galvanic skin response**, for å tallfeste opphisselse (*arousal*) eller kognitiv belastning. |
+          | **A/B testing** | **Live**-testing av to eller flere versjoner av en nettside eller app for å se hvilken som gir høyest konvertering eller engasjement. |
+          | **Interaction logging** | Automatisk registrering av bruksfrekvens, tid per oppgave og navigasjonsstier. |
+
+          :::def Variabler i et eksperiment
+          - **Independent variable (IV):** det du *endrer* for å lage ulike betingelser (f.eks. grensesnittstil, antall menyvalg, knappestørrelse).
+          - **Dependent variable (DV):** det du *måler* (f.eks. tid, antall feil).
+          - **Controlled variable:** det du holder *konstant*.
+          :::
+
+          :::eksempel
+          «When I improved the visibility of the system status, the participants found the prototype more usable.» IV = **visibility of the system status** (det som ble endret). DV = opplevd usability (det som ble målt). (H22/H23)
+          :::
+
+          :::eksamen
+          H25 Q12: E-handelsplattform med fem kjente friksjonspunkter og designløsninger som vil vite *hvilken kombinasjon* som øker fullføringsraten mest blant ekte brukere → **storskala A/B-testing**. En survey måler hva folk *sier* de foretrekker, ikke hva de *gjør*.
+          :::
+
+      - id: qual-analysis
+        title: Kvalitativ analyse – innholdsanalyse og tematisk analyse
+        keys: content analysis · thematic analysis · Braun & Clarke · six steps · coding · themes · TF-IDF
+        topics: [l04-metoder]
+        body: |
+          Materialet kan være tekst (transkripsjoner, dokumenter, notater), bilder og video.
+
+          **Tekstanalyse:** kvantitative tilnærminger (ordfrekvens, ordpar, **TF-IDF**, *text mining*) og kvalitative tilnærminger (analysere *betydningen* av forholdet mellom ord).
+
+          :::def Content analysis (Krippendorff)
+          **Mål:** forstå intensjoner, finne forskjeller i kommunikasjon på tvers av kontekster, finne mønstre i hvordan begreper kommuniseres, og avsløre skjevheter. **Fremgangsmåte:** finn kildene, bestem inklusjons- og eksklusjonskriterier, definer analysekategorier (objektive/målbare eller subjektive) og kod teksten.
+          :::
+
+          :::def Thematic analysis (Braun & Clarke, 2006): seks steg
+          1. **Familiarization:** bli kjent med dataene (transkriber, sett deg inn i konteksten).
+          2. **Coding:** marker og gi etiketter til relevante tekstbiter (setninger, fraser, noen ganger avsnitt) i *alle* dataene.
+          3. **Generating themes:** se etter mønstre og slå sammen like koder til temaer. Forkast irrelevante koder.
+          4. **Reviewing themes:** sjekk at temaene er nyttige og representerer dataene. Slå sammen, del opp, forkast eller lag nye.
+          5. **Defining and naming themes:** formuler hva hvert tema betyr, med forståelige navn.
+          6. **Writing up:** skriv rapporten tema for tema, med eksempler (sitater) fra dataene.
+          :::
+
+          :::ord
+          **F-C-G-R-D-W:** Familiarize → Code → Generate themes → Review → Define & name → Write up.
+          :::
+
+          :::pass
+          Koder kommer *før* temaer. Temaer er grupper av koder. Forkastede koder og temaer er normalt.
+          :::
+
+      - id: quant-analysis
+        title: Kvantitativ analyse – deskriptiv og inferensiell statistikk
+        keys: cleaning · mean · median · mode · t-test · p-value · null hypothesis · type 1 · type 2 · regression · correlation
+        topics: [l04-metoder, l07-evaluering]
+        body: |
+          **Tre steg:** (1) rens rådataene, (2) oppsummer med deskriptiv statistikk, (3) test hypoteser med statistiske metoder.
+
+          **Sentralmål:**
+
+          - **Mean:** gjennomsnittet.
+          - **Median:** den midterste verdien.
+          - **Mode:** den hyppigste verdien.
+
+          Eksempel fra forelesningen: data [9, 10, 12, 13, 13, 13, 15, 15, 16, 16, 18, 22, 23, 24, 24, 25] gir mean 16,75, median 15,5 og mode 13.
+
+          **Inferensiell statistikk:**
+
+          - **t-test:** tester om det er en signifikant forskjell mellom gjennomsnittene i **to grupper**.
+          - **p-value:** hvor sannsynlig det er å få et resultat som dette ved ren tilfeldighet hvis nullhypotesen er sann. **p < 0,05** regnes vanligvis som **statistisk signifikant** og gir grunnlag for å forkaste nullhypotesen.
+          - **Linear regression** (Y = aX + b): styrken og karakteren til sammenhengen mellom avhengig og uavhengig variabel.
+          - **Correlation:** samvariasjon mellom variabler (f.eks. utdanning og alder). **Korrelasjon er ikke kausalitet.**
+
+          **Eksperimentell forskning:** mål om å finne årsaker (A fører til B). En **hypotese** er en presis påstand som kan testes. **Nullhypotesen:** ingen forskjell mellom betingelsene. **Alternativ hypotese:** det er en forskjell.
+
+          | | H₀ forkastes | H₀ forkastes ikke |
+          |---|---|---|
+          | **H₀ er sann** | **Type 1-feil** (falsk positiv) | Riktig |
+          | **H₀ er usann** | Riktig | **Type 2-feil** (falsk negativ) |
+
+          **Vanlige problemer i spørreskjemaer:**
+
+          - **Double-barrel questions:** to spørsmål i ett («Er appen rask og pen?»).
+          - **Negation:** nektelser forvirrer.
+          - **Biased (leading) questions:** gir skjeve svar.
+          - **Hot button words:** politisk polariserende ord.
+
+      - id: advanced-methods
+        title: Avanserte metoder – store data, nettverk, tekstutvinning
+        keys: scraping · GDPR · cleaning · normalization · network analysis · nodes · edges · word cloud · sentiment · topic modeling · LDA
+        topics: [l04-metoder]
+        body: |
+          **Store datamengder:** aktivitetslogger, chatmeldinger, innlegg og kommentarer. Noe kan virke offentlig tilgjengelig, men **sjekk GDPR før du skraper brukerdata**.
+
+          **Forbehandling:** skraping (fra nett eller interne logger), **datarensing** (konsistens og fullstendighet) og **normalisering**.
+
+          **Nettverksanalyse:** studerer relasjoner. **Noder** er individer, grupper eller organisasjoner. **Kanter** er forbindelsene mellom dem.
+
+          **Tekstutvinning:**
+
+          - **Word clouds:** visualiserer ordfrekvens.
+          - **Sentiment analysis:** finner den emosjonelle tonen.
+          - **Topic modeling:** finner abstrakte temaer i tekst. **LDA (Latent Dirichlet Allocation)** ser hvert dokument som en «bag of words» og tilordner temaer ut fra ordfordelingene.
+
+          :::ide Hovedpoeng
+          Å forstå brukeratferd og kontekst er avgjørende i HCI-forskning.
+          :::
