@@ -63,7 +63,7 @@ function showStart(active, wanted) {
         ${nL.length ? `<li><b>${nL.length}</b> åpne oppgaver (${fmtP(sum(nL))} p)</li>` : ""}
       </ul>
       <div class="prose small">
-        ${nF.length ? `<p><strong>Flervalg:</strong> velg ett alternativ (noen eldre oppgaver har flere riktige). Feil svar gir ikke minuspoeng. Rettes automatisk, med forklaring på hvert alternativ.</p>` : ""}
+        ${nF.length ? `<p><strong>Flervalg:</strong> velg ett alternativ (noen eldre oppgaver har flere riktige). Feil svar gir ikke minuspoeng (unntatt to eldre oppgaver med flere riktige svar, der feil kryss trekker innen oppgaven). Rettes automatisk, med forklaring på hvert alternativ.</p>` : ""}
         ${nL.length ? `<p><strong>Åpne oppgaver:</strong> skriv svaret på engelsk i tekstfeltet, med ordteller som i Inspera. Etter levering ser du et eksempelsvar og en poengmal. Du kan rette deg selv, eller la Claude rette svaret gratis mot poengmalen.${tasks.some((t) => t.project) ? ` Oppgaver om gruppeprosjektet blir enklere hvis du fyller ut <a href="prosjekt.html">prosjektkortet</a> først.` : ""}</p>` : ""}
         ${exam.kind === "temasett" ? "" : `<p>Ingen hjelpemidler på eksamen. I eksamensmodus er manualen skjult. I øvingsmodus kan du åpne den.</p>`}
       </div>

@@ -1,0 +1,436 @@
+id: prove3
+title: Prøveeksamen 3
+short: Prøve 3
+kind: prove
+order: 3
+duration_min: 180
+blurb: Fullt sett i årets format. Åpne oppgaver om kravinnsamling i prosjektet, planlegging av en brukertest og kognitive prinsipper.
+note: |
+  Et nytt sett i samme format som årets eksamen: 24 flervalg (1 poeng) og 3 åpne oppgaver (3 poeng, maks 150 ord), fordelt på forelesningene. Oppgavene er laget for denne siden.
+sections:
+  - title: Multiple-choice questions (1 point when correct)
+    tasks:
+      - label: "1 · Introduction: HCI"
+        topics: [l01-intro]
+        prompt: |
+          According to the first lecture, which of the following is NOT listed as something HCI is about?
+        options:
+          - text: Writing the most efficient database queries
+            correct: true
+            why: HCI handler om brukere, oppgaver, omgivelser, krav, prototyping og evaluering.
+          - text: Understanding users and their tasks
+            why: En kjerneoppgave i HCI.
+          - text: Designing prototypes
+            why: En kjerneoppgave i HCI.
+          - text: Evaluating systems
+            why: En kjerneoppgave i HCI.
+
+      - label: "2 · Introduction: Affordance"
+        topics: [l01-intro]
+        prompt: |
+          According to the lecture, affordances can depend on:
+        options:
+          - text: the user's experience, knowledge and culture
+            correct: true
+            why: Hva et objekt antyder, avhenger av hvem som ser det.
+          - text: only the colour of the object
+            why: For snevert.
+          - text: only the price of the product
+            why: Feil.
+          - text: nothing; affordances are the same for everyone
+            why: Forelesningen sa det motsatte.
+
+      - label: "3 · UX: History of the user"
+        topics: [l02-ux]
+        prompt: |
+          In the brief history of "the user", which period added culture, emotion and experience, and applications described as "non-work, non-purposeful, non-rational" (Bødker, 2006)?
+        options:
+          - text: The 1990s–2000s, consumers and "UX"
+            correct: true
+            why: Brukeren som forbruker.
+          - text: The 1970s–80s, cognitivist models
+            why: En person foran en skjerm med veldefinerte oppgaver.
+          - text: The 1980s–90s, the user as a social actor
+            why: Kontekstualisert handling og meningsskaping.
+          - text: The 1960s, the mainframe operator
+            why: Ikke en del av forelesningens historie.
+
+      - label: "4 · UX: Psychological needs"
+        topics: [l02-ux]
+        prompt: |
+          Hassenzahl's second definition says good UX results from fulfilling human needs. Which list contains only needs he mentions?
+        options:
+          - text: Autonomy, competency, stimulation, relatedness, popularity
+            correct: true
+            why: Selvrettet (autonomy, competency, stimulation) og andrerettet (relatedness, popularity, å gjøre godt).
+          - text: "Effectiveness, efficiency, satisfaction, safety, utility"
+            why: "Usability-begreper (ISO og boka), ikke psykologiske behov."
+          - text: "Visibility, feedback, constraints, consistency, affordance"
+            why: Normans prinsipper.
+          - text: "Mental demand, physical demand, effort, frustration, performance"
+            why: NASA-TLX.
+
+      - label: "5 · UX: Designing UX"
+        topics: [l02-ux]
+        prompt: |
+          When designing for an experience, the lecture recommended starting the process by asking:
+        options:
+          - text: "\"Why?\", to situate ideas around the be-goals, then what, then how"
+            correct: true
+            why: Why → What → How.
+          - text: "\"How?\", to start with the motor-goals and concrete buttons, then what, then why"
+            why: Det er det siste nivået.
+          - text: "\"What?\", to define the do-goals and tasks first, then why, then how"
+            why: "Do-goals (what) kommer etter be-goals (why)."
+          - text: "\"Who?\", to define the target group with personas before any goals are considered"
+            why: "Målgruppen er viktig, men Hassenzahls utgangspunkt for UX-design er «why?»."
+
+      - label: "6 · Requirements: User characteristics"
+        topics: [l03-krav]
+        prompt: |
+          "Most users are over 70, have limited experience with smartphones and some have reduced vision." This statement describes:
+        options:
+          - text: user characteristics
+            correct: true
+            why: Evner, ferdigheter og forutsetninger hos brukerne.
+          - text: functional requirements
+            why: Sier ikke hva systemet skal gjøre.
+          - text: data requirements
+            why: Ikke relevant.
+          - text: the main flow of a use case
+            why: Ikke relevant.
+
+      - label: "7 · Requirements: Analytics"
+        topics: [l03-krav]
+        prompt: |
+          A hotel website wants to know how many visitors start a booking and how many complete it, to find where people drop off. Which method fits best?
+        options:
+          - text: Web analytics with conversion and funnel analysis
+            correct: true
+            why: Tall og trakter («how many booked the room out of all visitors»).
+          - text: "A focus group with visitors who have abandoned a booking"
+            why: Gir meninger, ikke bruksstatistikk.
+          - text: "Personas based on interviews with frequent guests"
+            why: En representasjon, ikke en metode for å samle data.
+          - text: "Ethnographic observation of guests in the hotel lobby"
+            why: For tidkrevende og ikke kvantitativ.
+
+      - label: "8 · Research methods: Content analysis"
+        topics: [l04-metoder]
+        prompt: |
+          A researcher analyses 300 news articles to find how "AI" is described differently in tech and health media, after defining inclusion criteria and categories. This is:
+        options:
+          - text: content analysis
+            correct: true
+            why: Kilder, inklusjons- og eksklusjonskriterier, kategorier og koding.
+          - text: a controlled experiment
+            why: Ingen manipulering av variabler.
+          - text: a diary study
+            why: Ingen deltakere som fører dagbok.
+          - text: A/B testing
+            why: Ingen live versjoner.
+
+      - label: "9 · Research methods: Correlation"
+        topics: [l04-metoder]
+        prompt: |
+          A study finds that users who use dark mode also report higher satisfaction. Which conclusion is justified?
+        options:
+          - text: There is a correlation, but it does not show that dark mode causes higher satisfaction.
+            correct: true
+            why: Korrelasjon er ikke kausalitet.
+          - text: "Dark mode causes higher satisfaction, since the two variables move together."
+            why: Krever et eksperiment.
+          - text: "Satisfied users choose dark mode, so satisfaction is the independent variable."
+            why: Også en kausal påstand uten grunnlag.
+          - text: "There is no relationship, because satisfaction cannot be measured on a scale."
+            why: Det er en sammenheng.
+
+      - label: "10 · Tangibles: TV production"
+        topics: [l05-tangible]
+        prompt: |
+          Based on gaze data from TV control rooms, researchers proposed "gaze nudging" for novices. What does this mean?
+        options:
+          - text: Guiding novices' visual attention towards key information sources, first in a VR simulation and later with AR glasses
+            correct: true
+            why: Et fremtidig designforslag fra prosjektet.
+          - text: "Moving the most important monitors closer to novices so they need fewer eye movements"
+            why: "Det er den andre ideen (retningslinjer for skjermoppsett), ikke gaze nudging."
+          - text: "Removing secondary monitors so that novices can only look at the programme view"
+            why: Feil.
+          - text: "Measuring novices' workload with NASA-TLX after each broadcast"
+            why: Ikke det gaze nudging er.
+
+      - label: "11 · Tangibles: Wizard of Oz"
+        topics: [l05-tangible]
+        prompt: |
+          What is the main advantage of a Wizard-of-Oz prototype early in a design process?
+        options:
+          - text: You can study how people interact with an intelligent system before it is built, because a hidden human simulates its responses.
+            correct: true
+            why: Billig og tidlig. Man kan teste ideer om teknologi som ikke finnes ennå.
+          - text: "It gives exact performance data about the final algorithm before it is implemented."
+            why: Algoritmen finnes ikke ennå.
+          - text: "It requires no planning and no hidden operator, so it is the cheapest method."
+            why: Det krever planlegging.
+          - text: "Participants know that a human is responding, which makes their behaviour more natural."
+            why: Poenget er at de tror systemet er autonomt.
+
+      - label: "12 · Interfaces: Shareable interfaces"
+        topics: [l06-interaksjon]
+        prompt: |
+          An interactive tabletop where several people can touch and move content at the same time is an example of a:
+        options:
+          - text: shareable interface
+            correct: true
+            why: Store enheter for samtidig bruk av flere.
+          - text: wearable
+            why: Bæres på kroppen.
+          - text: brain–computer interface
+            why: Hjernebølger.
+          - text: command-line interface
+            why: Tekst.
+
+      - label: "13 · Interfaces: Instructing"
+        topics: [l06-interaksjon]
+        prompt: |
+          "Alexa, set a timer for 10 minutes" is mainly an example of:
+        options:
+          - text: instructing
+            correct: true
+            why: Brukeren forteller systemet hva det skal gjøre. Med oppfølgingsdialog blir det også conversing.
+          - text: exploring
+            why: Ingen bevegelse i et rom.
+          - text: manipulating
+            why: Ingen direkte manipulering av objekter.
+          - text: responding
+            why: Det er brukeren som tar initiativet.
+
+      - label: "14 · Evaluation: Heuristics"
+        topics: [l07-evaluering]
+        prompt: |
+          After pressing "Pay", an app shows nothing for eight seconds, so users don't know whether the payment is processing. Which heuristic is violated?
+        options:
+          - text: Visibility of system status
+            correct: true
+            why: Hold brukeren informert gjennom feedback i rimelig tid.
+          - text: Aesthetic and minimalist design
+            why: Ikke problemet.
+          - text: Help and documentation
+            why: Ikke problemet.
+          - text: Flexibility and efficiency of use
+            why: Ikke problemet.
+
+      - label: "15 · Evaluation: Choosing a measure"
+        topics: [l07-evaluering]
+        prompt: |
+          Pilots test two cockpit displays. The researchers want to know how mentally demanding, time-pressured and frustrating each display feels. Which instrument should they use?
+        options:
+          - text: NASA-TLX
+            correct: true
+            why: Mental og temporal demand og frustration er tre av de seks dimensjonene.
+          - text: SUS
+            why: Gir en samlet usability-score, ikke belastning per dimensjon.
+          - text: AttrakDiff
+            why: Hedonisk og pragmatisk kvalitet.
+          - text: Content analysis
+            why: Tekstanalyse.
+
+      - label: "16 · HCI projects: HaptiColor RQs"
+        topics: [l09-prosjekter]
+        prompt: |
+          Why did the HaptiColor team need to "interpolate" values between vibration motors (RQ2)?
+        options:
+          - text: There were fewer motors than colours to represent, so positions between motors had to be encoded.
+            correct: true
+            why: 3 motorer skulle representere 12 punkter på et fargehjul.
+          - text: "The motors were too strong to be felt separately when placed close together."
+            why: Feil.
+          - text: "Users preferred sound over vibration, so fewer motors had to be used."
+            why: Feil.
+          - text: "To save battery, since every extra motor reduced the wristband's lifetime."
+            why: Ikke hovedgrunnen.
+
+      - label: "17 · HCI projects: Sensemaking"
+        topics: [l09-prosjekter]
+        prompt: |
+          The multi-device tabletop research argued that portable devices could let ordinary citizens explore location-based data. Why was this seen as important?
+        options:
+          - text: It can change how people learn about and participate in civic life through data-driven conversations.
+            correct: true
+            why: Samfunnsperspektivet fra forelesningen.
+          - text: "It removes the need for visualisation, because citizens can read the raw data on their phones."
+            why: Feil.
+          - text: "It makes statistical experts unnecessary, because the devices analyse the data automatically."
+            why: Overdrevet.
+          - text: "It mainly makes tabletop computers cheaper to produce for schools."
+            why: Feil.
+
+      - label: "18 · HCI projects: Survey quality"
+        topics: [l09-prosjekter]
+        prompt: |
+          In the AI traffic-surveillance survey, 720 responses were collected but only 601 were analysed. What does this illustrate?
+        options:
+          - text: Data cleaning, where incomplete, out-of-region and careless responses are excluded
+            correct: true
+            why: Første steg i kvantitativ analyse er å rense rådataene.
+          - text: "Snowball sampling, where some respondents recruited others outside the regions"
+            why: Ikke relevant.
+          - text: "A type 2 error, where a real difference between the regions was missed"
+            why: Ikke relevant.
+          - text: "Thematic analysis, where irrelevant codes are discarded"
+            why: Kvalitativ analyse.
+
+      - label: "19 · VR/AR: Presence"
+        topics: [l11-vr1]
+        prompt: |
+          When you turn your head in VR, the virtual world moves in the opposite direction, just like in reality. This sensorimotor contingency mainly supports:
+        options:
+          - text: place illusion
+            correct: true
+            why: Følelsen av å være på stedet. Plausibility gjelder hendelsene.
+          - text: plausibility illusion
+            why: Gjelder om hendelsene virker ekte.
+          - text: the Proteus effect
+            why: Avatarer påvirker atferd.
+          - text: derealisation
+            why: En negativ langtidseffekt.
+
+      - label: "20 · VR/AR: History"
+        topics: [l11-vr1]
+        prompt: |
+          The NASA Ames VIEW lab (from 1985) is known for combining:
+        options:
+          - text: a stereo head-mounted display, a DataGlove, 3D sound, speech and gesture
+            correct: true
+            why: Laben som definerte moderne VR-utstyr.
+          - text: "smartphone AR, face filters and inside-out tracking"
+            why: Mye senere.
+          - text: "CAVE projection on three to six walls of a room"
+            why: CAVE kom i 1992.
+          - text: "a 3D film combined with sound, vibration, wind and smell"
+            why: Det er Sensorama.
+
+      - label: "21 · Cognition: Selective attention"
+        topics: [l12-kognisjon]
+        prompt: |
+          Which design implication follows from the fact that perception is biased by goals and that we miss unexpected information?
+        options:
+          - text: Understand users' goals and make sure the needed information is where they look for it.
+            correct: true
+            why: En av designkonsekvensene fra forelesningen.
+          - text: "Place important information in unexpected places so that it attracts attention."
+            why: Motsatt.
+          - text: "Use as many colours as possible, so that every element stands out from the background."
+            why: Gir støy.
+          - text: "Change the layout often, so that users stay alert and read the whole screen."
+            why: Konsistens er tvert imot en designkonsekvens.
+
+      - label: "22 · Cognition: Distinctiveness"
+        topics: [l12-kognisjon]
+        prompt: |
+          An app has two menu items called "Load" and "Upload" that do very different things, and users often confuse them. Which UI guideline from the lecture is violated?
+        options:
+          - text: Distinctiveness, avoiding similar concepts and terms
+            correct: true
+            why: «Avoid similar concepts/objects/terms», f.eks. load/upload og membership/subscription.
+          - text: "Law of closure, since users fill in the missing letters"
+            why: Ikke relevant.
+          - text: "Recognition rather than recall, since users must remember which is which"
+            why: "Problemet er at begrepene ligner. Retningslinjen er distinctiveness."
+          - text: "Peripheral vision, since the menu items are too far apart"
+            why: Ikke relevant.
+
+      - label: "23 · VR/AR in use: Prisons"
+        topics: [l14-vr2]
+        prompt: |
+          The lecture discussed VR headsets used by people in solitary confinement in California prisons. Which critical point was raised?
+        options:
+          - text: Results seemed positive, but the discriminatory reality people return to stays the same.
+            correct: true
+            why: Kritikken fra forelesningen.
+          - text: "VR in prisons has no measurable effects, so it should be stopped."
+            why: Det ble rapportert tilsynelatende positive resultater.
+          - text: "VR is mainly used to replace prison staff and reduce costs."
+            why: Feil.
+          - text: "The headsets are used to punish people by showing them their crimes."
+            why: Feil.
+
+      - label: "24 · VR/AR in use: Reality of experiences"
+        topics: [l14-vr2]
+        prompt: |
+          In the debate about whether what happens in VR is "real", the lecture's conclusion (with Chalmers, 2022) was that:
+        options:
+          - text: if the experience is real, so are its consequences
+            correct: true
+            why: Virtuelle opplevelser er ekte opplevelser.
+          - text: "VR experiences are not real, so they cannot have real consequences"
+            why: Motsatt.
+          - text: "only AR experiences are real, because they include the physical world"
+            why: Feil.
+          - text: "ethics only apply to virtual worlds when other people are present"
+            why: Feil.
+
+  - title: Open-ended questions (max 3 points per question)
+    tasks:
+      - label: "25 · From requirements to design"
+        type: langsvar
+        words: 150
+        project: true
+        topics: [aapne, l03-krav, l01-intro]
+        prompt: |
+          Which requirements gathering method(s) did your group use in the semester assignment, and how did the results shape your design (for example through personas, user stories or scenarios)? Justify your choice of method(s). (max 150 words)
+        solution: |
+          *Eksempelsvar for et tenkt prosjekt.*
+
+          We started with **desk research and a competitive analysis** of three booking apps. This was cheap and showed which conventions users already know. We then ran five **semi-structured interviews** with students. The interview guide kept the topics comparable, but we could still follow up on unexpected answers, such as frustration about "ghost bookings".
+
+          We analysed the interviews with a simple **thematic analysis** (codes → themes). The themes became one **persona** ("Mia, 22, books on her phone between lectures") and **user stories**, e.g. "As a student, I want to release a room I don't need so that others can use it". These directly led to features like a one-tap release button.
+
+          **Why:** combining methods (**triangulation**) gave both an overview of existing solutions and an understanding of *why* students struggle. Personas and user stories kept the design focused on real needs.
+
+          *(≈150 ord)*
+        rubric:
+          - [1, 'Navngir kravinnsamlingsmetoder presist og beskriver hvordan de ble brukt']
+          - [1, 'Viser hvordan resultatene ble omsatt til design (personas, user stories, scenarioer, funksjoner)']
+          - [1, 'Begrunner metodevalget faglig (f.eks. triangulering, kostnad, dybde vs. bredde)']
+
+      - label: "26 · Plan a usability test"
+        type: langsvar
+        words: 150
+        project: true
+        topics: [aapne, l07-evaluering]
+        prompt: |
+          Plan a usability test of your group's prototype. Describe the participants, the tasks, what data you would collect, and which measures or questionnaires you would use. Justify your choices. (max 150 words)
+        solution: |
+          **Participants.** Five to six students from the target group, recruited through **purposive sampling** (they actually book rooms). Five users usually reveal most usability problems.
+
+          **Tasks.** Three realistic tasks based on our user stories: "Book a room for four people tomorrow at 10", "Extend your booking", "Cancel a booking".
+
+          **Procedure and data.** Each participant uses the Figma prototype while **thinking aloud**. We record task success, time on task and errors (quantitative), and their comments (qualitative). Afterwards we give the **SUS** questionnaire for a comparable usability score, and do a short interview about what confused them.
+
+          **Why.** Think-aloud reveals *why* users struggle. Task success, time and errors show effectiveness and efficiency, and SUS measures satisfaction, so together they cover the ISO usability definition. We get **informed consent** and collect no unnecessary personal data.
+
+          *(≈150 ord)*
+        rubric:
+          - [1, 'Fornuftige deltakere (målgruppe, antall, rekruttering) og realistiske oppgaver']
+          - [1, 'Relevante data og mål (suksess, tid, feil, think aloud, SUS/NASA-TLX, intervju)']
+          - [1, 'Begrunner valgene faglig (f.eks. kobling til effectiveness/efficiency/satisfaction, etikk)']
+
+      - label: "27 · Cognitive aspects in design"
+        type: langsvar
+        words: 150
+        topics: [aapne, l12-kognisjon]
+        prompt: |
+          A train-station ticket machine causes many errors: travellers forget to take their card after paying, often choose the wrong ticket type from a long list of similar-looking buttons, and do not notice a small warning text in the corner when the machine runs out of paper. Suggest three improvements, each based on a concept from the lecture on cognitive aspects (perception, memory, attention). (max 150 words)
+        solution: |
+          1. **Forgotten card: clean-up actions.** Once the goal (getting the ticket) is reached, people forget clean-up actions. The machine should return the card *before* printing the ticket, as ATMs do, and show a clear "Take your card" message with a sound.
+
+          2. **Wrong ticket type: Gestalt principles and recognition.** Group the buttons with **proximity** (extra space between "Single" and "Return" groups) and **similarity** (same colour for one category). Use clear, distinct labels and icons, so travellers **recognise** the right option instead of recalling the difference. Show the chosen ticket and price before payment (reminding of the goal).
+
+          3. **Unnoticed warning: peripheral vision.** Peripheral vision sees movement but not detail, so a small text in the corner is missed. Show the warning in the centre, where the user is looking, *before* payment starts, possibly with a short animation or sound.
+
+          *(≈150 ord)*
+        rubric:
+          - [1, 'Første forbedring er konkret og knyttet riktig til et kognitivt begrep (f.eks. clean-up actions, korttidsminne)']
+          - [1, 'Andre forbedring er konkret og knyttet riktig til et begrep (f.eks. Gestalt, recognition vs. recall, distinctiveness)']
+          - [1, 'Tredje forbedring er konkret og knyttet riktig til et begrep (f.eks. perifert syn, selective attention)']

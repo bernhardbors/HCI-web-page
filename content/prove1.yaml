@@ -1,0 +1,435 @@
+id: prove1
+title: Prøveeksamen 1
+short: Prøve 1
+kind: prove
+order: 1
+duration_min: 180
+featured: Start her
+blurb: Fullt sett i årets format. 24 flervalg fordelt på forelesningene og 3 åpne oppgaver (designmetode, evalueringsmetode, prototyping).
+note: |
+  Et nytt sett i samme format som årets eksamen: 24 flervalg (1 poeng) og 3 åpne oppgaver (3 poeng, maks 150 ord), fordelt på forelesningene slik *Exam Contents* sier. Oppgavene er laget for denne siden. Ta den gjerne i eksamensmodus med tidtaker. Ordgrensen for i år er ikke kunngjort, så vi bruker 150.
+sections:
+  - title: Multiple-choice questions (1 point when correct)
+    tasks:
+      - label: "1 · Introduction: Interaction design"
+        topics: [l01-intro]
+        prompt: |
+          Which definition of interaction design (IxDA) was presented in the first lecture?
+        options:
+          - text: Interaction design defines the structure and behaviors of interactive products and services, and user interactions with those products and services.
+            correct: true
+            why: IxDA-definisjonen. Struktur og *oppførsel*, ikke bare utseende.
+          - text: "Interaction design defines the visual style of products and services, such as colours, typography and logos, so that they look attractive to users."
+            why: For snevert. Interaksjonsdesign handler om oppførsel og interaksjon.
+          - text: "Interaction design implements the structure and code of interactive products and services, for example user interfaces built in HTML and JavaScript."
+            why: Implementering, ikke design.
+          - text: "Interaction design measures how users interact with products and services by analysing usage logs and statistics after release."
+            why: En analysemetode.
+
+      - label: "2 · Introduction: Design principles"
+        topics: [l01-intro]
+        prompt: |
+          A company uses the same button styles, icons and wording across its web, iOS and Android apps, so users who know one app quickly learn the others. Which design principle is this?
+        options:
+          - text: Consistency
+            correct: true
+            why: Et felles designspråk øker learnability og fjerner forvirring.
+          - text: Feedback
+            why: Feedback handler om respons på handlinger.
+          - text: Constraints
+            why: Constraints begrenser handlinger.
+          - text: Visibility
+            why: Visibility handler om at handlinger er synlige.
+
+      - label: "3 · UX: Definitions"
+        topics: [l02-ux]
+        prompt: |
+          A customer reads reviews and watches videos of a smartwatch before buying it, and already feels excited about it. According to ISO 9241-210, is this part of the user experience?
+        options:
+          - text: Yes, because UX includes perceptions and responses resulting from anticipated use.
+            correct: true
+            why: UX dekker forventet bruk, og følelser før, under og etter bruk.
+          - text: "No, because UX only covers perceptions and responses that occur while the user is actually interacting with the product."
+            why: ISO nevner uttrykkelig anticipated use.
+          - text: "No, because UX concerns effectiveness, efficiency and satisfaction, which can only be measured during use."
+            why: UX er bredere enn usability.
+          - text: "Only if the customer later confirms the feeling in a satisfaction questionnaire such as SUS after use."
+            why: Ikke relevant.
+
+      - label: "4 · UX: Hedonic and pragmatic quality"
+        topics: [l02-ux]
+        prompt: |
+          A note-taking app is fast and easy to use for writing and finding notes. Users say it helps them get their tasks done but feels "boring and soulless". In Hassenzahl's terms, the app has:
+        options:
+          - text: high pragmatic quality but low hedonic quality
+            correct: true
+            why: Støtter do-goals godt, men ikke be-goals (stimulering, å føle seg spesiell).
+          - text: high hedonic quality but low pragmatic quality
+            why: Motsatt.
+          - text: high hedonic and high pragmatic quality
+            why: «Boring and soulless» tyder på lav hedonisk kvalitet.
+          - text: no user experience at all
+            why: All bruk gir en UX.
+
+      - label: "5 · UX: Motor-goals"
+        topics: [l02-ux]
+        prompt: |
+          In Hassenzahl's three-level model, "tapping the green call button" when making a phone call is an example of a:
+        options:
+          - text: motor-goal
+            correct: true
+            why: Den konkrete handlingen (How).
+          - text: do-goal
+            why: «Ringe noen» er do-goalet.
+          - text: be-goal
+            why: Et be-goal kunne være «being related to others».
+          - text: environmental requirement
+            why: Et kravbegrep.
+
+      - label: "6 · Requirements: Data requirements"
+        topics: [l03-krav]
+        prompt: |
+          "The app must store users' names, profile photos and a history of their workouts, including GPS tracks." What type of requirement is this mainly?
+        options:
+          - text: Data requirement
+            correct: true
+            why: Hvilke data som lagres, og hvordan de er (media, personlige data).
+          - text: Environmental requirement
+            why: Handler om brukskonteksten.
+          - text: User characteristics
+            why: Handler om hvem brukerne er.
+          - text: Non-functional requirement
+            why: Handler om hvordan systemet yter.
+
+      - label: "7 · Requirements: Workshops"
+        topics: [l03-krav]
+        prompt: |
+          Early in a project, a team invites stakeholders to an activity whose goal is divergent thinking: producing a high volume of diverse concepts. This is best described as:
+        options:
+          - text: an ideation workshop
+            correct: true
+            why: Ideation workshop har fokus på divergent tenkning og mange ulike ideer.
+          - text: an evaluation and validation workshop
+            why: Brukes til å samle tilbakemeldinger og planlegge testing.
+          - text: a structured interview
+            why: Faste spørsmål, én person.
+          - text: web analytics
+            why: Bruksstatistikk.
+
+      - label: "8 · Research methods: Quota sampling"
+        topics: [l04-metoder]
+        prompt: |
+          A researcher recruits participants at a shopping centre until she has exactly 20 people under 30 and 20 people over 60, without random selection. Which sampling method is this?
+        options:
+          - text: Quota sampling
+            correct: true
+            why: Personer som passer bestemte kriterier, til hver kvote er fylt. Ikke tilfeldig.
+          - text: Stratified sampling
+            why: Stratified trekker tilfeldig fra hvert stratum.
+          - text: Snowball sampling
+            why: Deltakerne rekrutterer ikke andre.
+          - text: Systematic sampling
+            why: Ikke hver N-te person.
+
+      - label: "9 · Research methods: Formative vs. summative"
+        topics: [l04-metoder]
+        prompt: |
+          According to the lecture on research methods, which statement is correct?
+        options:
+          - text: Qualitative methods are more common in formative stages; quantitative methods are often used in summative stages.
+            correct: true
+            why: Formativt betyr å forstå og forme. Summativt betyr å måle hvor godt systemet presterer.
+          - text: "Quantitative methods are more common in formative stages; qualitative methods are often used in summative stages."
+            why: De brukes mest summativt.
+          - text: "Formative and summative stages always use the same methods, only with a different number of participants."
+            why: "Forelesningen skilte tydelig: kvalitativt er vanligst formativt, kvantitativt summativt."
+          - text: "Summative research means exploring the field before design, while formative research measures the finished system."
+            why: Det beskriver formativ, utforskende forskning.
+
+      - label: "10 · Tangibles: Actuated interfaces"
+        topics: [l05-tangible]
+        prompt: |
+          WaddleWalls is a swarm of robotic partitions that can change height and position to reconfigure an office. Compared with a conventional tangible user interface, what is special about such actuated interfaces?
+        options:
+          - text: The system can physically move the objects itself, so interaction goes both ways between user and space.
+            correct: true
+            why: Aktuerte TUI-er kan endre den fysiske verden selv.
+          - text: "They replace physical objects with graphical widgets, so users no longer need to touch anything."
+            why: "Motsatt. TUI-er og aktuerte grensesnitt er fysiske."
+          - text: "They only work inside virtual reality, where the partitions are simulated rather than physical."
+            why: WaddleWalls brukes i virkelige kontorer.
+          - text: "They are passive objects that users must move by hand, just like conventional furniture."
+            why: "Det er nettopp problemet WaddleWalls løser. Systemet flytter veggene selv."
+
+      - label: "11 · Tangibles: Prototyping"
+        topics: [l05-tangible]
+        prompt: |
+          Which is a typical limitation of high-fidelity prototypes compared with low-fidelity prototypes?
+        options:
+          - text: They take more time and money to make, and designers become reluctant to change them.
+            correct: true
+            why: Hi-fi er dyrt, og man blir knyttet til det man har brukt tid på.
+          - text: "They cannot be shown to users, because they are only meant for developers and stakeholders."
+            why: De egner seg godt for brukertesting.
+          - text: "They look so different from the final product that users cannot understand what to do."
+            why: Det beskriver low-fi.
+          - text: "They can only be made with paper, cards and sketches, which limits what can be tested."
+            why: Papir er low-fi.
+
+      - label: "12 · Interfaces: Interaction types"
+        topics: [l06-interaksjon]
+        prompt: |
+          A user asks a chatbot "What are the opening hours?", the chatbot replies, and the user asks a follow-up question. Which interaction type dominates?
+        options:
+          - text: Conversing
+            correct: true
+            why: Systemet er en samtalepartner som svarer tur for tur.
+          - text: Manipulating
+            why: Ingen objekter manipuleres.
+          - text: Exploring
+            why: Ingen bevegelse gjennom et rom.
+          - text: Responding
+            why: Det er brukeren som starter.
+
+      - label: "13 · Interfaces: Problem space"
+        topics: [l06-interaksjon]
+        prompt: |
+          A team assumes that "elderly users want a voice assistant for banking" and immediately starts designing one. According to the lecture on conceptualising interaction, what is the main problem?
+        options:
+          - text: They make an unverified assumption instead of first exploring the problem space and checking their claims.
+            correct: true
+            why: «Challenge your assumptions. Verify your claims.»
+          - text: "They should have started by choosing the interaction type, since voice is only suitable for younger users."
+            why: Ikke poenget.
+          - text: "They have ignored that voice interfaces cannot meet the non-functional security requirements of banking."
+            why: Feil.
+          - text: "They have defined too few design goals; a good concept needs as many design goals as possible."
+            why: Forelesningen advarte mot for mange designmål, ikke for få.
+
+      - label: "14 · Evaluation: Heuristic evaluation"
+        topics: [l07-evaluering]
+        prompt: |
+          A startup has a clickable prototype but no budget or time to recruit users this week. Which evaluation method is most suitable now?
+        options:
+          - text: Heuristic evaluation by a few evaluators using Nielsen's 10 heuristics
+            correct: true
+            why: Rask og billig inspeksjon uten brukere.
+          - text: A longitudinal field study
+            why: Tar lang tid og krever brukere.
+          - text: Large-scale A/B testing
+            why: Krever et live produkt og mange brukere.
+          - text: A between-groups controlled experiment with 40 participants
+            why: Krever mange deltakere.
+
+      - label: "15 · Evaluation: Field studies"
+        topics: [l07-evaluering]
+        prompt: |
+          According to the lecture, when is a field study especially appropriate?
+        options:
+          - text: Where the context of use is crucial and for longitudinal studies
+            correct: true
+            why: Naturlige omgivelser, og bruk over tid er mulig.
+          - text: When you need specialist equipment and an uninterrupted environment
+            why: Det er fordelene med lab.
+          - text: When the system location is dangerous
+            why: Da passer lab bedre.
+          - text: When you want full control over all variables
+            why: Det får man i lab.
+
+      - label: "16 · HCI projects: HaptiColor"
+        topics: [l09-prosjekter]
+        prompt: |
+          In HaptiColor's final experiment, colour-blind participants did colour tasks with and without the haptic wristband. Which task improved most with HaptiColor?
+        options:
+          - text: Finding the colour that is farthest away (comparing colours)
+            correct: true
+            why: 62 % uten mot 94 % med. Sammenligning hadde ingen løsning fra før.
+          - text: "Finding the shirt with the same colour (distinguishing colours)"
+            why: Allerede høy uten (94 %) og 100 % med.
+          - text: "Finding the shirt with the closest colour (comparing neighbouring colours)"
+            why: "Forbedret fra 73 % til 97 %, men den største forbedringen var for fjerneste farge (62 % → 94 %)."
+          - text: "None of the tasks; accuracy was the same with and without the wristband"
+            why: Alle forbedret seg.
+
+      - label: "17 · HCI projects: Survey design"
+        topics: [l09-prosjekter]
+        prompt: |
+          In the "AI Eyes on the Road" survey, participants rated perceived capability, risk, transparency and acceptance on 7-point Likert scales. These four measures are:
+        options:
+          - text: the dependent variables
+            correct: true
+            why: Det som måles. Region og overvåkingsmodus er de uavhengige variablene.
+          - text: the independent variables
+            why: Region og modus.
+          - text: controlled variables
+            why: Kjønn og alder ble brukt som kovariater.
+          - text: sampling strategies
+            why: Ikke relevant.
+
+      - label: "18 · VR/AR: CAVE"
+        topics: [l11-vr1]
+        prompt: |
+          Which statement about a CAVE system is correct?
+        options:
+          - text: Projectors display the virtual world on three to six walls of a room, so the room becomes the display.
+            correct: true
+            why: Cruz-Neira et al. (1992).
+          - text: "It is a head-mounted display with full occlusion, so the user only sees the virtual world through two small screens."
+            why: Et HMD bæres på hodet.
+          - text: "It is a smartphone-based AR app that overlays virtual objects on the camera image of the room."
+            why: Feil.
+          - text: "It is a haptic glove that measures finger bend and gives force feedback when touching virtual objects."
+            why: Feil.
+
+      - label: "19 · VR/AR: Body ownership"
+        topics: [l11-vr1]
+        prompt: |
+          Users in VR learned to control an avatar with extra limbs, such as an eight-limbed lobster. This phenomenon is called:
+        options:
+          - text: homuncular flexibility
+            correct: true
+            why: Hjernen lærer å styre ikke-menneskelige kropper (Won et al., 2015).
+          - text: the Proteus effect
+            why: Avatarens utseende påvirker atferden.
+          - text: plausibility illusion
+            why: Illusjonen av at hendelsene er ekte.
+          - text: cybersickness
+            why: Ubehag og kvalme.
+
+      - label: "20 · Cognition: Proximity"
+        topics: [l12-kognisjon]
+        prompt: |
+          A registration form shows ten input fields with equal spacing. Users struggle to see that the first five are about "Personal details" and the last five about "Payment". Without adding text, what is the simplest fix based on Gestalt principles?
+        options:
+          - text: Add extra space between the two groups of fields.
+            correct: true
+            why: Proximity. Det som står nær hverandre, oppfattes som en gruppe.
+          - text: Make all fields red.
+            why: Gir ingen gruppering.
+          - text: Use a different font for every field.
+            why: Gir rot, ikke struktur.
+          - text: Animate the payment fields continuously.
+            why: Distraherende.
+
+      - label: "21 · Cognition: Recognition and recall"
+        topics: [l12-kognisjon]
+        prompt: |
+          Why are graphical buttons and menus usually easier for beginners than typing console commands?
+        options:
+          - text: Recognising an option that is visible is easier than recalling a command from memory.
+            correct: true
+            why: Recognition rather than recall.
+          - text: "Beginners prefer modes, so the same key can have different effects depending on the state."
+            why: Moduser gir feil.
+          - text: "Buttons load faster than console commands, which reduces the waiting time for the user."
+            why: Ikke poenget.
+          - text: "Console commands violate the Gestalt law of closure, because text lines are perceived as incomplete shapes."
+            why: Ikke relevant.
+
+      - label: "22 · Cognition: Flow"
+        topics: [l12-kognisjon]
+        prompt: |
+          According to Csikszentmihalyi, "flow" is:
+        options:
+          - text: a mental state of complete absorption in the current experience
+            correct: true
+            why: Definisjonen fra forelesningen.
+          - text: the movement of the eyes in an F-pattern
+            why: Øyebevegelser.
+          - text: a type of interaction where the system starts the dialogue
+            why: Det er responding.
+          - text: the speed of information through a network
+            why: Feil.
+
+      - label: "23 · VR/AR in use: Medical VR"
+        topics: [l14-vr2]
+        prompt: |
+          VR rehabilitation systems (e.g. with an omnidirectional treadmill) are mainly used to:
+        options:
+          - text: motivate and track repeated exercises such as balance, gait and range of motion
+            correct: true
+            why: Rehabilitering som beskrevet i forelesningen.
+          - text: "replace physiotherapists completely, since patients can train alone without any follow-up"
+            why: Feil.
+          - text: "let patients experience the news from a first-person perspective (immersive journalism)"
+            why: Det er immersiv journalistikk.
+          - text: "train soldiers and desensitise them before deployment"
+            why: "Det er militær bruk, ikke rehabilitering."
+
+      - label: "24 · VR/AR in use: Ethics"
+        topics: [l14-vr2]
+        prompt: |
+          VR headsets record gaze, face, hand and body movement. Which ethical concern from the lecture does this relate to most directly?
+        options:
+          - text: Body data
+            correct: true
+            why: Et av de seks prinsippene under «more than consent».
+          - text: Plausibility
+            why: Et presence-begrep.
+          - text: Locomotion
+            why: Bevegelse i VR.
+          - text: Stereoscopy
+            why: Dybdesyn.
+
+  - title: Open-ended questions (max 3 points per question)
+    tasks:
+      - label: "25 · Justify your design method(s)"
+        type: langsvar
+        words: 150
+        project: true
+        topics: [aapne, l01-intro]
+        prompt: |
+          In your semester assignment, you designed a prototype. Describe the design method(s) you applied and explain why they were suitable for your project. (max 150 words)
+        solution: |
+          *Eksempelsvar for et tenkt prosjekt (en app for å booke grupperom). Bytt ut detaljene med ditt eget prosjekt.*
+
+          We used **user-centred design** in an **iterative** process. First we explored the problem space: we analysed the existing booking system against Nielsen's heuristics and interviewed four students. The findings became a **persona** ("Mia, 22, books rooms on her phone between lectures") and user stories.
+
+          We then sketched three **low-fidelity** alternatives on paper and discussed them against the persona's goals, before building a **high-fidelity** clickable prototype in Figma.
+
+          **Why:** UCD kept decisions grounded in real students' goals and context rather than our own assumptions. The persona made it easy to compare alternatives. Starting with cheap paper sketches allowed us to explore several concepts and discard weak ones quickly. The hi-fi prototype was necessary for realistic testing, and after testing it we iterated on the confirmation screen.
+
+          *(≈145 ord)*
+        rubric:
+          - [1, 'Navngir designmetoder presist (UCD, iterativ design, personas, low/high-fi …)']
+          - [1, 'Beskriver konkret hvordan metodene ble brukt i prosjektet']
+          - [1, 'Begrunner hvorfor metodene passet, med faglige argumenter']
+
+      - label: "26 · Justify your evaluation method(s)"
+        type: langsvar
+        words: 150
+        project: true
+        topics: [aapne, l07-evaluering]
+        prompt: |
+          In your semester assignment, you evaluated an existing application and/or your own prototype. Which evaluation method(s) did you use, how did you apply them, and why were they appropriate? (max 150 words)
+        solution: |
+          *Eksempelsvar for et tenkt prosjekt. Bytt ut detaljene med ditt eget.*
+
+          We first did a **heuristic evaluation** of the existing booking app. Three group members independently checked it against **Nielsen's 10 heuristics** and then merged and ranked the problems. This was cheap, fast and needed no users, so it suited the early analysis phase. We found, for example, poor visibility of system status after booking.
+
+          Later we ran **usability tests with think-aloud** on our Figma prototype. Five students did three realistic tasks while explaining what they were thinking, and afterwards they filled in the **SUS** questionnaire. Think-aloud with real users shows *why* people struggle, which experts can miss, and SUS gave a comparable score.
+
+          Combining the methods (**triangulation**) made the findings more reliable. A limitation was the small convenience sample of fellow students.
+
+          *(≈145 ord)*
+        rubric:
+          - [1, 'Navngir evalueringsmetoder presist (heuristic evaluation, cognitive walkthrough, think aloud, SUS, NASA-TLX …)']
+          - [1, 'Beskriver konkret hvordan de ble brukt (hvem, hvor mange, oppgaver, artefakt)']
+          - [1, 'Begrunner hvorfor metodene passet, gjerne med en begrensning eller triangulering']
+
+      - label: "27 · Prototyping in practice"
+        type: langsvar
+        words: 150
+        topics: [aapne, l09-prosjekter, l05-tangible]
+        prompt: |
+          Your group is designing a new app for booking study rooms at the university. Describe how you would use low-fidelity and high-fidelity prototypes at different stages of the design process. For each type, give one concrete example method, one advantage and one limitation. (max 150 words)
+        solution: |
+          **Early stage: low-fidelity.** We would make **paper prototypes** of the booking flow, and maybe a storyboard showing a student booking a room between lectures. We would test them with a few students, with one of us acting as "the computer". *Advantage:* very cheap and fast, so we can try several alternatives and change them on the spot, and users comment on the concept and flow rather than colours. *Limitation:* it cannot show real interaction details, timing or visual design, and a human has to simulate the system.
+
+          **Later stage: high-fidelity.** When the concept is stable, we would build a **clickable Figma prototype** with real layout, wording and transitions. *Advantage:* it supports realistic usability tests (task time, errors, SUS) and convinces stakeholders. *Limitation:* it takes longer to build, we become reluctant to change it, and users may focus on surface details.
+
+          *(≈150 ord)*
+        rubric:
+          - [1, 'Riktig plassering i prosessen (low-fi tidlig, hi-fi senere) med konkrete eksempelmetoder']
+          - [1, 'En relevant fordel og en begrensning for low-fi']
+          - [1, 'En relevant fordel og en begrensning for hi-fi']

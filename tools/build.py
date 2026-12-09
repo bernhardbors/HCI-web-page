@@ -40,7 +40,7 @@ def check_text(where, s):
 
 
 def load_sets():
-    files = sorted(SRC.glob("*.yaml")) + sorted((SRC / "tema").glob("*.yaml"))
+    files = [f for f in sorted(SRC.glob("*.yaml")) if f.name != "flashcards.yaml"] + sorted((SRC / "tema").glob("*.yaml"))
     return [(f, yaml.safe_load(f.read_text())) for f in files]
 
 

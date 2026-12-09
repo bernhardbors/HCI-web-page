@@ -1,0 +1,189 @@
+id: tema-aapne
+title: "Åpne oppgaver: prosjekt, design og drøfting"
+short: "Åpne oppgaver"
+kind: temasett
+topic: aapne
+order: 0
+blurb: 9 nye åpne oppgaver (prosjekt, kravinnsamling, konseptuell modell, XR, etikk) med eksempelsvar og poengmal, pluss alle åpne oppgaver fra H22–H25.
+note: |
+  Øv på de åpne oppgavene: skriv svaret på engelsk med ordteller, og se et eksempelsvar og en poengmal etterpå. Du kan rette deg selv eller gratis med Claude. Oppgavene merket med prosjektet blir best hvis du først fyller ut [prosjektkortet](prosjekt.html). Les [oppskriften for et godt svar](manual.html#open-howto) først. Til slutt i settet ligger alle de åpne oppgavene fra tidligere eksamener.
+sections:
+  - title: Om gruppeprosjektet
+    intro: |
+      Foreleser har sagt at to av de tre åpne oppgavene trolig handler om design- og evalueringsmetoden i prosjektet. Bytt ut detaljene i eksempelsvarene med det dere faktisk gjorde.
+    tasks:
+      - label: "1 · Justify your design method(s)"
+        type: langsvar
+        words: 150
+        project: true
+        topics: [aapne, l01-intro]
+        prompt: |
+          In your semester assignment, you designed a prototype. Which design method(s) did you apply, and why? (max 150 words)
+        solution: |
+          *Eksempelsvar for et tenkt prosjekt (redesign av påmelding i en løpeklubb-app).*
+
+          We followed a **user-centred, iterative** process structured by the **Double Diamond**. In *discover/define* we did a competitive analysis of three apps and four semi-structured interviews, and summarised the insights as a **persona** and **user stories**. In *develop* we sketched three **low-fidelity** paper alternatives and chose one in a design workshop. In *deliver* we built a **high-fidelity** Figma prototype, which we tested and then improved.
+
+          **Why:** UCD grounds decisions in real users' goals and context instead of our own assumptions. The Double Diamond made us understand the problem before committing to a solution ("design the right thing, then the thing right"). Starting low-fi let us explore and discard ideas cheaply, while hi-fi was needed for realistic testing. Iteration meant that problems found in testing (e.g. a hidden cancel button) were fixed in the next version.
+        rubric:
+          - [1, 'Navngir designmetoder presist med kursbegreper']
+          - [1, 'Beskriver konkret hvordan de ble brukt i prosjektet']
+          - [1, 'Begrunner faglig hvorfor de passet']
+
+      - label: "2 · Justify your evaluation method(s)"
+        type: langsvar
+        words: 150
+        project: true
+        topics: [aapne, l07-evaluering]
+        prompt: |
+          In your semester assignment, you evaluated an existing application and/or your own prototype. Which evaluation method(s) did you use, and why? (max 150 words)
+        solution: |
+          *Eksempelsvar for et tenkt prosjekt.*
+
+          To evaluate the existing app, we used a **heuristic evaluation**. Three of us independently inspected it against **Nielsen's 10 heuristics** and merged the problems by severity. It is fast, cheap and needs no users, and 5–6 evaluators can find most problems, so it suited an early analysis. Its weakness is that experts are not real users.
+
+          We therefore tested our prototype with **usability testing and think-aloud**. Five members of the target group did three realistic tasks while thinking aloud, and we noted task success and errors. Afterwards they filled in **SUS**. Think-aloud shows *why* users struggle, and SUS gives a comparable satisfaction score.
+
+          Using an inspection method and a user-based method together (**triangulation**) gave more reliable findings than either alone.
+        rubric:
+          - [1, 'Navngir evalueringsmetoder presist']
+          - [1, 'Beskriver konkret hvordan de ble brukt (hvem, hvor mange, oppgaver)']
+          - [1, 'Begrunner faglig hvorfor de passet, gjerne med en begrensning']
+
+      - label: "3 · Usability and UX goals in your project"
+        type: langsvar
+        words: 150
+        project: true
+        topics: [aapne, l02-ux, l01-intro]
+        prompt: |
+          Describe one usability goal and one user experience goal that were important for your prototype, and explain how you checked whether the prototype met them. (max 150 words)
+        solution: |
+          *Eksempelsvar for et tenkt prosjekt.*
+
+          **Usability goal: learnability.** First-time club members should be able to sign up for an event without help. We checked this with a **cognitive walkthrough** of the sign-up task, asking the four questions for each action, and later with think-aloud tests. Four of five new users completed the task on their first attempt.
+
+          **UX goal: feeling related to others** (a be-goal, hedonic quality). Our runners wanted to feel part of the club, so we showed who else had joined each run. We checked this in short interviews after the tests, where users said that seeing friends' names made them more motivated to join. We also used the hedonic items of **AttrakDiff**.
+
+          The usability goal concerns the pragmatic do-goal (signing up). The UX goal concerns *why* people use the app at all.
+        rubric:
+          - [1, 'Riktig usability goal (effectiveness, efficiency, safety, utility, learnability, memorability), konkretisert']
+          - [1, 'Riktig UX goal (hedonisk, be-goal, desirable aspect …), konkretisert']
+          - [1, 'Fornuftig metode for å sjekke hvert mål']
+
+      - label: "4 · Heuristics in your project"
+        type: langsvar
+        words: 150
+        project: true
+        topics: [aapne, l07-evaluering]
+        prompt: |
+          Choose three of Nielsen's ten usability heuristics. For each, show how the application you evaluated violated it, or how your prototype supports it. (max 150 words)
+        solution: |
+          *Eksempelsvar for et tenkt prosjekt.*
+
+          1. **Visibility of system status.** The original app gave no feedback after signing up for a run, so users pressed the button several times. Our prototype shows a confirmation card and adds the run to "My runs".
+          2. **User control and freedom.** In the original app, cancelling required a phone call to the organiser. Our prototype offers "Cancel sign-up" directly on the event, with an undo option for 10 seconds.
+          3. **Recognition rather than recall.** The original app required users to type the event code from an e-mail. Our prototype lists upcoming events with names, dates and map thumbnails, so users recognise the run instead of recalling a code.
+
+          These were the three most severe problems in our heuristic evaluation, so they guided the redesign.
+        rubric:
+          - [1, 'Tre riktig navngitte heuristikker']
+          - [1, 'Konkrete, korrekte eksempler på brudd eller støtte']
+          - [1, 'Viser forståelse av hva heuristikkene betyr, og kobler til designet']
+
+  - title: Krav og design
+    tasks:
+      - label: "5 · Requirements for a medication app"
+        type: langsvar
+        words: 150
+        topics: [aapne, l03-krav]
+        prompt: |
+          A municipality wants an app that helps elderly people living at home remember to take their medication. Write two functional requirements, one non-functional requirement, one environmental requirement and one user story for the app. Briefly explain which method you would use to gather such requirements, and why. (max 150 words)
+        solution: |
+          - **Functional:** (1) The app must remind the user with sound and vibration when a dose is due. (2) The user must be able to confirm "taken" with one tap, and a relative is notified if no confirmation is given within one hour.
+          - **Non-functional:** Reminders must be delivered within one minute of the scheduled time, and the text must be at least 18 pt.
+          - **Environmental:** Used at home, often alone, sometimes in poor lighting and with hearing aids. The phone may be in another room.
+          - **User story:** As an elderly user with poor eyesight, I want a large, clear "Taken" button so that I can confirm my dose without help.
+
+          **Method:** **contextual inquiry** (observation and interview in users' homes). It reveals real routines, the physical environment and unconscious habits that a survey would miss. I would combine it with interviews of relatives and home-care nurses (**triangulation**).
+        rubric:
+          - [1, 'Riktige og spesifikke funksjonelle og ikke-funksjonelle krav']
+          - [1, 'Riktig environmental requirement og user story i riktig format']
+          - [1, 'Fornuftig kravinnsamlingsmetode med faglig begrunnelse']
+
+      - label: "6 · Conceptual model for a car-sharing app"
+        type: langsvar
+        words: 150
+        topics: [aapne, l06-interaksjon]
+        prompt: |
+          Describe a conceptual model for a neighbourhood car-sharing app: suggest an interface metaphor, the main concepts and their relationships, and what users can do. Mention one benefit and one risk of your chosen metaphor. (max 150 words)
+        solution: |
+          **Metaphor:** a *shared garage with a key cabinet*. Each car has a "key" that you borrow for a time slot and return.
+
+          **Concepts and relationships:** *Member* (owner or borrower), *Car* (belongs to one owner, located at a spot), *Time slot*, *Booking* (one member + one car + one slot), *Key* (digital, valid only during the booking), *Trip log* (fuel and km, linked to a booking).
+
+          **User experience (actions):** browse cars on a map or calendar, book a slot, unlock the car with the digital key, end the trip and "return the key", and rate the car's condition.
+
+          **Benefit:** the key-cabinet metaphor is familiar, so it is easy to understand that only one person can have a car at a time and must return it.
+
+          **Risk:** the metaphor breaks down for digital features with no physical equivalent, such as extending a booking remotely or sharing the key with a passenger. Users might not expect these features.
+        rubric:
+          - [1, 'Passende metafor med fordel og risiko']
+          - [1, 'Konsepter og relasjoner er tydelige og logiske']
+          - [1, 'Beskriver hva brukeren kan gjøre (koblet til konseptene)']
+
+      - label: "7 · Research plan"
+        type: langsvar
+        words: 150
+        topics: [aapne, l04-metoder]
+        prompt: |
+          A team is designing a study-planning app for students with ADHD. Propose a research plan with a sampling strategy, one qualitative method and one quantitative method. Justify each choice. (max 150 words)
+        solution: |
+          **Sampling:** **purposive sampling** through student-health services and ADHD student associations, possibly followed by **snowball sampling**. The group is specific and not listed in any register, so random sampling would not reach them.
+
+          **Qualitative (formative): diary study plus interviews.** For two weeks, 8–10 participants log when planning fails or succeeds, followed by semi-structured interviews. This captures behaviour *over time and in context* (exam periods, distractions) and explains *why* existing tools fail. The data would be analysed with **thematic analysis**.
+
+          **Quantitative (summative): a within-subjects experiment** comparing the prototype with the students' current tool. We measure task completion, errors and **NASA-TLX** workload. Within-subjects requires fewer participants, which matters for a hard-to-recruit group, and the order is counterbalanced to reduce learning effects.
+
+          We collect only necessary data and get **informed consent**, since health information is sensitive.
+        rubric:
+          - [1, 'Passende utvalgsstrategi med begrunnelse']
+          - [1, 'Passende kvalitativ metode med begrunnelse']
+          - [1, 'Passende kvantitativ metode med begrunnelse (og gjerne etikk)']
+
+  - title: XR og etikk
+    tasks:
+      - label: "8 · AR or VR for a museum"
+        type: langsvar
+        words: 150
+        topics: [aapne, l11-vr1, l14-vr2]
+        prompt: |
+          A history museum wants an XR experience about a Viking settlement. Would you recommend AR or VR? Justify your answer using concepts from the lectures (e.g. presence, immersion, comfort, accessibility) and give a concrete example of the experience. (max 150 words)
+        solution: |
+          I would recommend **VR**, possibly with a short AR element. The goal is to make visitors feel *present* in a place that no longer exists. Full occlusion in an HMD supports **place illusion**, and realistic events such as villagers reacting to you support **plausibility illusion**. AR can only add objects to the museum hall.
+
+          **Example:** a 6DoF VR experience where visitors walk through a reconstructed longhouse (room-scale or teleportation) and help prepare a meal with hand tracking.
+
+          **Concerns:** physical comfort comes first (Kelling's hierarchy), so I would keep sessions to about 5 minutes, use teleportation instead of continuous movement to avoid **cybersickness**, and include a seated option and subtitles for **accessibility**. Staff would help visitors who are blind to the room.
+
+          AR on visitors' phones, for example placing artefacts on the museum floor, could be a cheaper complement that more people can use at once.
+        rubric:
+          - [1, 'Tydelig anbefaling med riktig forståelse av AR vs. VR']
+          - [1, 'Bruker kursbegreper riktig (presence, immersion, cybersickness, tilgjengelighet …)']
+          - [1, 'Konkret og relevant eksempel']
+
+      - label: "9 · Ethics of an empathy VR documentary"
+        type: langsvar
+        words: 150
+        topics: [aapne, l14-vr2]
+        prompt: |
+          An NGO wants a VR documentary that lets users experience life in a refugee camp from a first-person perspective, to increase empathy and donations. Discuss two ethical concerns from the lectures and how designers could address them. (max 150 words)
+        solution: |
+          **1. Psychological harm and consent.** Strong **presence** means users can respond as if the situation were real, which can cause distress. Following **non-maleficence** and **informed consent**, designers should brief users about the content beforehand, let them stop at any time, and offer a debriefing afterwards.
+
+          **2. Representation and "improper distance".** Critics argue that VR as an "empathy machine" can create a false sense of *having been there*, reduce real lives to a short experience, or manipulate emotions (Nakamura, Nash). Designers should co-create the documentary with refugees, let them speak in their own voice, be transparent about what is staged, and avoid exaggerated suffering just to raise donations.
+
+          Research also suggests that VR mainly increases *emotional* rather than cognitive empathy, so the experience should be followed by factual information about what users can do.
+        rubric:
+          - [1, 'Første etiske bekymring er riktig og knyttet til kursbegreper']
+          - [1, 'Andre etiske bekymring er riktig og knyttet til kursbegreper']
+          - [1, 'Konkrete tiltak for å håndtere bekymringene']
