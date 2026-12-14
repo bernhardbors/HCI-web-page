@@ -124,7 +124,7 @@ function renderDist(topics, index) {
       const set = sets.find((s) => s.topic === t.id);
       return `<tr><td>${esc(t.name)}</td><td class="num">${t.freq}</td><td class="go">${t.manual ? `<a href="manual.html#${t.manual}">Les</a>` : ""}${set ? ` · <a href="eksamen.html?id=${set.id}&modus=ovelse">Øv</a>` : ""}</td></tr>`;
     })
-    .join("")}<tr class="sum"><td>Totalt (24 flervalg + 3 åpne)</td><td class="num">${lect.reduce((s, t) => s + t.freq, 0)}</td><td></td></tr></tbody></table></div>`;
+    .join("")}<tr class="sum"><td>Flervalg totalt (i tillegg kommer 3 åpne oppgaver, til sammen 30)</td><td class="num">${lect.reduce((s, t) => s + t.freq, 0)}</td><td></td></tr></tbody></table></div>`;
 }
 
 function renderRadar(runs, topics, index, manual, flash) {

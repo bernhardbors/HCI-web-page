@@ -259,7 +259,7 @@ function navHtml(cur) {
         .filter(([t]) => t._section === si)
         .map(
           ([t, i]) =>
-            `<button data-i="${i}" class="${i === cur ? "cur" : ""} ${isAnswered(t) ? "done" : ""}" title="${esc(t.label || t.id)} · ${t.points} p">${esc(t.id)}</button>`
+            `<button data-i="${i}" class="${i === cur ? "cur" : ""} ${isAnswered(t) ? "done" : ""}" title="${esc(t.label || t.id)} · ${t.points} p">${i + 1}</button>`
         )
         .join("")}</div></div>`
     )

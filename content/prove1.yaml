@@ -5,13 +5,14 @@ kind: prove
 order: 1
 duration_min: 180
 featured: Start her
-blurb: Fullt sett i årets format. 24 flervalg fordelt på forelesningene og 3 åpne oppgaver (designmetode, evalueringsmetode, prototyping).
+blurb: Fullt sett i årets format. 27 flervalg fordelt på forelesningene og 3 åpne oppgaver (designmetode, evalueringsmetode, prototyping).
 note: |
-  Et nytt sett i samme format som årets eksamen: 24 flervalg (1 poeng) og 3 åpne oppgaver (3 poeng, maks 150 ord), fordelt på forelesningene slik *Exam Contents* sier. Oppgavene er laget for denne siden. Ta den gjerne i eksamensmodus med tidtaker. Ordgrensen for i år er ikke kunngjort, så vi bruker 150.
+  Et nytt sett i samme format som årets eksamen: 30 oppgaver, 27 flervalg (1 poeng, ca. 2,7 % på eksamen) og 3 åpne oppgaver (3 poeng, ca. 9 % på eksamen, maks 150 ord), med like mange flervalg per forelesning som *Exam Contents* sier. Oppgavene er laget for denne siden. Ta den gjerne i eksamensmodus med tidtaker. Ordgrensen for i år er ikke kunngjort, så vi bruker 150.
 sections:
   - title: Multiple-choice questions (1 point when correct)
     tasks:
-      - label: "1 · Introduction: Interaction design"
+      - id: '1'
+        label: "1 · Introduction: Interaction design"
         topics: [l01-intro]
         prompt: |
           Which of the following is the Interaction Design Association's (IxDA) definition of interaction design?
@@ -26,7 +27,8 @@ sections:
           - text: "Interaction design measures how users interact with products and services by analysing usage logs and statistics after release."
             why: En analysemetode.
 
-      - label: "2 · Introduction: Design principles"
+      - id: '2'
+        label: "2 · Introduction: Design principles"
         topics: [l01-intro]
         prompt: |
           A company uses the same button styles, icons and wording across its web, iOS and Android apps, so users who know one app quickly learn the others. Which design principle is this?
@@ -41,7 +43,24 @@ sections:
           - text: Visibility
             why: Visibility handler om at handlinger er synlige.
 
-      - label: "3 · UX: Definitions"
+      - id: '28'
+        label: "3 · Introduction: Utility"
+        topics: [l01-intro]
+        prompt: |
+          A photo-editing app is quick to learn and fast to use, but it lacks the cropping and red-eye tools that most of its users need. Which of Rogers, Sharp & Preece's usability goals does the app score lowest on?
+        options:
+          - text: "Utility"
+            correct: true
+            why: "Utility handler om at produktet har riktig funksjonalitet for det brukerne trenger."
+          - text: "Learnability"
+            why: "Appen er rask å lære."
+          - text: "Efficiency"
+            why: "Appen er rask å bruke."
+          - text: "Memorability"
+            why: "Ingenting tyder på at brukerne glemmer hvordan appen brukes."
+
+      - id: '3'
+        label: "4 · UX: Definitions"
         topics: [l02-ux]
         prompt: |
           A customer reads reviews and watches videos of a smartwatch before buying it, and already feels excited about it. According to ISO 9241-210, is this part of the user experience?
@@ -56,7 +75,8 @@ sections:
           - text: "Only if the customer later confirms the feeling in a satisfaction questionnaire such as SUS after use."
             why: Ikke relevant.
 
-      - label: "4 · UX: Hedonic and pragmatic quality"
+      - id: '4'
+        label: "5 · UX: Hedonic and pragmatic quality"
         topics: [l02-ux]
         prompt: |
           A note-taking app is fast and easy to use for writing and finding notes. Users say it helps them get their tasks done but feels "boring and soulless". In Hassenzahl's terms, the app has:
@@ -71,7 +91,8 @@ sections:
           - text: no user experience at all
             why: All bruk gir en UX.
 
-      - label: "5 · UX: Motor-goals"
+      - id: '5'
+        label: "6 · UX: Motor-goals"
         topics: [l02-ux]
         prompt: |
           In Hassenzahl's three-level model, "tapping the green call button" when making a phone call is an example of a:
@@ -86,7 +107,8 @@ sections:
           - text: environmental requirement
             why: Et kravbegrep.
 
-      - label: "6 · Requirements: Data requirements"
+      - id: '6'
+        label: "7 · Requirements: Data requirements"
         topics: [l03-krav]
         prompt: |
           "The app must store users' names, profile photos and a history of their workouts, including GPS tracks." What type of requirement is this mainly?
@@ -101,7 +123,8 @@ sections:
           - text: Non-functional requirement
             why: Handler om hvordan systemet yter.
 
-      - label: "7 · Requirements: Workshops"
+      - id: '7'
+        label: "8 · Requirements: Workshops"
         topics: [l03-krav]
         prompt: |
           Early in a project, a team invites stakeholders to an activity whose goal is divergent thinking: producing a high volume of diverse concepts. This is best described as:
@@ -116,7 +139,8 @@ sections:
           - text: web analytics
             why: Bruksstatistikk.
 
-      - label: "8 · Research methods: Quota sampling"
+      - id: '8'
+        label: "9 · Research methods: Quota sampling"
         topics: [l04-metoder]
         prompt: |
           A researcher recruits participants at a shopping centre until she has exactly 20 people under 30 and 20 people over 60, without random selection. Which sampling method is this?
@@ -131,7 +155,8 @@ sections:
           - text: Systematic sampling
             why: Ikke hver N-te person.
 
-      - label: "9 · Research methods: Formative vs. summative"
+      - id: '9'
+        label: "10 · Research methods: Formative vs. summative"
         topics: [l04-metoder]
         prompt: |
           Which statement about the use of research methods across the design process is correct?
@@ -146,7 +171,8 @@ sections:
           - text: "Summative research means exploring the field before design, while formative research measures the finished system."
             why: Det beskriver formativ, utforskende forskning.
 
-      - label: "10 · Tangibles: Actuated interfaces"
+      - id: '10'
+        label: "11 · Tangibles: Actuated interfaces"
         topics: [l05-tangible]
         prompt: |
           A research team builds robotic office partitions that can change their own height and position to reconfigure a workspace for meetings or focused work. Compared with a conventional tangible user interface, what is special about such actuated interfaces?
@@ -161,7 +187,8 @@ sections:
           - text: "They are passive objects that users must move by hand, just like conventional furniture."
             why: "Det er nettopp problemet WaddleWalls løser. Systemet flytter veggene selv."
 
-      - label: "11 · Tangibles: Prototyping"
+      - id: '11'
+        label: "12 · Tangibles: Prototyping"
         topics: [l05-tangible]
         prompt: |
           Which is a typical limitation of high-fidelity prototypes compared with low-fidelity prototypes?
@@ -176,7 +203,8 @@ sections:
           - text: "They can only be made with paper, cards and sketches, which limits what can be tested."
             why: Papir er low-fi.
 
-      - label: "12 · Interfaces: Interaction types"
+      - id: '12'
+        label: "13 · Interfaces: Interaction types"
         topics: [l06-interaksjon]
         prompt: |
           A user asks a chatbot "What are the opening hours?", the chatbot replies, and the user asks a follow-up question. Which interaction type dominates?
@@ -191,7 +219,8 @@ sections:
           - text: Responding
             why: Det er brukeren som starter.
 
-      - label: "13 · Interfaces: Problem space"
+      - id: '13'
+        label: "14 · Interfaces: Problem space"
         topics: [l06-interaksjon]
         prompt: |
           A team assumes that "elderly users want a voice assistant for banking" and immediately starts designing one. What is the main problem with this approach?
@@ -206,7 +235,8 @@ sections:
           - text: "They have defined too few design goals; a good concept needs as many design goals as possible."
             why: Forelesningen advarte mot for mange designmål, ikke for få.
 
-      - label: "14 · Evaluation: Heuristic evaluation"
+      - id: '14'
+        label: "15 · Evaluation: Heuristic evaluation"
         topics: [l07-evaluering]
         prompt: |
           A startup has a clickable prototype but no budget or time to recruit users this week. Which evaluation method is most suitable now?
@@ -221,7 +251,8 @@ sections:
           - text: A between-groups controlled experiment with 40 participants
             why: Krever mange deltakere.
 
-      - label: "15 · Evaluation: Field studies"
+      - id: '15'
+        label: "16 · Evaluation: Field studies"
         topics: [l07-evaluering]
         prompt: |
           In which situation is a field study especially appropriate?
@@ -236,7 +267,24 @@ sections:
           - text: When you want full control over all variables
             why: Det får man i lab.
 
-      - label: "16 · HCI projects: Haptic aids"
+      - id: '29'
+        label: "17 · Evaluation: Think aloud"
+        topics: [l07-evaluering]
+        prompt: |
+          In a usability test, participants say out loud what they are thinking while they book a train ticket on a prototype, and the evaluator notes where they hesitate. Which method is this, and what is a typical weakness?
+        options:
+          - text: "Think aloud; speaking while working can feel unnatural and may change how participants solve the task."
+            correct: true
+            why: "Think aloud viser *hvorfor* brukeren strever, men det å snakke kan påvirke atferden og er vanskelig under krevende oppgaver."
+          - text: "Cognitive walkthrough; it needs a large number of participants before the results become reliable."
+            why: "Cognitive walkthrough gjøres av eksperter som går gjennom handlingssekvensen, uten brukere."
+          - text: "Heuristic evaluation; the participants must learn Nielsen's ten heuristics before the test starts."
+            why: "Heuristisk evaluering gjøres av eksperter, ikke av testdeltakere."
+          - text: "NASA-TLX; it only records how many seconds participants need to finish each task."
+            why: "NASA-TLX er et spørreskjema om opplevd arbeidsbelastning og måler ikke tid."
+
+      - id: '16'
+        label: "18 · HCI projects: Haptic aids"
         topics: [l09-prosjekter]
         prompt: |
           A research team develops a vibrating wristband that encodes colours as positions on a colour wheel, so that colour-blind users can feel which colour an object has. Existing aids include recoloring apps, colour-filtering glasses and apps that name the colour under the phone camera. What is the main advantage of the wearable haptic approach for everyday use?
@@ -251,7 +299,8 @@ sections:
           - text: It shows patterns on top of colours, so users can read the colour from a large display.
             why: Mønsterkoding krever stort oppsett og skjerm.
 
-      - label: "17 · HCI projects: Survey design"
+      - id: '17'
+        label: "19 · HCI projects: Survey design"
         topics: [l09-prosjekter]
         prompt: |
           A survey study compares how people in China, Europe and the USA perceive three types of traffic surveillance. Every participant rates each surveillance type on perceived capability, risk, transparency and acceptance using 7-point Likert scales. In this study, the four ratings are:
@@ -266,7 +315,24 @@ sections:
           - text: sampling strategies
             why: Ikke relevant.
 
-      - label: "18 · VR/AR: CAVE"
+      - id: '30'
+        label: "20 · HCI projects: Counterbalancing"
+        topics: [l09-prosjekter]
+        prompt: |
+          In a survey study, participants from China, Europe and the USA each rated all three traffic-surveillance modes (conventional, AI-enhanced, AI + public shaming). The order of the three modes was counterbalanced across participants. Why?
+        options:
+          - text: "To avoid order effects, since surveillance mode was a within-subjects factor that everyone rated."
+            correct: true
+            why: "Når alle ser alle betingelser (within-subjects), kan rekkefølgen påvirke svarene. Motbalansering fordeler slike effekter jevnt."
+          - text: "To get the same number of participants in each region, since region was a between-subjects factor."
+            why: "Region er between-subjects, men motbalansering handler om rekkefølgen på betingelser, ikke gruppestørrelse."
+          - text: "To turn region into a within-subjects factor, so that every participant lived in all three regions."
+            why: "Region kan ikke manipuleres. Hver deltaker hører til én region."
+          - text: "To make statistical tests unnecessary, because counterbalanced data can be read directly from the means."
+            why: "Motbalansering erstatter ikke statistisk analyse (studien brukte mixed-effects-modeller)."
+
+      - id: '18'
+        label: "21 · VR/AR: CAVE"
         topics: [l11-vr1]
         prompt: |
           Which statement about a CAVE system is correct?
@@ -281,7 +347,8 @@ sections:
           - text: "It is a haptic glove that measures finger bend and gives force feedback when touching virtual objects."
             why: Feil.
 
-      - label: "19 · VR/AR: Body ownership"
+      - id: '19'
+        label: "22 · VR/AR: Body ownership"
         topics: [l11-vr1]
         prompt: |
           Users in VR learned to control an avatar with extra limbs, such as an eight-limbed lobster. This phenomenon is called:
@@ -296,7 +363,8 @@ sections:
           - text: cybersickness
             why: Ubehag og kvalme.
 
-      - label: "20 · Cognition: Proximity"
+      - id: '20'
+        label: "23 · Cognition: Proximity"
         topics: [l12-kognisjon]
         prompt: |
           A registration form shows ten input fields with equal spacing. Users struggle to see that the first five are about "Personal details" and the last five about "Payment". Without adding text, what is the simplest fix based on Gestalt principles?
@@ -311,7 +379,8 @@ sections:
           - text: Animate the payment fields continuously.
             why: Distraherende.
 
-      - label: "21 · Cognition: Recognition and recall"
+      - id: '21'
+        label: "24 · Cognition: Recognition and recall"
         topics: [l12-kognisjon]
         prompt: |
           Why are graphical buttons and menus usually easier for beginners than typing console commands?
@@ -326,7 +395,8 @@ sections:
           - text: "Console commands violate the Gestalt law of closure, because text lines are perceived as incomplete shapes."
             why: Ikke relevant.
 
-      - label: "22 · Cognition: Flow"
+      - id: '22'
+        label: "25 · Cognition: Flow"
         topics: [l12-kognisjon]
         prompt: |
           According to Csikszentmihalyi, "flow" is:
@@ -341,7 +411,8 @@ sections:
           - text: the speed of information through a network
             why: Feil.
 
-      - label: "23 · VR/AR in use: Medical VR"
+      - id: '23'
+        label: "26 · VR/AR in use: Medical VR"
         topics: [l14-vr2]
         prompt: |
           VR rehabilitation systems (e.g. with an omnidirectional treadmill) are mainly used to:
@@ -356,7 +427,8 @@ sections:
           - text: "train soldiers and desensitise them before deployment"
             why: "Det er militær bruk, ikke rehabilitering."
 
-      - label: "24 · VR/AR in use: Ethics"
+      - id: '24'
+        label: "27 · VR/AR in use: Ethics"
         topics: [l14-vr2]
         prompt: |
           VR headsets record gaze, face, hand and body movement. Which ethical concern does this relate to most directly?
@@ -373,7 +445,8 @@ sections:
 
   - title: Open-ended questions (max 3 points per question)
     tasks:
-      - label: "25 · Justify your design method(s)"
+      - id: '25'
+        label: "28 · Justify your design method(s)"
         type: langsvar
         words: 150
         project: true
@@ -395,7 +468,8 @@ sections:
           - [1, 'Beskriver konkret hvordan metodene ble brukt i prosjektet']
           - [1, 'Begrunner hvorfor metodene passet, med faglige argumenter']
 
-      - label: "26 · Justify your evaluation method(s)"
+      - id: '26'
+        label: "29 · Justify your evaluation method(s)"
         type: langsvar
         words: 150
         project: true
@@ -417,7 +491,8 @@ sections:
           - [1, 'Beskriver konkret hvordan de ble brukt (hvem, hvor mange, oppgaver, artefakt)']
           - [1, 'Begrunner hvorfor metodene passet, gjerne med en begrensning eller triangulering']
 
-      - label: "27 · Prototyping in practice"
+      - id: '27'
+        label: "30 · Prototyping in practice"
         type: langsvar
         words: 150
         topics: [aapne, l09-prosjekter, l05-tangible]

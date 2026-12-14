@@ -78,6 +78,10 @@ parts:
 
           **CAVE** (Cruz-Neira et al., 1992): **rommet er skjermen.** Projektorer på 3–6 vegger i et rom gir **romavgrenset** virtuelt innhold (H25 Q3).
 
+          :::eksamen
+          H25 Q3 er en av eksempeloppgavene foreleser har lagt ut: «Virtual reality form-factor that enables room-bounded virtual content» → **CAVE**. Feilalternativene er hand-held VR, smart glasses og head-mounted display, som alle følger brukeren i stedet for å være bundet til et rom.
+          :::
+
       - id: vr-tech
         title: Teknologi – tracking, innhold, DoF og latency
         keys: inside-out · outside-in · 360 video · 3D world · 3DoF · 6DoF · motion-to-photon latency · cybersickness · simulators · treadmills

@@ -6,11 +6,12 @@ order: 3
 duration_min: 180
 blurb: Fullt sett i årets format. Åpne oppgaver om kravinnsamling i prosjektet, planlegging av en brukertest og kognitive prinsipper.
 note: |
-  Et nytt sett i samme format som årets eksamen: 24 flervalg (1 poeng) og 3 åpne oppgaver (3 poeng, maks 150 ord), fordelt på forelesningene. Oppgavene er laget for denne siden.
+  Et nytt sett i samme format som årets eksamen: 30 oppgaver, 27 flervalg (1 poeng) og 3 åpne oppgaver (3 poeng, maks 150 ord), med like mange flervalg per forelesning som *Exam Contents* sier. Oppgavene er laget for denne siden.
 sections:
   - title: Multiple-choice questions (1 point when correct)
     tasks:
-      - label: "1 · Introduction: HCI"
+      - id: '1'
+        label: "1 · Introduction: HCI"
         topics: [l01-intro]
         prompt: |
           Which of the following is NOT a central concern of HCI?
@@ -25,7 +26,8 @@ sections:
           - text: Evaluating systems
             why: En kjerneoppgave i HCI.
 
-      - label: "2 · Introduction: Affordance"
+      - id: '2'
+        label: "2 · Introduction: Affordance"
         topics: [l01-intro]
         prompt: |
           The affordances a user perceives in an object can depend on:
@@ -40,7 +42,24 @@ sections:
           - text: nothing; affordances are the same for everyone
             why: Forelesningen sa det motsatte.
 
-      - label: "3 · UX: History of the user"
+      - id: '28'
+        label: "3 · Introduction: Feedback"
+        topics: [l01-intro]
+        prompt: |
+          A user says "Turn on the lights" to a smart speaker. Nothing visible or audible happens for several seconds, so the user repeats the command and the lights switch on and off again. Which of Norman's design principles is most clearly missing?
+        options:
+          - text: "Feedback"
+            correct: true
+            why: "Systemet formidler ikke resultatet av handlingen (lyd, lys eller tale ville hjulpet)."
+          - text: "Constraints"
+            why: "Constraints begrenser hvilke handlinger som er mulige."
+          - text: "Consistency"
+            why: "Consistency handler om at like ting ser ut og virker likt."
+          - text: "Affordance"
+            why: "Affordance handler om hvordan et objekt antyder bruken sin."
+
+      - id: '3'
+        label: "4 · UX: History of the user"
         topics: [l02-ux]
         prompt: |
           In the brief history of "the user", which period added culture, emotion and experience, and applications described as "non-work, non-purposeful, non-rational" (Bødker, 2006)?
@@ -55,7 +74,8 @@ sections:
           - text: The 1960s, the mainframe operator
             why: Ikke en del av forelesningens historie.
 
-      - label: "4 · UX: Psychological needs"
+      - id: '4'
+        label: "5 · UX: Psychological needs"
         topics: [l02-ux]
         prompt: |
           Hassenzahl's second definition says good UX results from fulfilling human needs. Which list contains only needs he mentions?
@@ -70,7 +90,8 @@ sections:
           - text: "Mental demand, physical demand, effort, frustration, performance"
             why: NASA-TLX.
 
-      - label: "5 · UX: Designing UX"
+      - id: '5'
+        label: "6 · UX: Designing UX"
         topics: [l02-ux]
         prompt: |
           According to Hassenzahl, when designing for an experience, which question should the design process start with?
@@ -85,7 +106,8 @@ sections:
           - text: "\"Who?\", to define the target group with personas before any goals are considered"
             why: "Målgruppen er viktig, men Hassenzahls utgangspunkt for UX-design er «why?»."
 
-      - label: "6 · Requirements: User characteristics"
+      - id: '6'
+        label: "7 · Requirements: User characteristics"
         topics: [l03-krav]
         prompt: |
           "Most users are over 70, have limited experience with smartphones and some have reduced vision." This statement describes:
@@ -100,7 +122,8 @@ sections:
           - text: the main flow of a use case
             why: Ikke relevant.
 
-      - label: "7 · Requirements: Analytics"
+      - id: '7'
+        label: "8 · Requirements: Analytics"
         topics: [l03-krav]
         prompt: |
           A hotel website wants to know how many visitors start a booking and how many complete it, to find where people drop off. Which method fits best?
@@ -115,7 +138,8 @@ sections:
           - text: "Ethnographic observation of guests in the hotel lobby"
             why: For tidkrevende og ikke kvantitativ.
 
-      - label: "8 · Research methods: Content analysis"
+      - id: '8'
+        label: "9 · Research methods: Content analysis"
         topics: [l04-metoder]
         prompt: |
           A researcher analyses 300 news articles to find how "AI" is described differently in tech and health media, after defining inclusion criteria and categories. This is:
@@ -130,7 +154,8 @@ sections:
           - text: A/B testing
             why: Ingen live versjoner.
 
-      - label: "9 · Research methods: Correlation"
+      - id: '9'
+        label: "10 · Research methods: Correlation"
         topics: [l04-metoder]
         prompt: |
           A study finds that users who use dark mode also report higher satisfaction. Which conclusion is justified?
@@ -145,7 +170,8 @@ sections:
           - text: "There is no relationship, because satisfaction cannot be measured on a scale."
             why: Det er en sammenheng.
 
-      - label: "10 · Tangibles: TV production"
+      - id: '10'
+        label: "11 · Tangibles: TV production"
         topics: [l05-tangible]
         prompt: |
           Based on gaze data from TV control rooms, researchers proposed "gaze nudging" for novices. What does this mean?
@@ -160,7 +186,8 @@ sections:
           - text: "Measuring novices' workload with NASA-TLX after each broadcast"
             why: Ikke det gaze nudging er.
 
-      - label: "11 · Tangibles: Wizard of Oz"
+      - id: '11'
+        label: "12 · Tangibles: Wizard of Oz"
         topics: [l05-tangible]
         prompt: |
           What is the main advantage of a Wizard-of-Oz prototype early in a design process?
@@ -175,7 +202,8 @@ sections:
           - text: "Participants know that a human is responding, which makes their behaviour more natural."
             why: Poenget er at de tror systemet er autonomt.
 
-      - label: "12 · Interfaces: Shareable interfaces"
+      - id: '12'
+        label: "13 · Interfaces: Shareable interfaces"
         topics: [l06-interaksjon]
         prompt: |
           An interactive tabletop where several people can touch and move content at the same time is an example of a:
@@ -190,7 +218,8 @@ sections:
           - text: command-line interface
             why: Tekst.
 
-      - label: "13 · Interfaces: Instructing"
+      - id: '13'
+        label: "14 · Interfaces: Instructing"
         topics: [l06-interaksjon]
         prompt: |
           "Alexa, set a timer for 10 minutes" is mainly an example of:
@@ -205,7 +234,8 @@ sections:
           - text: responding
             why: Det er brukeren som tar initiativet.
 
-      - label: "14 · Evaluation: Heuristics"
+      - id: '14'
+        label: "15 · Evaluation: Heuristics"
         topics: [l07-evaluering]
         prompt: |
           After pressing "Pay", an app shows nothing for eight seconds, so users don't know whether the payment is processing. Which heuristic is violated?
@@ -220,7 +250,8 @@ sections:
           - text: Flexibility and efficiency of use
             why: Ikke problemet.
 
-      - label: "15 · Evaluation: Choosing a measure"
+      - id: '15'
+        label: "16 · Evaluation: Choosing a measure"
         topics: [l07-evaluering]
         prompt: |
           Pilots test two cockpit displays. The researchers want to know how mentally demanding, time-pressured and frustrating each display feels. Which instrument should they use?
@@ -235,7 +266,24 @@ sections:
           - text: Content analysis
             why: Tekstanalyse.
 
-      - label: "16 · HCI projects: Haptic encoding"
+      - id: '29'
+        label: "17 · Evaluation: Eye-tracking"
+        topics: [l07-evaluering]
+        prompt: |
+          A news site wants to know which parts of its front page readers look at first, and how long they look at each area. Which evaluation method fits best?
+        options:
+          - text: "Eye-tracking"
+            correct: true
+            why: "Viser hvor brukeren ser, og hvor lenge. Kombiner gjerne med think aloud eller intervju for å forstå *hvorfor*."
+          - text: "NASA-TLX"
+            why: "Måler opplevd arbeidsbelastning, ikke blikk."
+          - text: "Cognitive walkthrough"
+            why: "En ekspertmetode for learnability, uten målinger av brukere."
+          - text: "Galvanic skin response (GSR)"
+            why: "Måler svette som tegn på emosjonell reaksjon, ikke hvor brukeren ser."
+
+      - id: '16'
+        label: "18 · HCI projects: Haptic encoding"
         topics: [l09-prosjekter]
         prompt: |
           A haptic wristband must represent 12 points on a colour wheel, but users can only reliably feel the position of a few vibration motors around the wrist. The team therefore uses three motors. How can the system still represent all 12 points?
@@ -250,7 +298,8 @@ sections:
           - text: By playing all three motors at the same time with equal strength for every colour.
             why: Da blir alle fargene like. Samtidige vibrasjoner var dessuten mindre presise enn sekvensielle.
 
-      - label: "17 · HCI projects: Sensemaking"
+      - id: '17'
+        label: "19 · HCI projects: Sensemaking"
         topics: [l09-prosjekter]
         prompt: |
           Researchers argue that combining phones and tablets in ad hoc settings (a café, an office, a camp) could let ordinary citizens explore location-based data, instead of relying on experts with statistical tools. Why is this seen as important?
@@ -265,7 +314,8 @@ sections:
           - text: "It mainly makes tabletop computers cheaper to produce for schools."
             why: Feil.
 
-      - label: "18 · HCI projects: Survey quality"
+      - id: '18'
+        label: "20 · HCI projects: Survey quality"
         topics: [l09-prosjekter]
         prompt: |
           In an online survey study, 720 responses were collected, but only 601 were included in the analysis. Which step of quantitative analysis most likely explains this?
@@ -280,7 +330,8 @@ sections:
           - text: "Thematic analysis, where irrelevant codes are discarded"
             why: Kvalitativ analyse.
 
-      - label: "19 · VR/AR: Presence"
+      - id: '19'
+        label: "21 · VR/AR: Presence"
         topics: [l11-vr1]
         prompt: |
           When you turn your head in VR, the virtual world moves in the opposite direction, just like in reality. This sensorimotor contingency mainly supports:
@@ -295,7 +346,8 @@ sections:
           - text: derealisation
             why: En negativ langtidseffekt.
 
-      - label: "20 · VR/AR: History"
+      - id: '20'
+        label: "22 · VR/AR: History"
         topics: [l11-vr1]
         prompt: |
           The NASA Ames VIEW lab (from 1985) is known for combining:
@@ -310,7 +362,8 @@ sections:
           - text: "a 3D film combined with sound, vibration, wind and smell"
             why: Det er Sensorama.
 
-      - label: "21 · Cognition: Selective attention"
+      - id: '21'
+        label: "23 · Cognition: Selective attention"
         topics: [l12-kognisjon]
         prompt: |
           Which design implication follows from the fact that perception is biased by goals and that we miss unexpected information?
@@ -325,7 +378,8 @@ sections:
           - text: "Change the layout often, so that users stay alert and read the whole screen."
             why: Konsistens er tvert imot en designkonsekvens.
 
-      - label: "22 · Cognition: Distinctiveness"
+      - id: '22'
+        label: "24 · Cognition: Distinctiveness"
         topics: [l12-kognisjon]
         prompt: |
           An app has two menu items called "Load" and "Upload" that do very different things, and users often confuse them. Which UI design guideline is violated?
@@ -340,7 +394,24 @@ sections:
           - text: "Peripheral vision, since the menu items are too far apart"
             why: Ikke relevant.
 
-      - label: "23 · VR/AR in use: Prisons"
+      - id: '30'
+        label: "25 · Cognition: Mode errors"
+        topics: [l12-kognisjon]
+        prompt: |
+          A user's login keeps failing because Caps Lock is on without the user noticing. Which cognitive problem does this illustrate, and which UI implication from the lecture addresses it?
+        options:
+          - text: "A mode error: users forget which mode the system is in, so avoid modes or make the current mode clearly visible."
+            correct: true
+            why: "Samme handling gir ulikt resultat i ulike moduser, og korttidsminnet holder ikke på hvilken modus som er aktiv."
+          - text: "Inattentional blindness: users miss things in the periphery, so move the login form to a corner of the screen."
+            why: "Å flytte skjemaet løser ikke problemet, og problemet er en skjult modus."
+          - text: "A false memory: users misremember the password, so ask them to memorise it more carefully."
+            why: "Passordet er riktig. Det er modusen som er feil, og UI-et bør ikke be brukerne huske mer."
+          - text: "The Mandela effect: many users share the mistake, so show how many others have failed to log in."
+            why: "Mandela-effekten er falske minner som mange deler, og har ikke noe med moduser å gjøre."
+
+      - id: '23'
+        label: "26 · VR/AR in use: Prisons"
         topics: [l14-vr2]
         prompt: |
           Some prisons give VR headsets to people in solitary confinement, for example to practise everyday routines, and report positive results. Which critical point is most relevant?
@@ -355,7 +426,8 @@ sections:
           - text: "The headsets are used to punish people by showing them their crimes."
             why: Feil.
 
-      - label: "24 · VR/AR in use: Reality of experiences"
+      - id: '24'
+        label: "27 · VR/AR in use: Reality of experiences"
         topics: [l14-vr2]
         prompt: |
           Philosopher David Chalmers (2022) argues that virtual experiences are real experiences. What follows from this view?
@@ -372,7 +444,8 @@ sections:
 
   - title: Open-ended questions (max 3 points per question)
     tasks:
-      - label: "25 · From requirements to design"
+      - id: '25'
+        label: "28 · From requirements to design"
         type: langsvar
         words: 150
         project: true
@@ -394,7 +467,8 @@ sections:
           - [1, 'Viser hvordan resultatene ble omsatt til design (personas, user stories, scenarioer, funksjoner)']
           - [1, 'Begrunner metodevalget faglig (f.eks. triangulering, kostnad, dybde vs. bredde)']
 
-      - label: "26 · Plan a usability test"
+      - id: '26'
+        label: "29 · Plan a usability test"
         type: langsvar
         words: 150
         project: true
@@ -416,7 +490,8 @@ sections:
           - [1, 'Relevante data og mål (suksess, tid, feil, think aloud, SUS/NASA-TLX, intervju)']
           - [1, 'Begrunner valgene faglig (f.eks. kobling til effectiveness/efficiency/satisfaction, etikk)']
 
-      - label: "27 · Cognitive aspects in design"
+      - id: '27'
+        label: "30 · Cognitive aspects in design"
         type: langsvar
         words: 150
         topics: [aapne, l12-kognisjon]

@@ -158,7 +158,7 @@ parts:
           :::
 
           :::eksamen
-          H25 Q10: Brukerne trykker «Send» gjentatte ganger fordi serveren bruker 1,2 sekunder. Enkleste løsning i UI-et: **deaktiver «Send»-knappen til serveren svarer.** Det hindrer duplikater og gir umiddelbar feedback. Å vise meldingen som allerede sendt gir feil systemstatus, og kunstig forsinkelse eller en knapp som forsvinner gjør det verre.
+          H25 Q10 (lagt ut av foreleser som eksempeloppgave): Brukerne trykker «Send» gjentatte ganger fordi serveren bruker 1,2 sekunder. Enkleste løsning i UI-et: **deaktiver «Send»-knappen til serveren svarer.** Det hindrer duplikater og gir umiddelbar feedback. Å vise meldingen som allerede sendt gir feil systemstatus, og kunstig forsinkelse eller en knapp som forsvinner gjør det verre.
           :::
 
       - id: recognition-recall

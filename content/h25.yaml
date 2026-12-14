@@ -4,9 +4,11 @@ short: H25
 kind: tidligere
 order: 1
 duration_min: 180
-blurb: Siste eksamen og nærmest årets form. 14 scenariobaserte flervalg og 3 åpne oppgaver (design method, IUI, prototyping).
+blurb: Siste eksamen og nærmest årets form. Foreleser har lagt ut Q1, Q3 og Q10 herfra som eksempeloppgaver. 14 scenariobaserte flervalg og 3 åpne oppgaver (design method, IUI, prototyping).
 note: |
-  Oppgavetekstene er fra eksamen i INFO162 høsten 2025 (UiB). Det finnes ingen offisiell fasit. Løsningsforslagene og eksempelsvarene er våre egne, begrunnet med forelesningsnotatene. Flervalg gir 1 poeng, åpne oppgaver maks 3 poeng, som på eksamen. Årets eksamen får 24 flervalg i stedet for 14.
+  Oppgavetekstene er fra eksamen i INFO162 høsten 2025 (UiB). Det finnes ingen offisiell fasit. Løsningsforslagene og eksempelsvarene er våre egne, begrunnet med forelesningsnotatene. Flervalg gir 1 poeng, åpne oppgaver maks 3 poeng, som på eksamen. Årets eksamen får 27 flervalg i stedet for 14.
+
+  **Eksempeloppgaver fra foreleser:** Q1 (ISO usability), Q3 (VR form factor) og Q10 (mobile chat application) er de tre flervalgene foreleser har lagt ut som eksempler på årets oppgaver. Ta dem først, og legg merke til formen: en overskrift med tema og deltema, et kort scenario eller en definisjon, og fire alternativer med ett riktig svar.
 
 sections:
   - title: Multiple-choice questions (1 point when correct)
