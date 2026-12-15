@@ -11,7 +11,7 @@ sections:
   - title: Multiple-choice questions (1 point when correct)
     tasks:
       - id: '1'
-        label: "1 · Introduction: Usability goals"
+        label: "1 · Introduction: Library lending system"
         topics: [l01-intro]
         prompt: |
           A new staff member can use a library's lending system correctly after only five minutes of instruction. Which usability goal does this illustrate?
@@ -27,7 +27,7 @@ sections:
             why: Handler om riktig funksjonalitet.
 
       - id: '2'
-        label: "2 · Introduction: Visibility"
+        label: "2 · Introduction: Streaming subscription"
         topics: [l01-intro]
         prompt: |
           A streaming service hides the "Cancel subscription" option deep in the settings, while "Upgrade" is shown on every page. This is:
@@ -43,7 +43,7 @@ sections:
             why: Avslutningsvalget er tvert imot skjult.
 
       - id: '28'
-        label: "3 · Introduction: User-centred design"
+        label: "3 · Introduction: Hospital booking system"
         topics: [l01-intro]
         prompt: |
           A team building a booking system for a hospital involves nurses and patients from the first interviews to the final usability tests, and revises the design after every round of feedback. Which approach does the team follow?
@@ -59,7 +59,7 @@ sections:
             why: "Teamet involverer ekte brukere, ikke bare eksperter."
 
       - id: '3'
-        label: "4 · UX: Definitions"
+        label: "4 · UX: Nielsen & Norman"
         topics: [l02-ux]
         prompt: |
           Which definition of UX is attributed to Nielsen & Norman (2014)?
@@ -75,7 +75,7 @@ sections:
             why: Preece et al. (2015).
 
       - id: '4'
-        label: "5 · UX: Be-goals"
+        label: "5 · UX: Luxury phone"
         topics: [l02-ux]
         prompt: |
           A beautifully designed luxury phone makes its owner feel "special". In Hassenzahl's model, this concerns:
@@ -107,7 +107,7 @@ sections:
             why: "Double Diamond starter med å forstå problemet, ikke med å teste et ferdig produkt."
 
       - id: '5'
-        label: "7 · Requirements: Interviews"
+        label: "7 · Requirements: Comparable answers"
         topics: [l03-krav]
         prompt: |
           A team has very clear research objectives and wants comparable answers from 15 participants. Which interview type fits best?
@@ -123,7 +123,7 @@ sections:
             why: Langvarig observasjon.
 
       - id: '6'
-        label: "8 · Requirements: Storyboards"
+        label: "8 · Requirements: Representations"
         topics: [l03-krav]
         prompt: |
           Which representation of requirements illustrates a scenario step by step and focuses on the context, environment and the user's emotions?
@@ -139,7 +139,7 @@ sections:
             why: Bruksstatistikk.
 
       - id: '7'
-        label: "9 · Research methods: Snowball"
+        label: "9 · Research methods: Gig workers"
         topics: [l04-metoder]
         prompt: |
           A researcher studying undocumented gig workers asks each participant at the end of the interview to introduce her to two others they know. Which sampling technique is used?
@@ -155,7 +155,7 @@ sections:
             why: Tilfeldig fra strata.
 
       - id: '8'
-        label: "10 · Research methods: Physiological measures"
+        label: "10 · Research methods: VR game study"
         topics: [l04-metoder]
         prompt: |
           A study measures galvanic skin response and heart rate while participants play a VR game. These are examples of:
@@ -187,7 +187,7 @@ sections:
             why: Behovene kommer fra Empathize.
 
       - id: '10'
-        label: "12 · Tangibles: Elicitation study"
+        label: "12 · Tangibles: Changes in a VR scene"
         topics: [l05-tangible]
         prompt: |
           In an elicitation study, participants watch a short video of a change happening in a VR scene (a "referent") and then:
@@ -203,7 +203,7 @@ sections:
             why: Ikke prosedyren.
 
       - id: '11'
-        label: "13 · Interfaces: Metaphors"
+        label: "13 · Interfaces: Interface metaphors"
         topics: [l06-interaksjon]
         prompt: |
           Interface metaphors are intended to:
@@ -235,7 +235,7 @@ sections:
             why: Det er immersive VR.
 
       - id: '13'
-        label: "15 · Evaluation: Cognitive walkthrough"
+        label: "15 · Evaluation: Hidden share option"
         topics: [l07-evaluering]
         prompt: |
           While walking through a task, an evaluator notes: "The 'Share' option exists, but it is hidden in an unlabeled icon, so a new user would not notice it." Which cognitive walkthrough question has revealed this problem?
@@ -251,7 +251,7 @@ sections:
             why: Ikke et CW-spørsmål.
 
       - id: '14'
-        label: "16 · Evaluation: Between-groups"
+        label: "16 · Evaluation: Experimental design"
         topics: [l07-evaluering]
         prompt: |
           Researchers fear that participants will learn the task in the first condition and perform better in the second. Which experimental design avoids this transfer of learning?
@@ -267,7 +267,7 @@ sections:
             why: Ikke et eksperiment.
 
       - id: '30'
-        label: "17 · Evaluation: Measuring workload"
+        label: "17 · Evaluation: Air-traffic controllers"
         topics: [l07-evaluering]
         prompt: |
           A team wants to find out how mentally and physically demanding air-traffic controllers find a new radar display, and how much effort and frustration it causes. Which instrument fits best?
@@ -283,7 +283,7 @@ sections:
             why: "Beskriver emosjoner (pleasure, arousal, dominance), ikke arbeidsbelastning."
 
       - id: '15'
-        label: "18 · HCI projects: Design goals"
+        label: "18 · HCI projects: Aid for colour-blind people"
         topics: [l09-prosjekter]
         prompt: |
           A team is designing an aid that helps colour-blind people distinguish, recognise and compare colours in everyday situations, such as choosing clothes. Which of the following would be the LEAST appropriate design goal?
@@ -299,7 +299,7 @@ sections:
             why: Et godt designmål, som gjør det lettere å ta i bruk.
 
       - id: '16'
-        label: "19 · HCI projects: Multi-device"
+        label: "19 · HCI projects: Phone and tablet around a table"
         topics: [l09-prosjekter]
         prompt: |
           In a prototype for collaborative data analysis around a table, users explore a bar chart, a time series and a hierarchy diagram by moving their phone relative to a tablet. This is an example of:
@@ -315,7 +315,7 @@ sections:
             why: Feil.
 
       - id: '17'
-        label: "20 · HCI projects: Implications"
+        label: "20 · HCI projects: Cross-cultural survey"
         topics: [l09-prosjekter]
         prompt: |
           A cross-cultural survey found that AI-enhanced traffic surveillance with public shaming was the least accepted option in all regions, and that Europeans and Americans rated AI surveillance as less capable and riskier than conventional cameras. Which design implication follows best from these results?
@@ -331,7 +331,7 @@ sections:
             why: "Europeere og amerikanere så AI-modusene som *mindre* kapable."
 
       - id: '18'
-        label: "21 · VR/AR: Mixed reality"
+        label: "21 · VR/AR: Repair instructions"
         topics: [l11-vr1]
         prompt: |
           A technician wears a headset that shows repair instructions anchored to the exact parts of a real machine, and the instructions react when parts are removed. This is best described as:
@@ -347,7 +347,7 @@ sections:
             why: Grunnlaget er den virkelige maskinen.
 
       - id: '19'
-        label: "22 · VR/AR: Degrees of freedom"
+        label: "22 · VR/AR: Head tracking"
         topics: [l11-vr1]
         prompt: |
           A VR headset tracks both the rotation of the user's head and its position (moving left/right, up/down, forward/back). It supports:
@@ -363,7 +363,7 @@ sections:
             why: Feil.
 
       - id: '20'
-        label: "23 · Cognition: Similarity"
+        label: "23 · Cognition: Dashboard warnings"
         topics: [l12-kognisjon]
         prompt: |
           In a dashboard, all warning messages use the same orange triangle icon, so users see them as one category. Which Gestalt law is applied?
@@ -379,7 +379,7 @@ sections:
             why: Felles bevegelse.
 
       - id: '21'
-        label: "24 · Cognition: Long-term memory"
+        label: "24 · Cognition: Memory"
         topics: [l12-kognisjon]
         prompt: |
           Which statement about long-term memory is correct?
@@ -395,7 +395,7 @@ sections:
             why: Minner er farget av følelser.
 
       - id: '22'
-        label: "25 · Cognition: Task analysis"
+        label: "25 · Cognition: Task-based design"
         topics: [l12-kognisjon]
         prompt: |
           In task-based design, what should be done before designing the user interface?
@@ -411,7 +411,7 @@ sections:
             why: Kommer senere.
 
       - id: '23'
-        label: "26 · VR/AR in use: Social VR"
+        label: "26 · VR/AR in use: Avatars and identity"
         topics: [l14-vr2]
         prompt: |
           Freeman & Acena (2022) studied how people express identity through avatars in social VR. This relates to:
@@ -427,7 +427,7 @@ sections:
             why: Ikke relevant.
 
       - id: '24'
-        label: "27 · VR/AR in use: Comfort"
+        label: "27 · VR/AR in use: Cybersickness"
         topics: [l14-vr2]
         prompt: |
           Cybersickness in VR is mainly caused by:
